@@ -1,26 +1,111 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: 'Batman';
+  src: url('/fonts/batman.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --cyber-black: #050A0E;
+  --cyber-yellow: #FCEE09;
+  --cyber-pink: #FF003C;
+  --cyber-cyan: #00F0FF;
+  --cyber-white: #FAFAFA;
+  --cyber-black2: #000000;
+  --cyber-pink2: #c5003c;
+  --cyber-pink3: #880425;
+  --cyber-yellow2: #f3e600;
+  --cyber-cyan2: #55ead4;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Batman', sans-serif;
+  background: linear-gradient(135deg, var(--cyber-black) 0%, var(--cyber-black2) 100%);
+  color: var(--cyber-white);
+}
+
+/* Custom utility classes */
+@utility text-cyber-yellow {
+  color: var(--cyber-yellow);
+}
+
+@utility text-cyber-pink {
+  color: var(--cyber-pink);
+}
+
+@utility text-cyber-cyan {
+  color: var(--cyber-cyan);
+}
+
+@utility bg-cyber-black {
+  background-color: var(--cyber-black);
+}
+
+@utility bg-cyber-pink {
+  background-color: var(--cyber-pink);
+}
+
+@utility border-cyber-cyan {
+  border-color: var(--cyber-cyan);
+}
+
+@utility hover-text-cyber-cyan {
+  &:hover {
+    color: var(--cyber-cyan);
+  }
+}
+
+@utility hover-text-cyber-pink {
+  &:hover {
+    color: var(--cyber-pink);
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--cyber-black);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(45deg, var(--cyber-pink), var(--cyber-cyan));
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(45deg, var(--cyber-pink2), var(--cyber-cyan2));
+}
+
+/* Animation keyframes */
+@keyframes glow {
+  from {
+    text-shadow: 0 0 5px #FCEE09, 0 0 10px #FCEE09, 0 0 15px #FCEE09;
+  }
+  to {
+    text-shadow: 0 0 10px #FF003C, 0 0 20px #FF003C, 0 0 30px #FF003C;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Animation utility classes */
+@utility animate-glow {
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+@utility animate-float {
+  animation: float 3s ease-in-out infinite;
 }
