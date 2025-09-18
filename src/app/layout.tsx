@@ -3,8 +3,8 @@ import { ReactNode } from 'react';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'TeleVerse 2025 - Cyberpunk University Event',
-  description: 'Join us for the most anticipated cyberpunk-themed university event of the year',
+  title: 'TeleVerse 2025',
+  description: 'Join us for the most anticipated ETE Day event of the year',
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
