@@ -82,8 +82,7 @@ export const Countdown = () => {
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             transition={{ delay: 0.3 }}
-            className="text-xl sm:text-3xl md:text-5xl lg:text-7xl text-primary mb-4 font-cyber neon-text-yellow glitch overflow-hidden px-1"
-            data-text="Shaped by Signal Ruled by Code"
+            className="text-xl sm:text-3xl md:text-5xl lg:text-7xl text-primary mb-4 font-cyber neon-text-yellow overflow-hidden px-1"
           >
             Shaped by Signal Ruled by Code
           </motion.p>
