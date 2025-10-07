@@ -78,7 +78,7 @@ export const Footer = () => {
         <div className="pt-8 border-t border-secondary/20">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-muted-foreground font-mono text-sm">
-              © 2025 TeleVerse 1.0. All rights reserved. Made by TheSR.
+              © 2025 TeleVerse 1.0 All rights reserved. Made by TheSR.
             </p>
             {/* <div className="flex gap-6">
               <button className="text-muted-foreground hover:text-secondary transition-colors font-mono text-sm">
@@ -92,12 +92,12 @@ export const Footer = () => {
         </div>
 
         {/* Decorative Elements */}
-        <div className="absolute bottom-4 left-4 text-4xl text-secondary opacity-20 animate-pulse-neon">
+        {/* <div className="absolute bottom-4 left-4 text-4xl text-secondary opacity-20 animate-pulse-neon">
           {'</>'}
         </div>
         <div className="absolute bottom-4 right-4 text-4xl text-accent opacity-20 animate-pulse-neon" style={{ animationDelay: '1s' }}>
           {'{}'}
-        </div>
+        </div> */}
       </div>
     </footer>
   );

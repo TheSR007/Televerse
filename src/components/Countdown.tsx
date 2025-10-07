@@ -50,12 +50,12 @@ export const Countdown = () => {
       <div className="scan-line absolute inset-0 pointer-events-none" />
       
       {/* Floating Elements */}
-      <div className="absolute top-20 left-10 text-secondary opacity-30 text-6xl animate-float">
+      {/* <div className="absolute top-20 left-10 text-secondary opacity-30 text-6xl animate-float">
         {'</>'}
       </div>
       <div className="absolute bottom-20 right-10 text-accent opacity-30 text-6xl animate-float" style={{ animationDelay: '1s' }}>
         {'{}'}
-      </div>
+      </div> */}
 
       <div className="container mx-auto px-4 relative z-10">
         <motion.div
