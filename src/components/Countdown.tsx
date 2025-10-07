@@ -67,7 +67,7 @@ export const Countdown = () => {
         >
           {/* Main Title */}
           <motion.h1
-            className="text-2xl sm:text-5xl md:text-7xl lg:text-8xl font-cyber mb-6 neon-text overflow-hidden px-3"
+            className="text-2xl sm:text-5xl md:text-7xl lg:text-8xl font-cyber mb-6 neon-text px-3"
             animate={{ textShadow: [
               '0 0 20px hsl(var(--cyber-cyan) / 0.8)',
               '0 0 40px hsl(var(--cyber-cyan) / 0.6)',
@@ -82,7 +82,7 @@ export const Countdown = () => {
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             transition={{ delay: 0.3 }}
-            className="text-xl sm:text-3xl md:text-5xl lg:text-7xl text-primary mb-4 font-cyber neon-text-yellow-half overflow-hidden px-1"
+            className="text-xl sm:text-2xl md:text-3xl lg:text-5xl text-primary mb-4 font-cyber neon-text-yellow-half px-1"
           >
             Shaped by Signal Ruled by Code
           </motion.p>
