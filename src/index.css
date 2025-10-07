@@ -112,6 +112,14 @@
       0 0 30px hsl(var(--cyber-yellow) / 0.4),
       0 0 40px hsl(var(--cyber-yellow) / 0.2);
   }
+
+  .neon-text-yellow-half {
+    text-shadow: 
+      0 0 10px hsl(var(--cyber-yellow) / 0.4),
+      0 0 20px hsl(var(--cyber-yellow) / 0.3),
+      0 0 30px hsl(var(--cyber-yellow) / 0.2),
+      0 0 40px hsl(var(--cyber-yellow) / 0.1);
+  }
   
   /* Cyber Grid Background */
   .cyber-grid {
@@ -220,6 +228,79 @@
       transform: skew(0deg);
     }
   }
+
+  /* Subtle Glitch Effect */
+.glitch-subtle {
+  position: relative;
+  animation: glitch-skew-subtle 1s infinite;
+}
+
+.glitch-subtle::before,
+.glitch-subtle::after {
+  content: attr(data-text);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.glitch-subtle::before {
+  animation: glitch-anim-subtle 0.3s infinite;
+  color: hsl(var(--cyber-cyan));
+  z-index: -1;
+}
+
+.glitch-subtle::after {
+  animation: glitch-anim-subtle 0.3s infinite reverse;
+  color: hsl(var(--cyber-pink));
+  z-index: -2;
+}
+
+@keyframes glitch-anim-subtle {
+  0% {
+    clip-path: inset(40% 0 61% 0);
+    transform: translate(-1px, 1px);
+  }
+  20% {
+    clip-path: inset(92% 0 1% 0);
+    transform: translate(1px, -1px);
+  }
+  40% {
+    clip-path: inset(43% 0 1% 0);
+    transform: translate(-1px, 1px);
+  }
+  60% {
+    clip-path: inset(25% 0 58% 0);
+    transform: translate(1px, -1px);
+  }
+  80% {
+    clip-path: inset(54% 0 7% 0);
+    transform: translate(-1px, 1px);
+  }
+  100% {
+    clip-path: inset(58% 0 43% 0);
+    transform: translate(1px, -1px);
+  }
+}
+
+@keyframes glitch-skew-subtle {
+  0% {
+    transform: skew(0deg);
+  }
+  10% {
+    transform: skew(-1deg);
+  }
+  20% {
+    transform: skew(1deg);
+  }
+  30% {
+    transform: skew(0deg);
+  }
+  100% {
+    transform: skew(0deg);
+  }
+}
   
   /* Neon Border */
   .neon-border {

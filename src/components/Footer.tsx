@@ -13,7 +13,7 @@ export const Footer = () => {
             <h3 className="text-3xl font-cyber text-primary neon-text-yellow mb-4">
               TeleVerse 1.0
             </h3>
-            <p className="text-muted-foreground font-mono text-sm mb-4 glitch" data-text="Shaped by Signal Ruled by Code">
+            <p className="text-muted-foreground font-mono text-sm mb-4 glitch-subtle" data-text="Shaped by Signal Ruled by Code">
               Shaped by Signal Ruled by Code
             </p>
             <div className="flex gap-3">
