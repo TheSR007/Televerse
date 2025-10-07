@@ -32,8 +32,6 @@ const Index = () => {
 
       {/* {!isLoading && ( */}
         <div className="relative min-h-screen">
-          {/* Cyber Grid Background */}
-          <div className="fixed inset-0 cyber-grid opacity-5 pointer-events-none" />
           <VideoBackground
             src="/logo.mp4"
             webmSrc="/logo.webm"
@@ -41,19 +39,27 @@ const Index = () => {
             fallbackImage="/fallback.jpg"
             poster="/poster.jpg"
           />
-          {/* Main Content */}
-          <Header />
-          
-          <main>
-            <Countdown />
-            {/* <About />
-            <Schedule />
-            <Team />
-            <Sponsors />
-            <Highlights /> */}
-          </main>
 
-          <Footer />
+          {/* Cyber Grid Overlay - Make sure this is above the video */}
+          <div className="fixed inset-0 cyber-grid opacity-10 pointer-events-none z-10" />
+          
+          {/* Gradient Overlay */}
+          <div className="fixed inset-0 bg-gradient-to-b from-background/30 to-background/50 z-10" />
+          
+          {/* Main Content */}
+          <div className="relative z-20"></div>
+            <Header />
+            
+            <main>
+              <Countdown />
+              {/* <About />
+              <Schedule />
+              <Team />
+              <Sponsors />
+              <Highlights /> */}
+            </main>
+
+            <Footer />
         </div>
       {/* )} */}
     </>
