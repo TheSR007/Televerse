@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Mail, MapPin, Twitter, Facebook, Instagram, Linkedin } from 'lucide-react';
+import { Mail, MapPin, Twitter, Facebook, Instagram } from 'lucide-react';
 
 export const Footer = () => {
   return (
@@ -11,27 +11,34 @@ export const Footer = () => {
           {/* Brand */}
           <div>
             <h3 className="text-3xl font-cyber text-primary neon-text-yellow mb-4">
-              TeleVerse 2025
+              TeleVerse 1.0
             </h3>
             <p className="text-muted-foreground font-mono text-sm mb-4">
-              Enter the cyberpunk future of technology and innovation.
+              Shaped by Signal Ruled by Code
             </p>
             <div className="flex gap-3">
-              {[Twitter, Facebook, Instagram, Linkedin].map((Icon, index) => (
-                <motion.button
+              {[
+                // { Icon: Twitter, url: "https://twitter.com/eteteleverse" },
+                { Icon: Facebook, url: "https://facebook.com/televerse1.0" },
+                { Icon: Instagram, url: "https://instagram.com/eteteleverse/" }
+              ].map((social, index) => (
+                <motion.a
                   key={index}
+                  href={social.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   whileHover={{ scale: 1.2, rotate: 360 }}
                   whileTap={{ scale: 0.9 }}
                   className="p-2 bg-secondary/20 text-secondary hover:bg-secondary hover:text-primary-foreground transition-colors"
                 >
-                  <Icon size={20} />
-                </motion.button>
+                  <social.Icon size={20} />
+                </motion.a>
               ))}
             </div>
           </div>
 
           {/* Quick Links */}
-          <div>
+          {/* <div>
             <h4 className="text-lg font-cyber text-foreground mb-4">QUICK LINKS</h4>
             <ul className="space-y-2">
               {['About', 'Schedule', 'Speakers', 'Sponsors', 'Contact'].map((link) => (
@@ -42,7 +49,7 @@ export const Footer = () => {
                 </li>
               ))}
             </ul>
-          </div>
+          </div> */}
 
           {/* Contact */}
           <div>
@@ -51,17 +58,16 @@ export const Footer = () => {
               <div className="flex items-start gap-3">
                 <MapPin className="text-secondary mt-1" size={18} />
                 <p className="text-muted-foreground font-mono text-sm">
-                  University Campus<br />
-                  Tech District, City 2025
+                  Department of ETE, CUET.
                 </p>
               </div>
               <div className="flex items-center gap-3">
                 <Mail className="text-secondary" size={18} />
                 <a
-                  href="mailto:info@televerse2025.com"
+                  href="mailto:eteteleverse@gmail.com"
                   className="text-muted-foreground hover:text-secondary transition-colors font-mono text-sm"
                 >
-                  info@televerse2025.com
+                  eteteleverse@gmail.com
                 </a>
               </div>
             </div>
@@ -72,16 +78,16 @@ export const Footer = () => {
         <div className="pt-8 border-t border-secondary/20">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-muted-foreground font-mono text-sm">
-              © 2025 TeleVerse. All rights reserved. Built for the future.
+              © 2025 TeleVerse 1.0. All rights reserved. Made by TheSR.
             </p>
-            <div className="flex gap-6">
+            {/* <div className="flex gap-6">
               <button className="text-muted-foreground hover:text-secondary transition-colors font-mono text-sm">
                 Privacy Policy
               </button>
               <button className="text-muted-foreground hover:text-secondary transition-colors font-mono text-sm">
                 Terms of Service
               </button>
-            </div>
+            </div> */}
           </div>
         </div>
 

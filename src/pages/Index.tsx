@@ -15,11 +15,11 @@ const Index = () => {
   const [isLoading, setIsLoading] = useState(true);
   useEffect(() => {
     // Prevent scroll during loading
-    if (isLoading) {
-      document.body.style.overflow = 'hidden';
-    } else {
+    // if (isLoading) {
+    //   document.body.style.overflow = 'hidden';
+    // } else {
       document.body.style.overflow = 'auto';
-    }
+    // }
   }, [isLoading]);
 
   return (

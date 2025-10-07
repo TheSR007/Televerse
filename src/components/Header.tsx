@@ -55,7 +55,7 @@ export const Header = () => {
               <img 
                 src={logo} 
                 alt="TeleVerse Logo" 
-                className="h-12 inline-block"
+                className="h-16 inline-block"
               />
             </span>
             {/* <span className="glitch" data-text="TeleVerse">TeleVerse</span>
