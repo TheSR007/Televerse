@@ -74,7 +74,7 @@ export const VideoBackground = ({
         }`}
         style={{
           opacity: isLoaded ? opacity : 0,
-          objectFit: 'fill',
+          objectFit: 'contain',
           transform: 'translate(-50%, -50%) translateZ(0)',
           backfaceVisibility: 'hidden',
           willChange: 'transform, opacity',
