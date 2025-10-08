@@ -35,7 +35,7 @@ const Index = () => {
           <VideoBackground
             src="/logo.mp4"
             webmSrc="/logo.webm"
-            opacity={0.1} // Adjust opacity as needed
+            opacity={0.2} // Adjust opacity as needed
             fallbackImage="/fallback.jpg"
             poster="/poster.jpg"
           />

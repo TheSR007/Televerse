@@ -16,21 +16,13 @@ export const VideoBackground = ({
   poster,
 }: VideoBackgroundProps) => {
   const videoRef = useRef<HTMLVideoElement>(null);
-  const containerRef = useRef<HTMLDivElement>(null);
   const [isLoaded, setIsLoaded] = useState(false);
-  const [videoAspect, setVideoAspect] = useState<number>(16/9); // Default aspect ratio
 
   useEffect(() => {
     const video = videoRef.current;
     if (!video) return;
 
     const handleLoadedMetadata = () => {
-      // Get the actual video dimensions
-      if (video.videoWidth > 0 && video.videoHeight > 0) {
-        const aspect = video.videoWidth / video.videoHeight;
-        setVideoAspect(aspect);
-        // console.log('Video dimensions:', video.videoWidth, 'x', video.videoHeight, 'Aspect:', aspect);
-      }
       setIsLoaded(true);
     };
 
@@ -49,7 +41,6 @@ export const VideoBackground = ({
       video.play();
     });
 
-    // Force load the video
     video.load();
 
     return () => {
@@ -58,55 +49,38 @@ export const VideoBackground = ({
     };
   }, []);
 
-  // Adjust video sizing based on aspect ratio
-  useEffect(() => {
-    const updateVideoSize = () => {
-      const video = videoRef.current;
-      const container = containerRef.current;
-      if (!video || !container) return;
-
-      const containerWidth = container.clientWidth;
-      const containerHeight = container.clientHeight;
-      const containerAspect = containerWidth / containerHeight;
-
-      if (containerAspect > videoAspect) {
-        // Container is wider than video - fit to height, width will be auto
-        video.style.width = 'auto';
-        video.style.height = '100%';
-        video.style.left = '50%';
-        video.style.transform = 'translateX(-50%)';
-      } else {
-        // Container is taller than video - fit to width, height will be auto
-        video.style.width = '100%';
-        video.style.height = 'auto';
-        video.style.left = '0';
-        video.style.transform = 'none';
-      }
-    };
-
-    updateVideoSize();
-    window.addEventListener('resize', updateVideoSize);
-
-    return () => {
-      window.removeEventListener('resize', updateVideoSize);
-    };
-  }, [videoAspect]);
-
   return (
     <div 
-      ref={containerRef}
       className="fixed inset-0 z-0 overflow-hidden bg-black"
+      style={{
+        top: 0,
+        left: 0,
+        right: 0,
+        bottom: 0,
+        width: '100vw',
+        height: '100vh',
+        transform: 'translateZ(0)',
+        backfaceVisibility: 'hidden',
+        perspective: 1000,
+        willChange: 'transform',
+        overflow: 'hidden',
+        position: 'fixed !important' as any,
+      }}
     >
       <video
         ref={videoRef}
-        className={`absolute top-0 transition-opacity duration-1000 ${
+        className={`fixed top-1/2 left-1/2 min-w-full min-h-full w-auto h-auto -translate-x-1/2 -translate-y-1/2 transition-opacity duration-1000 ${
           isLoaded ? 'opacity-100' : 'opacity-0'
         }`}
         style={{
           opacity: isLoaded ? opacity : 0,
+          objectFit: 'fill',
+          transform: 'translate(-50%, -50%) translateZ(0)',
+          backfaceVisibility: 'hidden',
+          willChange: 'transform, opacity',
+          display: 'block',
           minWidth: '100%',
           minHeight: '100%',
-          objectFit: 'cover', // Fallback
         }}
         muted
         loop
@@ -120,16 +94,15 @@ export const VideoBackground = ({
         {webmSrc && <source src={webmSrc} type="video/webm" />}
         <source src={src} type="video/mp4" />
         {fallbackImage && (
-          <img src={fallbackImage} alt="Background fallback" className="w-full h-full object-cover" />
+          <img src={fallbackImage} alt="Background fallback" />
         )}
       </video>
       
-      {/* Fallback if video doesn't load */}
       {!isLoaded && fallbackImage && (
         <img 
           src={fallbackImage} 
           alt="Background fallback" 
-          className="absolute inset-0 w-full h-full object-cover"
+          className="fixed top-1/2 left-1/2 min-w-full min-h-full w-auto h-auto -translate-x-1/2 -translate-y-1/2 object-cover"
           style={{ opacity }}
         />
       )}
