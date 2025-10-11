@@ -32,7 +32,7 @@ const highlights = [
 
 export function EventHighlights() {
   return (
-    <section id="highlights" className="container mx-auto px-4 py-20">
+    <section className="container mx-auto px-4 py-20">
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
         {highlights.map((item, index) => {
           const Icon = item.icon
