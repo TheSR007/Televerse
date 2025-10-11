@@ -5,6 +5,9 @@ import { LoadingScreen } from '@/components/LoadingScreen';
 import { Header } from '@/components/Header';
 import { Countdown } from '@/components/Countdown';
 import { About } from '@/components/About';
+import { EventHighlights } from '@/components/EventHiglights';
+import { AmbassadorProgram } from '@/components/AmbassadorProgram';
+import { SectionDivider } from '@/components/SectionDivider';
 import { Schedule } from '@/components/Schedule';
 import { Team } from '@/components/Team';
 import { Sponsors } from '@/components/Sponsors';
@@ -52,11 +55,17 @@ const Index = () => {
             
             <main>
               <Countdown />
-              {/* <About />
+              <About />
+              <EventHighlights />
+              <SectionDivider color="hsl(var(--cyber-pink))" />
+              <AmbassadorProgram />
+              <SectionDivider color="hsl(var(--cyber-yellow))" />
               <Schedule />
-              <Team />
+              <SectionDivider />
+              {/* <Team /> */}
               <Sponsors />
-              <Highlights /> */}
+              <SectionDivider />
+              <Highlights />
             </main>
 
             <Footer />

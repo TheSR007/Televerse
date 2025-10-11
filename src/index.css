@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -71,19 +73,16 @@
     font-family: system-ui, -apple-system, sans-serif;
   }
   
-  /* Custom Font - Batman/Cyberpunk */
-  @font-face {
-    font-family: 'Cyber';
-    src: url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap');
-    font-weight: 400 900;
-    font-style: normal;
-  }
-  
+  /* Use Orbitron for headings and cyberpunk elements */
   h1, h2, h3, h4, h5, h6 {
-    font-family: 'Orbitron', 'Cyber', monospace;
+    font-family: 'Orbitron', sans-serif;
     font-weight: 700;
     letter-spacing: 0.05em;
     text-transform: uppercase;
+  }
+
+  .font-cyber {
+    font-family: 'Orbitron', sans-serif;
   }
 }
 
@@ -110,7 +109,8 @@
       0 0 10px hsl(var(--cyber-yellow) / 0.8),
       0 0 20px hsl(var(--cyber-yellow) / 0.6),
       0 0 30px hsl(var(--cyber-yellow) / 0.4),
-      0 0 40px hsl(var(--cyber-yellow) / 0.2);
+      0 0 40px hsl(var(--cyber-yellow) / 0.2),
+      0 0 50px hsl(var(--cyber-yellow) / 0.1);
   }
 
   .neon-text-yellow-half {
@@ -119,6 +119,18 @@
       0 0 20px hsl(var(--cyber-yellow) / 0.3),
       0 0 30px hsl(var(--cyber-yellow) / 0.2),
       0 0 40px hsl(var(--cyber-yellow) / 0.1);
+  }
+
+  .animate-pulse-neon {
+    animation: neon-pulse 2s ease-in-out infinite;
+  }
+  
+  .animate-grid-pulse {
+    animation: grid-pulse 3s ease-in-out infinite;
+  }
+  
+  .animate-flicker {
+    animation: flicker 5s infinite;
   }
   
   /* Cyber Grid Background */
@@ -230,77 +242,138 @@
   }
 
   /* Subtle Glitch Effect */
-.glitch-subtle {
-  position: relative;
-  animation: glitch-skew-subtle 1s infinite;
-}
+  .glitch-subtle {
+    position: relative;
+    animation: glitch-skew-subtle 1s infinite;
+  }
 
-.glitch-subtle::before,
-.glitch-subtle::after {
-  content: attr(data-text);
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-}
+  .glitch-subtle::before,
+  .glitch-subtle::after {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
 
-.glitch-subtle::before {
-  animation: glitch-anim-subtle 0.3s infinite;
-  color: hsl(var(--cyber-cyan));
-  z-index: -1;
-}
+  .glitch-subtle::before {
+    animation: glitch-anim-subtle 0.3s infinite;
+    color: hsl(var(--cyber-cyan));
+    z-index: -1;
+  }
 
-.glitch-subtle::after {
-  animation: glitch-anim-subtle 0.3s infinite reverse;
-  color: hsl(var(--cyber-pink));
-  z-index: -2;
-}
+  .glitch-subtle::after {
+    animation: glitch-anim-subtle 0.3s infinite reverse;
+    color: hsl(var(--cyber-pink));
+    z-index: -2;
+  }
 
-@keyframes glitch-anim-subtle {
-  0% {
-    clip-path: inset(40% 0 61% 0);
-    transform: translate(-1px, 1px);
+  @keyframes glitch-anim-subtle {
+    0% {
+      clip-path: inset(40% 0 61% 0);
+      transform: translate(-1px, 1px);
+    }
+    20% {
+      clip-path: inset(92% 0 1% 0);
+      transform: translate(1px, -1px);
+    }
+    40% {
+      clip-path: inset(43% 0 1% 0);
+      transform: translate(-1px, 1px);
+    }
+    60% {
+      clip-path: inset(25% 0 58% 0);
+      transform: translate(1px, -1px);
+    }
+    80% {
+      clip-path: inset(54% 0 7% 0);
+      transform: translate(-1px, 1px);
+    }
+    100% {
+      clip-path: inset(58% 0 43% 0);
+      transform: translate(1px, -1px);
+    }
   }
-  20% {
-    clip-path: inset(92% 0 1% 0);
-    transform: translate(1px, -1px);
-  }
-  40% {
-    clip-path: inset(43% 0 1% 0);
-    transform: translate(-1px, 1px);
-  }
-  60% {
-    clip-path: inset(25% 0 58% 0);
-    transform: translate(1px, -1px);
-  }
-  80% {
-    clip-path: inset(54% 0 7% 0);
-    transform: translate(-1px, 1px);
-  }
-  100% {
-    clip-path: inset(58% 0 43% 0);
-    transform: translate(1px, -1px);
-  }
-}
 
-@keyframes glitch-skew-subtle {
-  0% {
-    transform: skew(0deg);
+  @keyframes glitch-skew-subtle {
+    0% {
+      transform: skew(0deg);
+    }
+    10% {
+      transform: skew(-1deg);
+    }
+    20% {
+      transform: skew(1deg);
+    }
+    30% {
+      transform: skew(0deg);
+    }
+    100% {
+      transform: skew(0deg);
+    }
   }
-  10% {
-    transform: skew(-1deg);
+
+  /* Slow pulse animation for background */
+  @keyframes pulse-slow {
+    0%, 100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.8;
+    }
   }
-  20% {
-    transform: skew(1deg);
+
+  .animate-pulse-slow {
+    animation: pulse-slow 3s ease-in-out infinite;
   }
-  30% {
-    transform: skew(0deg);
+
+  @keyframes gradient-shift {
+    0%, 100% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
   }
-  100% {
-    transform: skew(0deg);
+
+  @keyframes neon-pulse {
+    0%,
+    100% {
+      text-shadow: 0 0 10px currentColor, 0 0 20px currentColor, 0 0 30px currentColor;
+    }
+    50% {
+      text-shadow: 0 0 20px currentColor, 0 0 30px currentColor, 0 0 40px currentColor, 0 0 50px currentColor;
+    }
   }
-}
+
+  @keyframes grid-pulse {
+    0%,
+    100% {
+      opacity: 0.3;
+    }
+    50% {
+      opacity: 0.6;
+    }
+  }
+
+  @keyframes flicker {
+    0%,
+    100% {
+      opacity: 1;
+    }
+    41%,
+    43% {
+      opacity: 0.8;
+    }
+    45%,
+    47% {
+      opacity: 0.9;
+    }
+    49% {
+      opacity: 0.85;
+    }
+  }
   
   /* Neon Border */
   .neon-border {
@@ -322,22 +395,22 @@
     position: relative;
     overflow: hidden;
     transition: var(--transition-cyber);
+    border: 2px solid transparent;
+    background-clip: padding-box;
   }
   
   .cyber-button::before {
     content: '';
     position: absolute;
-    top: 0;
-    left: -100%;
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(
-      90deg,
-      transparent,
-      hsl(var(--cyber-cyan) / 0.3),
-      transparent
-    );
-    transition: left 0.5s;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, #00F0FF, #FF003C, #FCEE09, #00F0FF);
+    background-size: 400% 400%;
+    z-index: -1;
+    animation: gradient-shift 3s ease infinite;
+    border-radius: inherit;
   }
   
   .cyber-button:hover::before {

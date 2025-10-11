@@ -38,18 +38,38 @@ export const Footer = () => {
           </div>
 
           {/* Quick Links */}
-          {/* <div>
+          <div>
             <h4 className="text-lg font-cyber text-foreground mb-4">QUICK LINKS</h4>
             <ul className="space-y-2">
-              {['About', 'Schedule', 'Speakers', 'Sponsors', 'Contact'].map((link) => (
-                <li key={link}>
-                  <button className="text-muted-foreground hover:text-secondary transition-colors font-mono text-sm">
-                    {'>'} {link}
+              {[
+                { name: 'About', href: '#about' },
+                { name: 'Ambassador', href: '#ambassador' },
+                { name: 'Schedule', href: '#schedule' },
+                { name: 'Events', href: '/events' },
+                { name: 'Highlights', href: '#highlights' }
+              ].map((link) => (
+                <li key={link.name}>
+                  <button 
+                    onClick={() => {
+                      if (link.href.startsWith('#')) {
+                        // For section links, use smooth scroll
+                        const element = document.querySelector(link.href);
+                        if (element) {
+                          element.scrollIntoView({ behavior: 'smooth' });
+                        }
+                      } else {
+                        // For page links, navigate directly
+                        window.location.href = link.href;
+                      }
+                    }}
+                    className="text-muted-foreground hover:text-secondary transition-colors font-mono text-sm hover:translate-x-1 transform transition-transform"
+                  >
+                    {'>'} {link.name}
                   </button>
                 </li>
               ))}
             </ul>
-          </div> */}
+          </div>
 
           {/* Contact */}
           <div>

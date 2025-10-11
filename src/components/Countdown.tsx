@@ -146,17 +146,17 @@ export const Countdown = () => {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
-              {/* SECURE YOUR SPOT */}
-              Coming Soon
+              EXPLORE EVENTS
+              {/* Coming Soon */}
             </motion.button>
             
-            {/* <motion.button
+            <motion.button
               className="cyber-button px-8 py-4 bg-transparent text-secondary font-cyber text-lg neon-border hover:bg-secondary/10 hover:scale-105 transition-all"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
               LEARN MORE
-            </motion.button> */}
+            </motion.button>
           </motion.div>
         </motion.div>
       </div>

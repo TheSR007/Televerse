@@ -2,18 +2,21 @@ import { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
-import logo from '/logo.svg';
+// In Vite, images in public folder are served from root
+const logo = '/logo.svg';
 
 export const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   const navItems = [
-    // { name: 'About', href: '#about' },
-    // { name: 'Schedule', href: '#schedule' },
-    // { name: 'Speakers', href: '#team' },
-    // { name: 'Sponsors', href: '#sponsors' },
-    // { name: 'Highlights', href: '#highlights' },
+    { name: 'About', href: '#about' },
+    { name: 'Ambassador', href: '#ambassador'},
+    { name: 'Schedule', href: '#schedule' },
+    { name: 'Events', href: 'events' },
+    // { name: 'Speakers', href: '#team' }, // Team/Ambassador
+    // { name: 'Sponsors', href: '#sponsors' }, //SPonsors
+    { name: 'Highlights', href: '#highlights' },
   ];
 
   useEffect(() => {
@@ -34,7 +37,7 @@ export const Header = () => {
 
   return (
     <motion.header
-      initial={{ y: -100 }}
+      initial={{ y: -20 }}
       animate={{ y: 0 }}
       className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
         isScrolled
@@ -42,7 +45,7 @@ export const Header = () => {
           : 'bg-transparent'
       }`}
     >
-      <nav className="container mx-auto px-4 py-4">
+      <nav className="container mx-auto px-4">
         <div className="flex items-center justify-start">
           {/* Logo */}
           <motion.button
@@ -63,7 +66,7 @@ export const Header = () => {
           </motion.button>
 
           {/* Desktop Navigation */}
-          {/* <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden md:flex items-center space-x-8 ml-auto">
             {navItems.map((item, index) => (
               <motion.button
                 key={item.name}
@@ -86,20 +89,20 @@ export const Header = () => {
             >
               Register Now
             </motion.button>
-          </div> */}
+          </div>
 
           {/* Mobile Menu Button */}
-          {/* <motion.button
-            className="md:hidden text-secondary"
+          <motion.button
+            className="md:hidden text-secondary ml-auto"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             whileTap={{ scale: 0.9 }}
           >
             {isMobileMenuOpen ? <X size={32} /> : <Menu size={32} />}
-          </motion.button> */}
+          </motion.button>
         </div>
 
         {/* Mobile Menu */}
-        {/* <AnimatePresence>
+        <AnimatePresence>
           {isMobileMenuOpen && (
             <motion.div
               initial={{ opacity: 0, height: 0 }}
@@ -128,7 +131,7 @@ export const Header = () => {
               </div>
             </motion.div>
           )}
-        </AnimatePresence> */}
+        </AnimatePresence>
       </nav>
     </motion.header>
   );

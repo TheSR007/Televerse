@@ -39,7 +39,19 @@ export const About = () => {
           <h2 className="text-4xl md:text-6xl font-cyber mb-4 neon-text">
             ABOUT TELEVERSE
           </h2>
-          <div className="h-1 w-32 bg-secondary mx-auto animate-glow" />
+          <motion.div
+            className="inline-block h-1 w-32"
+            style={{
+              background: "linear-gradient(90deg, hsl(var(--cyber-cyan)), hsl(var(--cyber-pink)), hsl(var(--cyber-yellow)))",
+            }}
+            animate={{
+              scaleX: [1, 1.5, 1],
+            }}
+            transition={{
+              duration: 2,
+              repeat: Number.POSITIVE_INFINITY,
+            }}
+          />
         </motion.div>
 
         <div className="max-w-4xl mx-auto mb-16">
