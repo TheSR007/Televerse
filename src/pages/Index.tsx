@@ -36,8 +36,8 @@ const Index = () => {
             src="/logo.mp4"
             webmSrc="/logo.webm"
             opacity={0.2} // Adjust opacity as needed
-            fallbackImage="/fallback.jpg"
-            poster="/poster.jpg"
+            fallbackImage="/logo.webp"
+            poster="/logo.webp"
           />
 
           {/* Cyber Grid Overlay - Make sure this is above the video */}
