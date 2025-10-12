@@ -107,6 +107,7 @@ export const Sponsors = () => {
               Partner with us to shape the future of technology and innovation
             </p>
             <motion.button
+              onClick={() => window.location.href = 'mailto:eteteleverse@gmail.com'}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="cyber-button px-8 py-3 bg-secondary text-secondary-foreground font-cyber neon-border hover:bg-secondary/80"
