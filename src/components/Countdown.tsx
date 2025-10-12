@@ -7,6 +7,12 @@ interface TimeLeft {
   minutes: number;
   seconds: number;
 }
+const scrollToSection = (href: string) => {
+  const element = document.querySelector(href);
+  if (element) {
+    element.scrollIntoView({ behavior: 'smooth' });
+  }
+};
 
 export const Countdown = () => {
   const [timeLeft, setTimeLeft] = useState<TimeLeft>({
@@ -142,6 +148,7 @@ export const Countdown = () => {
             className="flex flex-col md:flex-row gap-4 justify-center items-center"
           >
             <motion.button
+              onClick={() => scrollToSection('#events')}
               className="cyber-button px-8 py-4 bg-primary text-primary-foreground font-cyber text-lg neon-border hover:scale-105 transition-transform"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
@@ -151,6 +158,7 @@ export const Countdown = () => {
             </motion.button>
             
             <motion.button
+              onClick={() => scrollToSection('#about')}
               className="cyber-button px-8 py-4 bg-transparent text-secondary font-cyber text-lg neon-border hover:bg-secondary/10 hover:scale-105 transition-all"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
