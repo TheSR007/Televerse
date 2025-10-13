@@ -102,7 +102,7 @@ export const About = () => {
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-6xl font-cyber mb-4 neon-text">
-            ABOUT ETE & TELEVERSE1.0
+            ABOUT ETE & TELEVERSE 1.0
           </h2>
           <motion.div
             className="inline-block h-1 w-40"
@@ -194,12 +194,30 @@ export const About = () => {
               <div className="absolute bottom-0 right-0 w-6 h-6 border-b-2 border-r-2 border-pink-400" />
 
               {/* Event Visual */}
-              <div className="aspect-video bg-gradient-to-br from-cyan-500/20 to-pink-500/20 flex items-center justify-center mb-6">
-                <div className="text-center">
-                  <div className="text-4xl mb-4">🚀</div>
-                  <p className="text-cyan-400 font-mono">TeleVerse 1.0</p>
-                  <p className="text-pink-400 font-mono text-sm">Event Visual</p>
-                </div>
+              <div className="aspect-video bg-gradient-to-br from-cyan-500/10 to-pink-500/10 flex items-center justify-center mb-6 rounded-lg overflow-hidden border-2 border-cyan-500/30 relative group hover:border-cyan-500/50 transition-all duration-300">
+                <img 
+                  src="/event_logo.jpg" 
+                  alt="TeleVerse 1.0 Event Logo" 
+                  className="w-4/5 h-4/5 object-contain relative z-10 transition-transform duration-300 group-hover:scale-105"
+                  onError={(e) => {
+                    // Fallback in case image doesn't load
+                    e.currentTarget.style.display = 'none';
+                    const parent = e.currentTarget.parentElement!;
+                    parent.innerHTML = `
+                      <div class="text-center relative z-10">
+                        <div class="text-4xl mb-4">🚀</div>
+                        <p class="text-cyan-400 font-mono">TeleVerse 1.0</p>
+                        <p class="text-pink-400 font-mono text-sm">Event Logo</p>
+                      </div>
+                    `;
+                  }}
+                />
+                
+                {/* Corner accents */}
+                <div className="absolute top-2 left-2 w-4 h-4 border-t-2 border-l-2 border-cyan-400 opacity-60" />
+                <div className="absolute top-2 right-2 w-4 h-4 border-t-2 border-r-2 border-cyan-400 opacity-60" />
+                <div className="absolute bottom-2 left-2 w-4 h-4 border-b-2 border-l-2 border-cyan-400 opacity-60" />
+                <div className="absolute bottom-2 right-2 w-4 h-4 border-b-2 border-r-2 border-cyan-400 opacity-60" />
               </div>
 
               <h3 className="text-2xl font-cyber text-foreground mb-4 text-center neon-text">

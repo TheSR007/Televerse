@@ -12,7 +12,7 @@ export const EVENTS: Event[] = [
     location: "CUET Premises",
     category: "Techathon",
     registration_link: "https://docs.google.com/forms/",
-    image_url: "/placeholder.svg?height=400&width=600",
+    image_url: "/iotrix.svg",
   },
   {
     id: "2",
@@ -25,7 +25,7 @@ export const EVENTS: Event[] = [
     location: "CUET Premises",
     category: "CTF",
     registration_link: "https://docs.google.com/forms/",
-    image_url: "/placeholder.svg?height=400&width=600",
+    image_url: "/stealth_flag.svg",
   },
   {
     id: "3",
@@ -38,7 +38,7 @@ export const EVENTS: Event[] = [
     location: "CUET Premises",
     category: "Hackathon",
     registration_link: "https://docs.google.com/forms/",
-    image_url: "/placeholder.svg?height=400&width=600",
+    image_url: "/api_avengers.svg",
   },
   {
     id: "4",
@@ -51,7 +51,7 @@ export const EVENTS: Event[] = [
     location: "CUET Premises",
     category: "Hackathon",
     registration_link: "https://docs.google.com/forms/",
-    image_url: "/placeholder.svg?height=400&width=600",
+    image_url: "/ai_fication.svg",
   },
   // {
   //   id: "5",
