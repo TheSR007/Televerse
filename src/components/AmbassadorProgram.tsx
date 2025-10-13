@@ -195,17 +195,20 @@ export const AmbassadorProgram = () => {
                 </p>
 
                 <motion.button
-                  className="cyber-button px-8 py-4 bg-gradient-to-r from-cyan-500 to-pink-500 text-black font-cyber text-lg relative overflow-hidden group"
+                  className="cyber-button px-8 py-4 bg-[#FCEE09] text-black font-cyber text-lg relative overflow-hidden group border-2 border-[#FCEE09]"
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
                 >
-                  <span className="relative z-10 flex items-center justify-center space-x-2">
+                  <span className="relative z-10 flex items-center justify-center space-x-2 font-bold">
                     <span>Apply Now</span>
                     <ExternalLink size={20} />
                   </span>
                   
-                  {/* Animated shine effect */}
-                  <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent -skew-x-12 transform translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-1000" />
+                  {/* Glow effect */}
+                  <div className="absolute inset-0 bg-[#FCEE09] opacity-0 group-hover:opacity-70 blur-md transition-opacity duration-300 -z-10" />
+                  
+                  {/* Shine effect */}
+                  <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/50 to-transparent -skew-x-12 transform translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-1000" />
                 </motion.button>
               </div>
 
