@@ -58,6 +58,7 @@ const Index = () => {
               <Countdown />
               <About />
               <EventHighlights />
+              <SectionDivider />
               <Events />
               <SectionDivider color="hsl(var(--cyber-pink))" />
               <AmbassadorProgram />

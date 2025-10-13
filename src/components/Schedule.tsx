@@ -8,70 +8,139 @@ interface ScheduleEvent {
   id: number
   time: string
   title: string
-  speaker: string
-  location: string
-  description: string
-  type: "keynote" | "workshop" | "panel" | "networking"
+  speaker?: string
+  location?: string
+  description?: string
+  type: "cyan" | "pink" | "yellow"
 }
 
-const scheduleData: ScheduleEvent[] = [
-  {
-    id: 1,
-    time: "09:00 AM",
-    title: "Opening Ceremony",
-    speaker: "Dr. Sarah Chen",
-    location: "Main Hall",
-    description: "Welcome to TeleVerse 2025 - The Future of Digital Innovation",
-    type: "keynote",
-  },
-  {
-    id: 2,
-    time: "10:30 AM",
-    title: "AI & Machine Learning Workshop",
-    speaker: "Prof. James Wilson",
-    location: "Tech Lab A",
-    description: "Hands-on session exploring cutting-edge AI technologies",
-    type: "workshop",
-  },
-  {
-    id: 3,
-    time: "12:00 PM",
-    title: "Cybersecurity Panel Discussion",
-    speaker: "Multiple Speakers",
-    location: "Conference Room B",
-    description: "Industry experts discuss the future of digital security",
-    type: "panel",
-  },
-  {
-    id: 4,
-    time: "02:00 PM",
-    title: "Networking Session",
-    speaker: "All Attendees",
-    location: "Lounge Area",
-    description: "Connect with fellow innovators and industry leaders",
-    type: "networking",
-  },
-  {
-    id: 5,
-    time: "04:00 PM",
-    title: "Closing Keynote",
-    speaker: "Alex Rodriguez",
-    location: "Main Hall",
-    description: "The Road Ahead: Technology Trends for 2026",
-    type: "keynote",
-  },
-]
+// Schedule data for 3 days
+const scheduleData = {
+  day1: [
+    {
+      id: 1,
+      time: "09:00 AM",
+      title: "Rally",
+      location: "Main Ground",
+      description: "Opening rally to kickstart the event",
+      type: "cyan",
+    },
+    {
+      id: 2,
+      time: "10:00 AM",
+      title: "Opening Ceremony",
+      speaker: "Chief Guest & Dignitaries",
+      location: "Main Auditorium",
+      description: "Grand opening ceremony with special guests",
+      type: "pink",
+    },
+    {
+      id: 3,
+      time: "04:00 PM",
+      title: "Flashmob",
+      location: "Central Plaza",
+      description: "Surprise flashmob performance",
+      type: "yellow",
+    },
+  ],
+  day2: [
+    {
+      id: 4,
+      time: "08:00 AM",
+      title: "Final Round of National Competitions",
+      location: "Various Venues",
+      description: "Final rounds of national level competitions",
+      type: "cyan",
+    },
+    {
+      id: 5,
+      time: "04:00 PM",
+      title: "TECH TALK",
+      speaker: "Industry Experts",
+      location: "Tech Hall",
+      description: "Insightful tech talks by industry leaders",
+      type: "pink",
+    },
+    {
+      id: 6,
+      time: "05:00 PM",
+      title: "Sports",
+      location: "Sports Complex",
+      description: "Various sports competitions and activities",
+      type: "yellow",
+    },
+    {
+      id: 7,
+      time: "06:00 PM",
+      title: "ETE Reunion",
+      location: "Alumni Hall",
+      description: "Reunion for ETE alumni and current students",
+      type: "cyan",
+    },
+    {
+      id: 8,
+      time: "08:00 PM",
+      title: "Reunion Dinner",
+      location: "Grand Ballroom",
+      description: "Dinner gathering for all participants",
+      type: "pink",
+    },
+  ],
+  day3: [
+    {
+      id: 9,
+      time: "09:00 AM",
+      title: "Final Presentation of Data-Thon",
+      location: "Data Science Lab",
+      description: "Final presentations of Data-Thon projects",
+      type: "cyan",
+    },
+    {
+      id: 10,
+      time: "10:00 AM",
+      title: "Sports",
+      location: "Sports Complex",
+      description: "Final sports events and competitions",
+      type: "pink",
+    },
+    {
+      id: 11,
+      time: "05:00 PM",
+      title: "Closing Ceremony",
+      speaker: "Chief Guest & Faculty",
+      location: "Main Auditorium",
+      description: "Award ceremony and closing remarks",
+      type: "yellow",
+    },
+    {
+      id: 12,
+      time: "09:00 PM",
+      title: "Dinner",
+      location: "Main Dining Hall",
+      description: "Farewell dinner for all participants",
+      type: "cyan",
+    },
+  ],
+}
 
 const typeColors = {
-  keynote: "hsl(var(--cyber-cyan))",
-  workshop: "hsl(var(--cyber-pink))",
-  panel: "hsl(var(--cyber-yellow))",
-  networking: "hsl(var(--cyber-cyan2))",
+  cyan: "hsl(var(--cyber-cyan))",
+  pink: "hsl(var(--cyber-pink))",
+  yellow: "hsl(var(--cyber-yellow))",
 }
 
+const days = [
+  { id: "day1", label: "Day 1", date: "March 15, 2025" },
+  { id: "day2", label: "Day 2", date: "March 16, 2025" },
+  { id: "day3", label: "Day 3", date: "March 17, 2025" },
+]
+
 export function Schedule() {
+  const [selectedDay, setSelectedDay] = useState("day1")
   const [selectedEvent, setSelectedEvent] = useState<number | null>(null)
   const [hoveredEvent, setHoveredEvent] = useState<number | null>(null)
+
+  const currentEvents = scheduleData[selectedDay as keyof typeof scheduleData]
 
   return (
     <section id="schedule" className="relative py-20 overflow-hidden">
@@ -154,6 +223,31 @@ export function Schedule() {
           />
         </motion.div>
 
+        {/* Day Selection Tabs */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="flex flex-wrap justify-center gap-4 mb-12"
+        >
+          {days.map((day) => (
+            <motion.button
+              key={day.id}
+              onClick={() => setSelectedDay(day.id)}
+              className={`px-6 py-3 rounded-lg font-mono border-2 transition-all duration-300 ${
+                selectedDay === day.id
+                  ? "bg-cyber-cyan/20 border-cyber-cyan text-cyber-cyan shadow-lg shadow-cyber-cyan/30"
+                  : "border-cyber-cyan/30 text-cyber-cyan/70 hover:border-cyber-cyan hover:text-cyber-cyan"
+              }`}
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+            >
+              <div className="text-lg font-bold">{day.label}</div>
+              <div className="text-sm opacity-80">{day.date}</div>
+            </motion.button>
+          ))}
+        </motion.div>
+
         {/* Timeline */}
         <div className="max-w-4xl mx-auto relative">
           {/* Vertical timeline line */}
@@ -191,195 +285,162 @@ export function Schedule() {
           </div>
 
           {/* Events */}
-          <div className="space-y-12">
-            {scheduleData.map((event, index) => (
-              <motion.div
-                key={event.id}
-                initial={{ opacity: 0, x: index % 2 === 0 ? -50 : 50 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
-                className={`relative flex items-center ${index % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"}`}
-                onMouseEnter={() => setHoveredEvent(event.id)}
-                onMouseLeave={() => setHoveredEvent(null)}
-              >
-                {/* Timeline node */}
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={selectedDay}
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -20 }}
+              transition={{ duration: 0.3 }}
+              className="space-y-12"
+            >
+              {currentEvents.map((event, index) => (
                 <motion.div
-                  className="absolute left-8 md:left-1/2 w-6 h-6 -ml-3 rounded-full border-4 z-10"
-                  style={{
-                    borderColor: typeColors[event.type],
-                    backgroundColor: "hsl(var(--cyber-black))",
-                  }}
-                  animate={{
-                    scale: hoveredEvent === event.id ? 1.5 : 1,
-                    boxShadow:
-                      hoveredEvent === event.id
-                        ? `0 0 30px ${typeColors[event.type]}`
-                        : `0 0 10px ${typeColors[event.type]}`,
-                  }}
-                  transition={{ duration: 0.3 }}
-                />
-
-                {/* Event card */}
-                <motion.div
-                  className={`w-full md:w-[calc(50%-3rem)] ml-20 md:ml-0 ${index % 2 === 0 ? "md:mr-auto md:pr-12" : "md:ml-auto md:pl-12"}`}
-                  whileHover={{ scale: 1.02 }}
-                  onClick={() => setSelectedEvent(selectedEvent === event.id ? null : event.id)}
+                  key={event.id}
+                  initial={{ opacity: 0, x: index % 2 === 0 ? -50 : 50 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: index * 0.1 }}
+                  className={`relative flex items-center ${index % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"}`}
+                  onMouseEnter={() => setHoveredEvent(event.id)}
+                  onMouseLeave={() => setHoveredEvent(null)}
                 >
-                  <div
-                    className="relative p-6 border-2 backdrop-blur-sm cursor-pointer transition-all"
+                  {/* Timeline node */}
+                  <motion.div
+                    className="absolute left-8 md:left-1/2 w-6 h-6 -ml-3 rounded-full border-4 z-10"
                     style={{
-                      borderColor: hoveredEvent === event.id ? typeColors[event.type] : "hsl(var(--cyber-cyan))",
-                      backgroundColor: "rgba(5, 10, 14, 0.8)",
-                      boxShadow: hoveredEvent === event.id ? `0 0 30px ${typeColors[event.type]}` : "none",
+                      borderColor: typeColors[event.type],
+                      backgroundColor: "hsl(var(--cyber-black))",
                     }}
+                    animate={{
+                      scale: hoveredEvent === event.id ? 1.5 : 1,
+                      boxShadow:
+                        hoveredEvent === event.id
+                          ? `0 0 30px ${typeColors[event.type]}`
+                          : `0 0 10px ${typeColors[event.type]}`,
+                    }}
+                    transition={{ duration: 0.3 }}
+                  />
+
+                  {/* Event card */}
+                  <motion.div
+                    className={`w-full md:w-[calc(50%-3rem)] ml-20 md:ml-0 ${index % 2 === 0 ? "md:mr-auto md:pr-12" : "md:ml-auto md:pl-12"}`}
+                    whileHover={{ scale: 1.02 }}
+                    onClick={() => setSelectedEvent(selectedEvent === event.id ? null : event.id)}
                   >
-                    {/* Scan lines effect */}
-                    <motion.div
-                      className="absolute inset-0 pointer-events-none overflow-hidden"
-                      style={{
-                        background:
-                          "repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0,240,255,0.03) 2px, rgba(0,240,255,0.03) 4px)",
-                      }}
-                    />
-
-                    {/* Corner accents */}
                     <div
-                      className="absolute top-0 left-0 w-3 h-3 border-l-2 border-t-2"
-                      style={{ borderColor: typeColors[event.type] }}
-                    />
-                    <div
-                      className="absolute bottom-0 right-0 w-3 h-3 border-r-2 border-b-2"
-                      style={{ borderColor: typeColors[event.type] }}
-                    />
-
-                    {/* Event type badge */}
-                    <motion.div
-                      className="inline-block px-3 py-1 mb-3 text-xs font-mono tracking-wider border"
+                      className="relative p-6 border-2 backdrop-blur-sm cursor-pointer transition-all"
                       style={{
-                        borderColor: typeColors[event.type],
-                        color: typeColors[event.type],
-                        backgroundColor: `${typeColors[event.type]}15`,
-                      }}
-                      animate={{
-                        opacity: [0.7, 1, 0.7],
-                      }}
-                      transition={{
-                        duration: 2,
-                        repeat: Number.POSITIVE_INFINITY,
+                        borderColor: hoveredEvent === event.id ? typeColors[event.type] : "hsl(var(--cyber-cyan))",
+                        backgroundColor: "rgba(5, 10, 14, 0.8)",
+                        boxShadow: hoveredEvent === event.id ? `0 0 30px ${typeColors[event.type]}` : "none",
                       }}
                     >
-                      {event.type.toUpperCase()}
-                    </motion.div>
-
-                    {/* Time */}
-                    <div className="flex items-center gap-2 mb-2">
-                      <Clock size={16} style={{ color: "hsl(var(--cyber-cyan))" }} />
-                      <span className="font-mono text-sm" style={{ color: "hsl(var(--cyber-cyan))" }}>
-                        {event.time}
-                      </span>
-                    </div>
-
-                    {/* Title */}
-                    <h3
-                      className="text-xl md:text-2xl font-bold mb-2"
-                      style={{
-                        color: "hsl(var(--cyber-white))",
-                        textShadow: hoveredEvent === event.id ? `0 0 10px ${typeColors[event.type]}` : "none",
-                      }}
-                    >
-                      {event.title}
-                    </h3>
-
-                    {/* Speaker */}
-                    <div className="flex items-center gap-2 mb-2">
-                      <User size={16} style={{ color: "hsl(var(--cyber-pink))" }} />
-                      <span className="text-sm" style={{ color: "hsl(var(--cyber-pink))" }}>
-                        {event.speaker}
-                      </span>
-                    </div>
-
-                    {/* Location */}
-                    <div className="flex items-center gap-2 mb-3">
-                      <MapPin size={16} style={{ color: "hsl(var(--cyber-yellow))" }} />
-                      <span className="text-sm" style={{ color: "hsl(var(--cyber-yellow))" }}>
-                        {event.location}
-                      </span>
-                    </div>
-
-                    {/* Description (expandable) */}
-                    <AnimatePresence>
-                      {selectedEvent === event.id && (
-                        <motion.div
-                          initial={{ height: 0, opacity: 0 }}
-                          animate={{ height: "auto", opacity: 1 }}
-                          exit={{ height: 0, opacity: 0 }}
-                          transition={{ duration: 0.3 }}
-                          className="overflow-hidden"
-                        >
-                          <div
-                            className="pt-3 mt-3 border-t text-sm leading-relaxed"
-                            style={{
-                              borderColor: "hsl(var(--cyber-cyan))",
-                              color: "hsl(var(--cyber-white))",
-                            }}
-                          >
-                            {event.description}
-                          </div>
-                        </motion.div>
-                      )}
-                    </AnimatePresence>
-
-                    {/* Glitch effect on hover */}
-                    {hoveredEvent === event.id && (
+                      {/* Scan lines effect */}
                       <motion.div
-                        className="absolute inset-0 pointer-events-none"
+                        className="absolute inset-0 pointer-events-none overflow-hidden"
                         style={{
-                          mixBlendMode: "screen",
-                          backgroundColor: typeColors[event.type],
-                        }}
-                        animate={{
-                          opacity: [0, 0.05, 0],
-                        }}
-                        transition={{
-                          duration: 0.2,
-                          repeat: Number.POSITIVE_INFINITY,
+                          background:
+                            "repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0,240,255,0.03) 2px, rgba(0,240,255,0.03) 4px)",
                         }}
                       />
-                    )}
-                  </div>
-                </motion.div>
-              </motion.div>
-            ))}
-          </div>
-        </div>
 
-        {/* Legend */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          className="mt-16 flex flex-wrap justify-center gap-4"
-        >
-          {Object.entries(typeColors).map(([type, color]) => (
-            <div key={type} className="flex items-center gap-2 px-4 py-2 border" style={{ borderColor: color }}>
-              <motion.div
-                className="w-3 h-3 rounded-full"
-                style={{ backgroundColor: color }}
-                animate={{
-                  scale: [1, 1.2, 1],
-                }}
-                transition={{
-                  duration: 2,
-                  repeat: Number.POSITIVE_INFINITY,
-                }}
-              />
-              <span className="text-sm font-mono" style={{ color }}>
-                {type.toUpperCase()}
-              </span>
-            </div>
-          ))}
-        </motion.div>
+                      {/* Corner accents */}
+                      <div
+                        className="absolute top-0 left-0 w-3 h-3 border-l-2 border-t-2"
+                        style={{ borderColor: typeColors[event.type] }}
+                      />
+                      <div
+                        className="absolute bottom-0 right-0 w-3 h-3 border-r-2 border-b-2"
+                        style={{ borderColor: typeColors[event.type] }}
+                      />
+
+                      {/* Time */}
+                      <div className="flex items-center gap-2 mb-2">
+                        <Clock size={16} style={{ color: "hsl(var(--cyber-cyan))" }} />
+                        <span className="font-mono text-sm" style={{ color: "hsl(var(--cyber-cyan))" }}>
+                          {event.time}
+                        </span>
+                      </div>
+
+                      {/* Title */}
+                      <h3
+                        className="text-xl md:text-2xl font-bold mb-2"
+                        style={{
+                          color: "hsl(var(--cyber-white))",
+                          textShadow: hoveredEvent === event.id ? `0 0 10px ${typeColors[event.type]}` : "none",
+                        }}
+                      >
+                        {event.title}
+                      </h3>
+
+                      {/* Speaker - conditionally rendered */}
+                      {event.speaker && (
+                        <div className="flex items-center gap-2 mb-2">
+                          <User size={16} style={{ color: "hsl(var(--cyber-pink))" }} />
+                          <span className="text-sm" style={{ color: "hsl(var(--cyber-pink))" }}>
+                            {event.speaker}
+                          </span>
+                        </div>
+                      )}
+
+                      {/* Location - conditionally rendered */}
+                      {event.location && (
+                        <div className="flex items-center gap-2 mb-3">
+                          <MapPin size={16} style={{ color: "hsl(var(--cyber-yellow))" }} />
+                          <span className="text-sm" style={{ color: "hsl(var(--cyber-yellow))" }}>
+                            {event.location}
+                          </span>
+                        </div>
+                      )}
+
+                      {/* Description (expandable) */}
+                      <AnimatePresence>
+                        {selectedEvent === event.id && event.description && (
+                          <motion.div
+                            initial={{ height: 0, opacity: 0 }}
+                            animate={{ height: "auto", opacity: 1 }}
+                            exit={{ height: 0, opacity: 0 }}
+                            transition={{ duration: 0.3 }}
+                            className="overflow-hidden"
+                          >
+                            <div
+                              className="pt-3 mt-3 border-t text-sm leading-relaxed"
+                              style={{
+                                borderColor: "hsl(var(--cyber-cyan))",
+                                color: "hsl(var(--cyber-white))",
+                              }}
+                            >
+                              {event.description}
+                            </div>
+                          </motion.div>
+                        )}
+                      </AnimatePresence>
+
+                      {/* Glitch effect on hover */}
+                      {hoveredEvent === event.id && (
+                        <motion.div
+                          className="absolute inset-0 pointer-events-none"
+                          style={{
+                            mixBlendMode: "screen",
+                            backgroundColor: typeColors[event.type],
+                          }}
+                          animate={{
+                            opacity: [0, 0.05, 0],
+                          }}
+                          transition={{
+                            duration: 0.2,
+                            repeat: Number.POSITIVE_INFINITY,
+                          }}
+                        />
+                      )}
+                    </div>
+                  </motion.div>
+                </motion.div>
+              ))}
+            </motion.div>
+          </AnimatePresence>
+        </div>
       </div>
     </section>
   )

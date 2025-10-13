@@ -48,7 +48,7 @@ export const Sponsors = () => {
           />
         </motion.div>
 
-        <div className="max-w-5xl mx-auto space-y-12">
+        {/* <div className="max-w-5xl mx-auto space-y-12">
           {sponsorTiers.map((tier, tierIndex) => (
             <motion.div
               key={tier.tier}
@@ -75,7 +75,7 @@ export const Sponsors = () => {
                     <div className="absolute top-0 left-0 text-2xl text-secondary opacity-30">{'['}</div>
                     <div className="absolute bottom-0 right-0 text-2xl text-accent opacity-30">{']'}</div>
 
-                    {/* Sponsor Logo Placeholder */}
+                    {/* Sponsor Logo Placeholder 
                     <div className="h-24 flex items-center justify-center mb-4 relative">
                       <div className={`text-3xl font-cyber text-${tier.color} text-center`}>
                         {sponsor}
@@ -83,14 +83,14 @@ export const Sponsors = () => {
                       <div className="scan-line absolute inset-0 opacity-0 group-hover:opacity-100" />
                     </div>
 
-                    {/* Hover Effect */}
+                    {/* Hover Effect 
                     <div className={`absolute inset-0 bg-${tier.color}/5 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none`} />
                   </motion.div>
                 ))}
               </div>
             </motion.div>
           ))}
-        </div>
+        </div> */}
 
         {/* Become a Sponsor CTA */}
         <motion.div
@@ -103,9 +103,6 @@ export const Sponsors = () => {
             <h3 className="text-2xl font-cyber text-foreground mb-4">
               BECOME A SPONSOR
             </h3>
-            <p className="text-muted-foreground font-mono mb-6">
-              Partner with us to shape the future of technology and innovation
-            </p>
             <motion.button
               onClick={() => window.location.href = 'mailto:eteteleverse@gmail.com'}
               whileHover={{ scale: 1.05 }}

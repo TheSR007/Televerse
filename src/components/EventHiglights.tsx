@@ -143,42 +143,6 @@ export function EventHighlights() {
             )
           })}
         </div>
-
-        {/* Additional Info Section */}
-        <motion.div
-          initial={{ opacity: 0, y: 50 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          className="max-w-4xl mx-auto mt-16"
-        >
-          <div className="neon-border bg-black/40 backdrop-blur-sm p-8 text-center relative">
-            <div className="absolute top-0 left-0 w-8 h-8 border-t-2 border-l-2 border-cyan-400" />
-            <div className="absolute top-0 right-0 w-8 h-8 border-t-2 border-r-2 border-cyan-400" />
-            <div className="absolute bottom-0 left-0 w-8 h-8 border-b-2 border-l-2 border-cyan-400" />
-            <div className="absolute bottom-0 right-0 w-8 h-8 border-b-2 border-r-2 border-cyan-400" />
-
-            <h3 className="text-3xl font-cyber text-cyan-400 neon-text mb-6">
-              WHY THESE NUMBERS MATTER
-            </h3>
-            
-            <div className="grid md:grid-cols-2 gap-6 text-left">
-              <div>
-                <div className="text-cyan-400 font-mono mb-2">{'>'} SCALE</div>
-                <p className="text-cyan-200 text-sm">
-                  Join one of the largest tech events with global participation
-                </p>
-              </div>
-              <div>
-                <div className="text-cyan-400 font-mono mb-2">{'>'} IMPACT</div>
-                <p className="text-cyan-200 text-sm">
-                  Be part of a community driving real technological innovation
-                </p>
-              </div>
-            </div>
-
-            <div className="scan-line absolute inset-0 pointer-events-none" />
-          </div>
-        </motion.div>
       </div>
     </section>
   )

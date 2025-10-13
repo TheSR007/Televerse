@@ -2,7 +2,6 @@ import { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
-// In Vite, images in public folder are served from root
 const logo = '/logo.svg';
 
 export const Header = () => {
@@ -15,25 +14,27 @@ export const Header = () => {
     { name: 'Schedule', href: '#schedule' },
     { name: 'Events', href: '#events' },
     // { name: 'Speakers', href: '#team' }, // Team/Ambassador
-    // { name: 'Sponsors', href: '#sponsors' }, //SPonsors
+    { name: 'Sponsors', href: '#sponsors' }, //SPonsors
     { name: 'Highlights', href: '#highlights' },
   ];
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50);
+      setIsScrolled(window.scrollY > 10);
     };
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
   const scrollToSection = (href: string) => {
+  setIsMobileMenuOpen(false);
+  setTimeout(() => {
     const element = document.querySelector(href);
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' });
-      setIsMobileMenuOpen(false);
     }
-  };
+  }, 100);
+};
 
   return (
     <motion.header
@@ -42,7 +43,7 @@ export const Header = () => {
       className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
         isScrolled
           ? 'bg-background/80 backdrop-blur-lg border-b border-secondary/20'
-          : 'bg-transparent'
+          : 'bg-background/40 backdrop-blur-md'
       }`}
     >
       <nav className="container mx-auto px-4">
@@ -81,14 +82,14 @@ export const Header = () => {
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-secondary group-hover:w-full transition-all duration-300" />
               </motion.button>
             ))}
-            <motion.button
+            {/* <motion.button
               onClick={() => scrollToSection('#countdown')}
               className="cyber-button px-6 py-2 bg-primary text-primary-foreground font-cyber hover:bg-primary/80 neon-border"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
               Register Now
-            </motion.button>
+            </motion.button> */}
           </div>
 
           {/* Mobile Menu Button */}
@@ -108,26 +109,29 @@ export const Header = () => {
               initial={{ opacity: 0, height: 0 }}
               animate={{ opacity: 1, height: 'auto' }}
               exit={{ opacity: 0, height: 0 }}
-              className="md:hidden mt-4 border-t border-secondary/20 pt-4"
+              className="md:hidden mt-4 border-t border-secondary/20 pt-4 bg-background/95 backdrop-blur-lg"
             >
-              <div className="flex flex-col space-y-4">
+              <div className="flex flex-col space-y-4 pb-4">
                 {navItems.map((item) => (
                   <motion.button
                     key={item.name}
-                    onClick={() => scrollToSection(item.href)}
+                    onClick={() => {
+                      scrollToSection(item.href);
+                    }}
                     className="text-left text-foreground hover:text-secondary transition-colors font-mono py-2 border-l-2 border-transparent hover:border-secondary pl-4"
                     whileHover={{ x: 10 }}
+                    whileTap={{ scale: 0.95 }}
                   >
                     {'>'} {item.name}
                   </motion.button>
                 ))}
-                <motion.button
+                {/* <motion.button
                   onClick={() => scrollToSection('#countdown')}
                   className="cyber-button px-6 py-3 bg-primary text-primary-foreground font-cyber hover:bg-primary/80 neon-border text-center"
                   whileTap={{ scale: 0.95 }}
                 >
                   Register Now
-                </motion.button>
+                </motion.button> */}
               </div>
             </motion.div>
           )}

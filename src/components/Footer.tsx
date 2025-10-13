@@ -46,6 +46,7 @@ export const Footer = () => {
                 { name: 'Ambassador', href: '#ambassador' },
                 { name: 'Schedule', href: '#schedule' },
                 { name: 'Events', href: '#events' },
+                { name: 'Sponsors', href: '#sponsors' },
                 { name: 'Highlights', href: '#highlights' }
               ].map((link) => (
                 <li key={link.name}>

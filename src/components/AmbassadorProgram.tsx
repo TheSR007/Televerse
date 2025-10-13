@@ -30,11 +30,11 @@ export const AmbassadorProgram = () => {
   };
 
   return (
-    <section id="ambassador" className="relative py-20 overflow-hidden bg-gradient-to-br from-cyan-900/10 to-pink-900/10">
+    <section id="ambassador" className="relative py-20 overflow-hidden from-cyan-900/10 to-pink-900/10">
       {/* Background Effects */}
-      <div className="absolute inset-0 cyber-grid opacity-10" />
+      {/* <div className="absolute inset-0 cyber-grid opacity-10" />
       <div className="absolute inset-0 bg-gradient-to-br from-cyan-500/5 via-transparent to-pink-500/5" />
-      <div className="scan-line absolute inset-0 pointer-events-none" />
+      <div className="scan-line absolute inset-0 pointer-events-none" /> */}
       
       <div className="container mx-auto px-4 relative z-10">
         {/* Header Section */}
@@ -45,11 +45,7 @@ export const AmbassadorProgram = () => {
           className="text-center mb-16"
         >
           <h2
-            className="text-4xl md:text-6xl font-bold mb-4"
-            style={{
-              color: "hsl(var(--cyber-pink))",
-              textShadow: "0 0 20px hsl(var(--cyber-pink))",
-            }}
+            className="text-4xl md:text-6xl font-cyber mb-4 neon-text-pink"
           >
             CAMPUS AMBASSADOR
           </h2>
@@ -66,7 +62,7 @@ export const AmbassadorProgram = () => {
               repeat: Number.POSITIVE_INFINITY,
             }}
           />
-          <motion.h3 
+          {/* <motion.h3 
             className="text-xl md:text-2xl font-cyber mb-2 neon-text"
             initial={{ scale: 0.9 }}
             whileInView={{ scale: 1 }}
@@ -76,9 +72,9 @@ export const AmbassadorProgram = () => {
             <span className="block text-cyan-400">Lead.</span>
             <span className="block text-pink-400">Represent.</span>
             <span className="block text-yellow-400">Inspire.</span>
-          </motion.h3>
+          </motion.h3> */}
           
-          <motion.p 
+          {/* <motion.p 
             className="text-xl md:text-2xl text-cyan-200 max-w-4xl mx-auto font-mono mb-8"
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
@@ -87,14 +83,14 @@ export const AmbassadorProgram = () => {
           >
             Become a <span className="text-yellow-400 font-cyber">TeleVerse 1.0</span> Campus Ambassador 
             and bring the tech revolution to your campus!
-          </motion.p>
+          </motion.p> */}
 
-          <div className="h-1 w-48 bg-gradient-to-r from-cyan-400 to-pink-400 mx-auto neon-border rounded-full" />
+          {/* <div className="h-1 w-48 bg-gradient-to-r from-cyan-400 to-pink-400 mx-auto neon-border rounded-full" /> */}
         </motion.div>
 
-        <div className="grid lg:grid-cols-2 gap-12 max-w-7xl mx-auto">
+        {/* <div className="grid lg:grid-cols-2 gap-12 max-w-7xl mx-auto"> */}
           {/* Left Column - Benefits */}
-          <motion.div
+          {/* <motion.div
             initial={{ opacity: 0, x: -50 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
@@ -134,17 +130,17 @@ export const AmbassadorProgram = () => {
                 );
               })}
             </div>
-          </motion.div>
+          </motion.div> */}
 
           {/* Right Column - Mission & CTA */}
           <motion.div
             initial={{ opacity: 0, x: 50 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="space-y-8"
+            className="space-y-8 "
           >
             {/* Mission Card */}
-            <div className="neon-border bg-black/40 backdrop-blur-sm p-8 rounded-xl relative">
+            {/* <div className="neon-border bg-black/40 backdrop-blur-sm p-8 rounded-xl relative">
               <div className="absolute top-0 left-0 w-6 h-6 border-t-2 border-l-2 border-yellow-400" />
               <div className="absolute top-0 right-0 w-6 h-6 border-t-2 border-r-2 border-yellow-400" />
               <div className="absolute bottom-0 left-0 w-6 h-6 border-b-2 border-l-2 border-yellow-400" />
@@ -165,7 +161,7 @@ export const AmbassadorProgram = () => {
                   <span className="text-yellow-400 font-mono font-bold">15th October 2025</span>
                 </div>
               </div>
-            </div>
+            </div> */}
 
             {/* CTA Card */}
             <motion.div
@@ -173,7 +169,7 @@ export const AmbassadorProgram = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               whileHover={{ scale: 1.02 }}
-              className="neon-border bg-gradient-to-br from-cyan-500/10 via-purple-500/10 to-pink-500/10 p-8 rounded-xl text-center relative overflow-hidden cursor-pointer"
+              className="neon-border bg-gradient-to-br from-cyan-500/10 via-purple-500/10 to-pink-500/10 p-8 rounded-xl text-center relative overflow-hidden cursor-pointer w-full max-w-[350px] md:max-w-[400px] mx-auto"
               onClick={handleApplyClick}
             >
               {/* Animated background gradient */}
@@ -220,7 +216,7 @@ export const AmbassadorProgram = () => {
               <div className="absolute bottom-3 right-3 w-4 h-4 border-b-2 border-r-2 border-cyan-400 animate-ping" style={{ animationDelay: '1.5s' }} />
             </motion.div>
           </motion.div>
-        </div>
+        {/* </div> */}
       </div>
     </section>
   );
