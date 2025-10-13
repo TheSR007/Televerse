@@ -12,7 +12,7 @@ interface EventCardProps {
 export function EventCard({ event, index }: EventCardProps) {
   const categoryColors: Record<string, string> = {
     CTF: "hsl(var(--cyber-cyan))",
-    Competition: "hsl(var(--cyber-pink))",
+    Techathon: "hsl(var(--cyber-pink))",
     Hackathon: "hsl(var(--cyber-yellow))",
   }
 
@@ -52,9 +52,9 @@ export function EventCard({ event, index }: EventCardProps) {
             {event.category.toUpperCase()}
           </div>
 
-          <h3 className="text-2xl font-bold text-[#00FFFF] mb-3 font-mono group-hover:text-[#FFD700] transition-colors">
+          <div className="text-2xl font-bold text-[#00FFFF] mb-3 font-mono group-hover:text-[#FFD700] transition-colors">
             {event.title}
-          </h3>
+          </div>
 
           <p className="text-gray-300 mb-4 overflow-hidden" style={{
             display: '-webkit-box',
@@ -77,12 +77,6 @@ export function EventCard({ event, index }: EventCardProps) {
               <MapPin className="w-4 h-4 text-[#FFD700]" />
               <span className="font-mono">{event.location}</span>
             </div>
-            {event.max_participants && (
-              <div className="flex items-center gap-2">
-                <Users className="w-4 h-4 text-[#00FF00]" />
-                <span className="font-mono">Max: {event.max_participants}</span>
-              </div>
-            )}
           </div>
 
           {/* Hover effect line */}

@@ -7,12 +7,11 @@ export const EVENTS: Event[] = [
     slug: "iotrix",
     description:
       "A national level IoT competition that challenges participants to build innovative IoT solutions. Showcase your skills in embedded systems, sensors, and smart device integration to solve real-world problems.",
-    date: "2025-11-20",
+    date: "20 Nov 2025",
     time: "8:00 AM - 4:00 PM",
     location: "CUET Premises",
-    category: "Competition",
+    category: "Techathon",
     registration_link: "https://docs.google.com/forms/",
-    max_participants: 200,
     image_url: "/placeholder.svg?height=400&width=600",
   },
   {
@@ -21,12 +20,11 @@ export const EVENTS: Event[] = [
     slug: "stealthflags",
     description:
       "A dynamic Capture the Flag (CTF) competition designed to challenge and nurture the next generation of cybersecurity talent. Features challenges in web exploitation, cryptography, reverse engineering, forensics, binary exploitation, OSINT, and more.",
-    date: "2025-11-20",
+    date: "20 Nov 2025",
     time: "8:00 AM - 4:00 PM",
     location: "CUET Premises",
     category: "CTF",
     registration_link: "https://docs.google.com/forms/",
-    max_participants: 150,
     image_url: "/placeholder.svg?height=400&width=600",
   },
   {
@@ -35,12 +33,11 @@ export const EVENTS: Event[] = [
     slug: "api-avengers",
     description:
       "A Microservice Hackathon where developers, designers, and engineers collaborate to build end-to-end web applications using microservices architecture. Focus on containerization, orchestration, CI/CD pipeline setup, and production-ready delivery.",
-    date: "2025-11-21",
+    date: "21 Nov 2025",
     time: "8:00 AM - 6:00 PM",
     location: "CUET Premises",
     category: "Hackathon",
     registration_link: "https://docs.google.com/forms/",
-    max_participants: 100,
     image_url: "/placeholder.svg?height=400&width=600",
   },
   {
@@ -49,12 +46,11 @@ export const EVENTS: Event[] = [
     slug: "ai-fication",
     description:
       "An AI hackathon focused on creating systems that process regional dialects of Bangla. Build models that transcribe spoken dialect speech into dialect text and convert it into standardized pure Bangla text, bridging the gap in digital inclusion.",
-    date: "2025-11-22",
+    date: "22 Nov 2025",
     time: "9:00 AM - 5:00 PM",
     location: "CUET Premises",
     category: "Hackathon",
     registration_link: "https://docs.google.com/forms/",
-    max_participants: 120,
     image_url: "/placeholder.svg?height=400&width=600",
   },
   // {

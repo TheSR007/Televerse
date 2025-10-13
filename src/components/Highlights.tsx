@@ -122,9 +122,9 @@ export const Highlights = () => {
             EVENT MEMORIES
           </h2>
           <motion.div
-            className="inline-block h-1 w-32"
+            className="inline-block h-1 w-36"
             style={{
-              background: "linear-gradient(90deg, hsl(var(--cyber-cyan)), hsl(var(--cyber-pink)), hsl(var(--cyber-yellow)))",
+              background: "linear-gradient(90deg, hsl(var(--cyber-cyan)), hsl(var(--cyber-pink)))",
             }}
             animate={{
               scaleX: [1, 1.5, 1],
@@ -134,9 +134,6 @@ export const Highlights = () => {
               repeat: Number.POSITIVE_INFINITY,
             }}
           />
-          <p className="text-cyan-200 mt-4 max-w-2xl mx-auto font-mono">
-            Relive the best moments from previous TeleVerse events
-          </p>
         </motion.div>
 
         {/* Single Image Carousel */}

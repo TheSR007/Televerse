@@ -130,9 +130,9 @@ const typeColors = {
 }
 
 const days = [
-  { id: "day1", label: "Day 1", date: "March 15, 2025" },
-  { id: "day2", label: "Day 2", date: "March 16, 2025" },
-  { id: "day3", label: "Day 3", date: "March 17, 2025" },
+  { id: "day1", label: "Day 1", date: "20 Nov 2025" },
+  { id: "day2", label: "Day 2", date: "21 Nov 2025" },
+  { id: "day3", label: "Day 3", date: "22 Nov 2025" },
 ]
 
 export function Schedule() {
@@ -209,9 +209,9 @@ export function Schedule() {
             EVENT SCHEDULE
           </h2>
           <motion.div
-            className="inline-block h-1 w-32"
+            className="inline-block h-1 w-40"
             style={{
-              background: "linear-gradient(90deg, hsl(var(--cyber-cyan)), hsl(var(--cyber-pink)), hsl(var(--cyber-yellow)))",
+              background: "linear-gradient(90deg, hsl(var(--cyber-cyan)), hsl(var(--cyber-pink)) )",
             }}
             animate={{
               scaleX: [1, 1.5, 1],

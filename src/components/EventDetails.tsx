@@ -70,12 +70,6 @@ export function EventDetail() {
                 <MapPin className="w-5 h-5 text-[#FFD700]" />
                 <span className="font-mono text-gray-300">{event.location}</span>
               </div>
-              {event.max_participants && (
-                <div className="flex items-center gap-3">
-                  <Users className="w-5 h-5 text-[#00FF00]" />
-                  <span className="font-mono text-gray-300">Max Participants: {event.max_participants}</span>
-                </div>
-              )}
             </div>
 
             {/* Google Form Registration Button */}

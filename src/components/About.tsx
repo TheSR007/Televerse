@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Users, Calendar, MapPin, Trophy, Code, Cpu, Shield, Brain } from 'lucide-react';
+import { Users, Zap, MapPin, Trophy, Code, Cpu, Shield, Brain, Calendar, GamepadIcon, Mic, BookOpen, Network } from 'lucide-react';
 
 const stats = [
   {
@@ -10,14 +10,14 @@ const stats = [
   },
   {
     icon: Trophy,
-    number: "10+",
-    label: "Events",
+    number: "360K",
+    label: "Prizepool",
     color: "hsl(var(--cyber-yellow))",
   },
   {
-    icon: Calendar,
-    number: "3",
-    label: "Days",
+    icon: Zap,
+    number: "10+",
+    label: "Events",
     color: "hsl(var(--cyber-pink))",
   },
   {
@@ -55,6 +55,39 @@ const competitions = [
   },
 ];
 
+const highlights = [
+  {
+    icon: Mic,
+    title: "TalkByte & Seminars",
+    description: "Industry experts sharing insights on emerging technologies",
+  },
+  {
+    icon: GamepadIcon,
+    title: "Gaming & Sports",
+    description: "FIFA, eFootball, Chess, and Cricket tournaments",
+  },
+  {
+    icon: Calendar,
+    title: "ETE Reunion",
+    description: "Networking with alumni and industry professionals",
+  },
+  {
+    icon: Users,
+    title: "Cultural Night",
+    description: "Celebrations with performances and entertainment",
+  },
+  {
+    icon: BookOpen,
+    title: "Publication",
+    description: "TeleTales - Official department magazine",
+  },
+  {
+    icon: Network,
+    title: "Networking",
+    description: "Connect with 5000+ participants from 20+ universities",
+  },
+];
+
 export const About = () => {
   return (
     <section id="about" className="relative py-20 overflow-hidden">
@@ -69,15 +102,15 @@ export const About = () => {
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-6xl font-cyber mb-4 neon-text">
-            ABOUT TELEVERSE
+            ABOUT ETE & TELEVERSE1.0
           </h2>
           <motion.div
-            className="inline-block h-1 w-32"
+            className="inline-block h-1 w-40"
             style={{
-              background: "linear-gradient(90deg, hsl(var(--cyber-cyan)), hsl(var(--cyber-pink)), hsl(var(--cyber-yellow)))",
+              background: "linear-gradient(90deg, hsl(var(--cyber-cyan)), hsl(var(--cyber-pink)))",
             }}
             animate={{
-              scaleX: [1, 1.5, 1],
+              scaleX: [1, 1.8, 1],
             }}
             transition={{
               duration: 2,
@@ -86,7 +119,7 @@ export const About = () => {
           />
         </motion.div>
 
-        {/* Main Content - Image on right for desktop, below for mobile */}
+        {/* Main Content */}
         <div className="flex flex-col lg:flex-row gap-12 items-center mb-16">
           {/* Text Content */}
           <motion.div
@@ -101,14 +134,14 @@ export const About = () => {
               <div className="absolute bottom-0 left-0 w-8 h-8 border-b-2 border-l-2 border-cyan-400" />
               <div className="absolute bottom-0 right-0 w-8 h-8 border-b-2 border-r-2 border-cyan-400" />
 
-              <p className="text-lg md:text-xl text-foreground font-mono leading-relaxed mb-6">
-                <span className="text-cyan-400">{'>'}</span> TeleVerse 1.0 is the flagship event organized by the Department of Electronics and Telecommunication Engineering (ETE), CUET. This premier gathering brings together students, researchers, and industry professionals to showcase innovations, exchange knowledge, and participate in cutting-edge technical competitions.
+              <p className="text-base md:text-lg lg:text-xl text-foreground leading-relaxed mb-6">
+                <span className="text-cyan-400">{'>'}</span> Today, we are at the peak of the information technology age, and communication engineering plays a vital role in today's rapidly changing world. In this prospect, CUET has launched Department of Electronics and Telecommunication Engineering (ETE) in the year 2012. The vision of this department is to make great contribution by producing efficient and resourceful engineers with research and development capabilities.
               </p>
-              <p className="text-lg md:text-xl text-muted-foreground font-mono leading-relaxed mb-6">
-                <span className="text-cyan-400">{'>'}</span> With the theme "SHAPED BY SIGNAL. RULED BY CODE", we're creating a dynamic platform for technical excellence, networking, and collaboration between academia and industry.
+              <p className="text-base md:text-lg lg:text-xl text-foreground leading-relaxed mb-6">
+                <span className="text-cyan-400">{'>'}</span> TeleVerse 1.0 is a technology festival hosted by CUET ETE, designed to bring together the brightest minds in electronics and telecommunications. The event challenges participants in national-level competitions including IOTrix, StealthFlags, API Avengers, and AI-Fications.
               </p>
-              <p className="text-lg md:text-xl text-muted-foreground font-mono leading-relaxed">
-                <span className="text-cyan-400">{'>'}</span> Join us from November 20-22, 2025 at CUET premises for an unforgettable experience in innovation and technology.
+              <p className="text-base md:text-lg lg:text-xl text-foreground leading-relaxed">
+                <span className="text-cyan-400">{'>'}</span> With an expected participation of 3,000+ students and 360k prizepool, this flagship event is set to be a groundbreaking moment in Bangladesh's technology landscape, fostering innovation and collaboration across universities nationwide.
               </p>
 
               <div className="scan-line absolute inset-0 pointer-events-none" />
@@ -160,7 +193,7 @@ export const About = () => {
               <div className="absolute bottom-0 left-0 w-6 h-6 border-b-2 border-l-2 border-pink-400" />
               <div className="absolute bottom-0 right-0 w-6 h-6 border-b-2 border-r-2 border-pink-400" />
 
-              {/* Placeholder for event image - replace with actual image */}
+              {/* Event Visual */}
               <div className="aspect-video bg-gradient-to-br from-cyan-500/20 to-pink-500/20 flex items-center justify-center mb-6">
                 <div className="text-center">
                   <div className="text-4xl mb-4">🚀</div>
@@ -211,7 +244,7 @@ export const About = () => {
           </motion.div>
         </div>
 
-        {/* Additional Highlights */}
+        {/* Event Highlights */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -229,52 +262,22 @@ export const About = () => {
             </h3>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              <div className="space-y-4">
-                <div className="flex items-start gap-3">
-                  <span className="text-cyan-400 font-mono">{'>'}</span>
-                  <div>
-                    <h4 className="text-foreground font-mono font-bold">Tech Talks & Seminars</h4>
-                    <p className="text-muted-foreground text-sm">Industry experts sharing insights on emerging technologies</p>
+              {highlights.map((highlight, index) => {
+                const Icon = highlight.icon;
+                return (
+                  <div key={index} className="flex items-start gap-3">
+                    <Icon className="w-5 h-5 text-cyan-400 mt-0.5 flex-shrink-0" />
+                    <div>
+                      <h4 className="text-foreground font-mono font-bold text-base md:text-lg">
+                        {highlight.title}
+                      </h4>
+                      <p className="text-muted-foreground text-sm md:text-base">
+                        {highlight.description}
+                      </p>
+                    </div>
                   </div>
-                </div>
-                <div className="flex items-start gap-3">
-                  <span className="text-cyan-400 font-mono">{'>'}</span>
-                  <div>
-                    <h4 className="text-foreground font-mono font-bold">Gaming & Sports</h4>
-                    <p className="text-muted-foreground text-sm">FIFA, eFootball, Chess, and Cricket tournaments</p>
-                  </div>
-                </div>
-                <div className="flex items-start gap-3">
-                  <span className="text-cyan-400 font-mono">{'>'}</span>
-                  <div>
-                    <h4 className="text-foreground font-mono font-bold">ETE Reunion</h4>
-                    <p className="text-muted-foreground text-sm">Networking with alumni and industry professionals</p>
-                  </div>
-                </div>
-              </div>
-              <div className="space-y-4">
-                <div className="flex items-start gap-3">
-                  <span className="text-cyan-400 font-mono">{'>'}</span>
-                  <div>
-                    <h4 className="text-foreground font-mono font-bold">Cultural Night</h4>
-                    <p className="text-muted-foreground text-sm">Celebrations with performances and entertainment</p>
-                  </div>
-                </div>
-                <div className="flex items-start gap-3">
-                  <span className="text-cyan-400 font-mono">{'>'}</span>
-                  <div>
-                    <h4 className="text-foreground font-mono font-bold">Publication</h4>
-                    <p className="text-muted-foreground text-sm">TeleTales - Official department magazine</p>
-                  </div>
-                </div>
-                <div className="flex items-start gap-3">
-                  <span className="text-cyan-400 font-mono">{'>'}</span>
-                  <div>
-                    <h4 className="text-foreground font-mono font-bold">Networking</h4>
-                    <p className="text-muted-foreground text-sm">Connect with 5000+ participants from 20+ universities</p>
-                  </div>
-                </div>
-              </div>
+                );
+              })}
             </div>
 
             <div className="scan-line absolute inset-0 pointer-events-none" />

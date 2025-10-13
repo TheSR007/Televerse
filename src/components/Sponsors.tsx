@@ -34,9 +34,9 @@ export const Sponsors = () => {
             OUR SPONSORS
           </h2>
           <motion.div
-            className="inline-block h-1 w-32"
+            className="inline-block h-1 w-40"
             style={{
-              background: "linear-gradient(90deg, hsl(var(--cyber-cyan)), hsl(var(--cyber-pink)), hsl(var(--cyber-yellow)))",
+              background: "linear-gradient(90deg, hsl(var(--cyber-cyan)), hsl(var(--cyber-pink)))",
             }}
             animate={{
               scaleX: [1, 1.5, 1],

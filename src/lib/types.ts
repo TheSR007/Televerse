@@ -9,5 +9,4 @@ export interface Event {
   category: string
   registration_link: string
   image_url?: string
-  max_participants?: number
 }
