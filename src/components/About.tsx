@@ -84,7 +84,7 @@ const highlights = [
   {
     icon: Network,
     title: "Networking",
-    description: "Connect with 5000+ participants from 20+ universities",
+    description: "Connect with 3000+ participants from 20+ universities",
   },
 ];
 
@@ -120,24 +120,24 @@ export const About = () => {
         </motion.div>
 
         {/* Main Content */}
-        <div className="flex flex-col lg:flex-row gap-12 items-center mb-16">
+        <div className="flex flex-col lg:flex-row gap-8 items-stretch mb-16">
           {/* Text Content */}
           <motion.div
             initial={{ opacity: 0, x: -50 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="flex-1"
+            className="flex-1 flex flex-col"
           >
-            <div className="neon-border bg-card p-8 md:p-12 relative group mb-8">
-              <div className="absolute top-0 left-0 w-8 h-8 border-t-2 border-l-2 border-cyan-400" />
-              <div className="absolute top-0 right-0 w-8 h-8 border-t-2 border-r-2 border-cyan-400" />
-              <div className="absolute bottom-0 left-0 w-8 h-8 border-b-2 border-l-2 border-cyan-400" />
-              <div className="absolute bottom-0 right-0 w-8 h-8 border-b-2 border-r-2 border-cyan-400" />
+            <div className="neon-border bg-card p-6 md:p-8 relative group flex-1 mb-6">
+              <div className="absolute top-0 left-0 w-6 h-6 border-t-2 border-l-2 border-cyan-400" />
+              <div className="absolute top-0 right-0 w-6 h-6 border-t-2 border-r-2 border-cyan-400" />
+              <div className="absolute bottom-0 left-0 w-6 h-6 border-b-2 border-l-2 border-cyan-400" />
+              <div className="absolute bottom-0 right-0 w-6 h-6 border-b-2 border-r-2 border-cyan-400" />
 
-              <p className="text-base md:text-lg lg:text-xl text-foreground leading-relaxed mb-6">
-                <span className="text-cyan-400">{'>'}</span> Today, we are at the peak of the information technology age, and communication engineering plays a vital role in today's rapidly changing world. In this prospect, CUET has launched Department of Electronics and Telecommunication Engineering (ETE) in the year 2012. The vision of this department is to make great contribution by producing efficient and resourceful engineers with research and development capabilities.
+              <p className="text-base md:text-lg lg:text-xl text-foreground leading-relaxed mb-4">
+                <span className="text-cyan-400">{'>'}</span> In today's information technology era, communication engineering is crucial. CUET established the Electronics and Telecommunication Engineering (ETE) department in 2012 to develop skilled engineers with strong research and innovation capabilities.
               </p>
-              <p className="text-base md:text-lg lg:text-xl text-foreground leading-relaxed mb-6">
+              <p className="text-base md:text-lg lg:text-xl text-foreground leading-relaxed mb-4">
                 <span className="text-cyan-400">{'>'}</span> TeleVerse 1.0 is a technology festival hosted by CUET ETE, designed to bring together the brightest minds in electronics and telecommunications. The event challenges participants in national-level competitions including IOTrix, StealthFlags, API Avengers, and AI-Fications.
               </p>
               <p className="text-base md:text-lg lg:text-xl text-foreground leading-relaxed">
@@ -185,9 +185,9 @@ export const About = () => {
             initial={{ opacity: 0, x: 50 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="flex-1"
+            className="flex-1 flex flex-col"
           >
-            <div className="neon-border bg-card p-6 relative group">
+            <div className="neon-border bg-card p-6 relative group flex-1">
               <div className="absolute top-0 left-0 w-6 h-6 border-t-2 border-l-2 border-pink-400" />
               <div className="absolute top-0 right-0 w-6 h-6 border-t-2 border-r-2 border-pink-400" />
               <div className="absolute bottom-0 left-0 w-6 h-6 border-b-2 border-l-2 border-pink-400" />
@@ -198,16 +198,18 @@ export const About = () => {
                 <img 
                   src="/event_logo.jpg" 
                   alt="TeleVerse 1.0 Event Logo" 
-                  className="w-4/5 h-4/5 object-contain relative z-10 transition-transform duration-300 group-hover:scale-105"
+                  className="w-full h-full object-fit relative z-10 transition-transform duration-300 group-hover:scale-110"
                   onError={(e) => {
                     // Fallback in case image doesn't load
                     e.currentTarget.style.display = 'none';
                     const parent = e.currentTarget.parentElement!;
                     parent.innerHTML = `
-                      <div class="text-center relative z-10">
-                        <div class="text-4xl mb-4">🚀</div>
-                        <p class="text-cyan-400 font-mono">TeleVerse 1.0</p>
-                        <p class="text-pink-400 font-mono text-sm">Event Logo</p>
+                      <div class="text-center relative z-10 w-full h-full flex items-center justify-center">
+                        <div>
+                          <div class="text-4xl mb-4">🚀</div>
+                          <p class="text-cyan-400 font-mono">TeleVerse 1.0</p>
+                          <p class="text-pink-400 font-mono text-sm">Event Logo</p>
+                        </div>
                       </div>
                     `;
                   }}

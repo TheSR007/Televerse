@@ -228,11 +228,11 @@ export const Highlights = () => {
               </button>
 
               {/* Image Counter */}
-              <div className="absolute top-4 right-4 z-20 bg-black/50 backdrop-blur-sm px-3 py-1 rounded-full">
+              {/* <div className="absolute top-4 right-4 z-20 bg-black/50 backdrop-blur-sm px-3 py-1 rounded-full">
                 <span className="text-cyan-400 font-mono text-sm">
                   {currentIndex + 1} / {eventPhotos.length}
                 </span>
-              </div>
+              </div> */}
             </motion.div>
           </div>
 

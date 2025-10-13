@@ -64,7 +64,7 @@ export function EventCard({ event, index }: EventCardProps) {
             {event.description}
           </p>
 
-          <div className="space-y-2 text-sm text-gray-400">
+          {/* <div className="space-y-2 text-sm text-gray-400">
             <div className="flex items-center gap-2">
               <Calendar className="w-4 h-4 text-[#00FFFF]" />
               <span className="font-mono">{event.date}</span>
@@ -77,7 +77,7 @@ export function EventCard({ event, index }: EventCardProps) {
               <MapPin className="w-4 h-4 text-[#FFD700]" />
               <span className="font-mono">{event.location}</span>
             </div>
-          </div>
+          </div> */}
 
           {/* Hover effect line */}
           <div className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-[#00FFFF] via-[#FF1493] to-[#FFD700] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left" />

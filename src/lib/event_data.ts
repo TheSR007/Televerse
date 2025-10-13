@@ -42,7 +42,7 @@ export const EVENTS: Event[] = [
   },
   {
     id: "4",
-    title: "AI-fication",
+    title: "AI-Fication",
     slug: "ai-fication",
     description:
       "An AI hackathon focused on creating systems that process regional dialects of Bangla. Build models that transcribe spoken dialect speech into dialect text and convert it into standardized pure Bangla text, bridging the gap in digital inclusion.",
