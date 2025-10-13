@@ -5,7 +5,6 @@ import { LoadingScreen } from '@/components/LoadingScreen';
 import { Header } from '@/components/Header';
 import { Countdown } from '@/components/Countdown';
 import { About } from '@/components/About';
-import { EventHighlights } from '@/components/EventHiglights';
 import { Events } from '@/components/Events';
 import { AmbassadorProgram } from '@/components/AmbassadorProgram';
 import { SectionDivider } from '@/components/SectionDivider';
@@ -57,7 +56,6 @@ const Index = () => {
             <main>
               <Countdown />
               <About />
-              <EventHighlights />
               <SectionDivider />
               <Events />
               <SectionDivider color="hsl(var(--cyber-pink))" />
