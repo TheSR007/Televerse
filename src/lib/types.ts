@@ -7,25 +7,7 @@ export interface Event {
   time: string
   location: string
   category: string
+  registration_link: string
   image_url?: string
   max_participants?: number
-}
-
-export interface Registration {
-  id: string
-  event_id: string
-  name: string
-  email: string
-  phone: string
-  college: string
-  year: string
-  created_at: string
-}
-
-export interface RegistrationForm {
-  name: string
-  email: string
-  phone: string
-  college: string
-  year: string
 }
