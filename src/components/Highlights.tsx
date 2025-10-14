@@ -204,7 +204,7 @@ export const Highlights = () => {
               </motion.div>
 
               {/* Navigation Arrows - Positioned on top of image */}
-              <button
+              {/* <button
                 onClick={prevImage}
                 className="absolute left-4 top-1/2 transform -translate-y-1/2 z-20 bg-black/30 hover:bg-cyan-500/40 p-3 md:p-4 rounded-full backdrop-blur-sm transition-all duration-300 group"
               >
@@ -230,7 +230,7 @@ export const Highlights = () => {
                 >
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                 </svg>
-              </button>
+              </button> */}
 
               {/* Image Counter */}
               {/* <div className="absolute top-4 right-4 z-20 bg-black/50 backdrop-blur-sm px-3 py-1 rounded-full">
