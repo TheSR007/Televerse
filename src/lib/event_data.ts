@@ -48,10 +48,10 @@ export const EVENTS: Event[] = [
   },
   {
     id: "4",
-    title: "AI-Fication",
+    title: "AI-FICATION",
     slug: "ai-fication",
     description:
-      "An AI hackathon focused on creating systems that process regional dialects of Bangla. Build models that transcribe spoken dialect speech into dialect text and convert it into standardized pure Bangla text, bridging the gap in digital inclusion.",
+      "An AI hackathon where innovation meets intelligence — AI-FICATION empowers the next generation to redefine what’s possible with AI. Join the hackathon and be part of the movement shaping tomorrow’s intelligent world.",
     date: "22 Nov 2025",
     time: "9:00 AM - 5:00 PM",
     location: "CUET Premises",

@@ -74,7 +74,7 @@ const AIFication = () => {
             <motion.div 
               className="absolute top-4 right-4 w-16 h-16 sm:w-20 sm:h-20 lg:w-24 lg:h-24 z-10 opacity-80 group-hover:opacity-100 transition-all duration-300"
               whileHover={{ 
-                scale: 1.15,
+                scale: 1.3,
                 rotate: 5
               }}
             >
@@ -106,12 +106,12 @@ const AIFication = () => {
 
               {/* Title */}
               <div className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold font-mono text-[#00F0FF] mb-3 lg:mb-4 neon-text">
-                AI-Fication
+                AI-FICATION
               </div>
               
               {/* Tagline */}
               <p className="text-2xl font-mono text-[#FFD700] mb-3 lg:mb-4 neon-text-yellow">
-                Transform the world with perceptrons
+                Transform the world with perceptron
               </p>
               
               {/* Description */}
@@ -181,31 +181,26 @@ const AIFication = () => {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="bg-black/50 backdrop-blur-sm border-2 border-[#FFD700]/20 p-8 mb-8"
           >
-            <h2 className="text-3xl font-mono text-[#FFD700] mb-6 neon-text-yellow">Prize Breakdown (Total: 60,000 Tk)</h2>
+            <h2 className="text-3xl font-mono text-[#FFD700] mb-6 neon-text-yellow">Prize Breakdown (Total: 70,000 Tk)</h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 text-gray-300">
               <div className="text-center p-4 border border-[#FFD700]/30 rounded-lg">
                 <Trophy className="w-8 h-8 text-[#FFD700] mx-auto mb-2" />
                 <h3 className="text-xl font-mono text-[#FFD700]">Champion</h3>
-                <p className="text-2xl font-bold text-white">20,000 Tk</p>
+                <p className="text-2xl font-bold text-white">30,000 Tk</p>
               </div>
               <div className="text-center p-4 border border-[#C0C0C0]/30 rounded-lg">
                 <Trophy className="w-8 h-8 text-[#C0C0C0] mx-auto mb-2" />
                 <h3 className="text-xl font-mono text-[#C0C0C0]">1st Runner-up</h3>
-                <p className="text-2xl font-bold text-white">15,000 Tk</p>
+                <p className="text-2xl font-bold text-white">20,000 Tk</p>
               </div>
               <div className="text-center p-4 border border-[#CD7F32]/30 rounded-lg">
                 <Trophy className="w-8 h-8 text-[#CD7F32] mx-auto mb-2" />
                 <h3 className="text-xl font-mono text-[#CD7F32]">2nd Runner-up</h3>
-                <p className="text-2xl font-bold text-white">12,000 Tk</p>
+                <p className="text-2xl font-bold text-white">15,000 Tk</p>
               </div>
               <div className="text-center p-4 border border-[#00FFFF]/30 rounded-lg">
                 <Trophy className="w-8 h-8 text-[#00FFFF] mx-auto mb-2" />
-                <h3 className="text-xl font-mono text-[#00FFFF]">3rd Runner-up</h3>
-                <p className="text-2xl font-bold text-white">8,000 Tk</p>
-              </div>
-              <div className="text-center p-4 border border-[hsl(var(--cyber-yellow))]/30 rounded-lg">
-                <Trophy className="w-8 h-8 text-[hsl(var(--cyber-yellow))] mx-auto mb-2" />
-                <h3 className="text-xl font-mono text-[hsl(var(--cyber-yellow))]">CUET Rising Team</h3>
+                <h3 className="text-xl font-mono text-[#00FFFF]">CUET Rising Team</h3>
                 <p className="text-2xl font-bold text-white">5,000 Tk</p>
               </div>
             </div>
@@ -231,7 +226,7 @@ const AIFication = () => {
               <div className="grid md:grid-cols-3 gap-4 mb-6">
                 <div className="flex items-center gap-3 text-gray-300">
                   <Calendar className="w-5 h-5 text-[#00FFFF]" />
-                  <span className="font-mono">Nov 8 - 17, 2025</span>
+                  <span className="font-mono">Nov 7, 2025</span>
                 </div>
                 <div className="flex items-center gap-3 text-gray-300">
                   <Clock className="w-5 h-5 text-[hsl(var(--cyber-yellow))]" />
@@ -259,9 +254,18 @@ const AIFication = () => {
               <h3 className="text-xl font-mono text-[#FFD700] mb-4">Online Phase Results Announcement</h3>
               <div className="flex items-center gap-3 text-gray-300 mb-2">
                 <Calendar className="w-5 h-5 text-[#FFD700]" />
-                <span className="font-mono">November 18, 2025</span>
+                <span className="font-mono">TBA</span>
               </div>
-              <p className="text-gray-300">Results published on Kaggle based on submitted solutions</p>
+              <p className="text-gray-300">Results published on Kaggle based on Private test Score.</p>
+            </div>
+
+            {/* Submission Deadline */}
+            <div className="bg-black/50 backdrop-blur-sm border-2 border-[#FFD700]/30 p-6 mb-8">
+              <h3 className="text-xl font-mono text-[#FFD700] mb-4">Resources Submission Deadline</h3>
+              <div className="flex items-center gap-3 text-gray-300 mb-2">
+                <Calendar className="w-5 h-5 text-[#FFD700]" />
+                <span className="font-mono">November 18, 00:00 </span>
+              </div>
             </div>
 
             {/* Top Teams Announcement */}
@@ -271,7 +275,7 @@ const AIFication = () => {
                 <Calendar className="w-5 h-5 text-[hsl(var(--cyber-yellow))]" />
                 <span className="font-mono">November 19, 2025</span>
               </div>
-              <p className="text-gray-300">Selection based on submitted notebooks and documentation quality</p>
+              <p className="text-gray-300">Selection will be made on the basis of online phase results and originality of the submitted resources</p>
             </div>
 
             {/* Phase 2 */}
@@ -297,8 +301,8 @@ const AIFication = () => {
                   <span className="font-mono">CUET Premises</span>
                 </div>
               </div> */}
-
-              <button className="px-6 py-3 bg-[hsl(var(--cyber-yellow))] text-white font-mono font-bold hover:bg-[#FF0066] transition-colors">
+              <br></br>
+              <button className="px-6 py-3 bg-[hsl(var(--cyber-yellow))] text-black font-mono font-bold transition-colors">
                 Finish Phase 1 First!
               </button>
             </div>
@@ -311,31 +315,85 @@ const AIFication = () => {
             transition={{ duration: 0.6, delay: 0.8 }}
             className="grid md:grid-cols-2 gap-8 mb-12"
           >
-            <div className="bg-black/50 backdrop-blur-sm border-2 border-[#00FFFF]/20 p-6">
-              <h3 className="text-2xl font-mono text-[#00FFFF] mb-4">Problem Domain</h3>
-              <div className="space-y-2 text-gray-300">
-                <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-[#00FFFF] rounded-full" />
-                  Text classification (spam, sentiment)
+          <div className="bg-black/50 backdrop-blur-sm border-2 border-[#00FFFF]/20 p-6">
+            <h3 className="text-2xl font-mono text-[#00FFFF] mb-4">Problem Domain</h3>
+            
+            <div className="space-y-4 text-gray-300">
+              {/* Text-based */}
+              <div>
+                <div className="flex items-center gap-2 mb-2">
+                  <div className="w-3 h-3 bg-[#00FFFF] rounded-full" />
+                  <span className="font-mono text-[#00FFFF]">Text-based:</span>
                 </div>
-                <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-[#00FFFF] rounded-full" />
-                  Named Entity Recognition (NER)
+                <div className="ml-5 space-y-1">
+                  <div className="flex items-center gap-2">
+                    <span className="text-[#00FFFF] text-xs">a.</span>
+                    Text classification (spam, sentiment)
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span className="text-[#00FFFF] text-xs">b.</span>
+                    Text translation
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span className="text-[#00FFFF] text-xs">c.</span>
+                    Text summarization and generation
+                  </div>
                 </div>
-                <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-[#00FFFF] rounded-full" />
-                  Speech-to-text transcription
+              </div>
+
+              {/* Vision-based */}
+              <div>
+                <div className="flex items-center gap-2 mb-2">
+                  <div className="w-3 h-3 bg-[#00FFFF] rounded-full" />
+                  <span className="font-mono text-[#00FFFF]">Vision-based:</span>
                 </div>
-                <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-[#00FFFF] rounded-full" />
-                  Image classification and object detection
+                <div className="ml-5 space-y-1">
+                  <div className="flex items-center gap-2">
+                    <span className="text-[#00FFFF] text-xs">a.</span>
+                    Optical Character Recognition (OCR)
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span className="text-[#00FFFF] text-xs">b.</span>
+                    Image classification and object detection
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span className="text-[#00FFFF] text-xs">c.</span>
+                    Activity and action recognition in video
+                  </div>
                 </div>
-                <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-[#00FFFF] rounded-full" />
-                  Emotion recognition from voice
+              </div>
+
+              {/* Speech & Audio-based */}
+              <div>
+                <div className="flex items-center gap-2 mb-2">
+                  <div className="w-3 h-3 bg-[#00FFFF] rounded-full" />
+                  <span className="font-mono text-[#00FFFF]">Speech & Audio-based:</span>
+                </div>
+                <div className="ml-5 space-y-1">
+                  <div className="flex items-center gap-2">
+                    <span className="text-[#00FFFF] text-xs">a.</span>
+                    Speaker identification
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span className="text-[#00FFFF] text-xs">b.</span>
+                    Emotion recognition from voice
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span className="text-[#00FFFF] text-xs">c.</span>
+                    Speech-to-text transcription
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span className="text-[#00FFFF] text-xs">d.</span>
+                    Voice command detection
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span className="text-[#00FFFF] text-xs">e.</span>
+                    Speech synthesis (Text-to-Speech)
+                  </div>
                 </div>
               </div>
             </div>
+          </div>
 
             <div className="bg-black/50 backdrop-blur-sm border-2 border-[hsl(var(--cyber-yellow))]/20 p-6">
               <h3 className="text-2xl font-mono text-[hsl(var(--cyber-yellow))] mb-4">Key Rules</h3>
@@ -374,11 +432,11 @@ const AIFication = () => {
             <h3 className="text-2xl font-mono text-[#FFD700] mb-4">Need Help?</h3>
             <p className="text-gray-300 mb-4">Contact us for any queries about the competition</p>
             <div className="flex justify-center gap-6">
-              <a href="mailto:contact@televerse.com" className="flex items-center gap-2 text-[#00FFFF] hover:underline">
+              <a href="mailto:sayeem26s@gmail.com" className="flex items-center gap-2 text-[#00FFFF] hover:underline">
                 <Mail className="w-5 h-5" />
                 Email Us
               </a>
-              <a href="tel:+880XXXXXXXXXX" className="flex items-center gap-2 text-[#00FFFF] hover:underline">
+              <a href="tel:+8801313264635" className="flex items-center gap-2 text-[#00FFFF] hover:underline">
                 <Phone className="w-5 h-5" />
                 Call Us
               </a>

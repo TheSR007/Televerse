@@ -49,7 +49,7 @@ const competitions = [
   },
   {
     icon: Brain,
-    title: "AI-fication",
+    title: "AI-FICATION",
     description: "AI & Machine Learning Challenge",
     color: "hsl(var(--cyber-cyan2))",
   },
