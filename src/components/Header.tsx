@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
-const logo = '/logo.svg';
+const logo = '/logo.webp';
 
 export const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -15,7 +15,7 @@ export const Header = () => {
     { name: 'Events', href: '#events' },
     // { name: 'Speakers', href: '#team' }, // Team/Ambassador
     { name: 'Sponsors', href: '#sponsors' }, //SPonsors
-    { name: 'Highlights', href: '#highlights' },
+    { name: 'Memories', href: '#memories' },
   ];
 
   useEffect(() => {

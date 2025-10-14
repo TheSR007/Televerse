@@ -11,7 +11,7 @@ import { SectionDivider } from '@/components/SectionDivider';
 import { Schedule } from '@/components/Schedule';
 import { Team } from '@/components/Team';
 import { Sponsors } from '@/components/Sponsors';
-import { Highlights } from '@/components/Highlights';
+import { Memories } from '@/components/Memories';
 import { Footer } from '@/components/Footer';
 
 const Index = () => {
@@ -39,8 +39,8 @@ const Index = () => {
             src="/logo.mp4"
             webmSrc="/logo.webm"
             opacity={0.2} // Adjust opacity as needed
-            fallbackImage="/logo.webp"
-            poster="/logo.webp"
+            fallbackImage="/poster.webp"
+            poster="/poster.webp"
           />
 
           {/* Cyber Grid Overlay - Make sure this is above the video */}
@@ -66,7 +66,7 @@ const Index = () => {
               {/* <Team /> */}
               <Sponsors />
               <SectionDivider />
-              <Highlights />
+              <Memories />
             </main>
 
             <Footer />

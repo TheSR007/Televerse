@@ -196,7 +196,7 @@ export const About = () => {
               {/* Event Visual */}
               <div className="aspect-video bg-gradient-to-br from-cyan-500/10 to-pink-500/10 flex items-center justify-center mb-6 rounded-lg overflow-hidden border-2 border-cyan-500/30 relative group hover:border-cyan-500/50 transition-all duration-300">
                 <img 
-                  src="/event_logo.png" 
+                  src="/event_logo.webp" 
                   alt="TeleVerse 1.0 Event Logo" 
                   className="w-full h-full object-contain relative z-10 transition-transform duration-300 group-hover:scale-110"
                   onError={(e) => {

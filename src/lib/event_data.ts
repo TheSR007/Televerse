@@ -13,8 +13,8 @@ export const EVENTS: Event[] = [
     category: "Techathon",
     registration_link: "https://docs.google.com/forms/",
     prizepool: "120k",
-    image_url: "/iotrix.svg",
-    bg_url: "/iotrix_bg.svg",
+    image_url: "/iotrix.webp",
+    bg_url: "/iotrix_bg.webp",
   },
   {
     id: "2",
@@ -28,8 +28,8 @@ export const EVENTS: Event[] = [
     category: "CTF",
     registration_link: "https://docs.google.com/forms/",
     prizepool: "95k+",
-    image_url: "/stealth_flag.svg",
-    bg_url: "/stealth_flag_bg.svg",
+    image_url: "/stealth_flag.webp",
+    bg_url: "/stealth_flag_bg.webp",
   },
   {
     id: "3",
@@ -43,8 +43,8 @@ export const EVENTS: Event[] = [
     category: "Hackathon",
     registration_link: "https://docs.google.com/forms/",
     prizepool: "70k+",
-    image_url: "/api_avengers.svg",
-    bg_url: "/api_avengers_bg.svg",
+    image_url: "/api_avengers.webp",
+    bg_url: "/api_avengers_bg.webp",
   },
   {
     id: "4",
@@ -58,8 +58,8 @@ export const EVENTS: Event[] = [
     category: "Hackathon",
     registration_link: "https://docs.google.com/forms/",
     prizepool: "70k+",
-    image_url: "/ai_fication.svg",
-    bg_url: "/ai_fication_bg.svg",
+    image_url: "/ai_fication.webp",
+    bg_url: "/ai_fication_bg.webp",
   },
   // {
   //   id: "5",
@@ -72,7 +72,7 @@ export const EVENTS: Event[] = [
   //   location: "Seminar Hall, CUET",
   //   category: "Talk",
   //   max_participants: 500,
-  //   image_url: "/placeholder.svg?height=400&width=600",
+  //   image_url: "/placeholder.webp?height=400&width=600",
   // },
   // {
   //   id: "6",
@@ -85,7 +85,7 @@ export const EVENTS: Event[] = [
   //   location: "Gaming Zone, CUET",
   //   category: "Gaming",
   //   max_participants: 200,
-  //   image_url: "/placeholder.svg?height=400&width=600",
+  //   image_url: "/placeholder.webp?height=400&width=600",
   // },
   // {
   //   id: "7",
@@ -98,7 +98,7 @@ export const EVENTS: Event[] = [
   //   location: "Common Room, CUET",
   //   category: "Gaming",
   //   max_participants: 300,
-  //   image_url: "/placeholder.svg?height=400&width=600",
+  //   image_url: "/placeholder.webp?height=400&width=600",
   // },
   // {
   //   id: "8",
@@ -110,7 +110,7 @@ export const EVENTS: Event[] = [
   //   time: "6:00 PM - 9:00 PM",
   //   location: "Reunion Area, CUET",
   //   category: "Networking",
-  //   image_url: "/placeholder.svg?height=400&width=600",
+  //   image_url: "/placeholder.webp?height=400&width=600",
   // }
 ]
 

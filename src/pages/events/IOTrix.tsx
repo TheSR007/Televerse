@@ -46,7 +46,7 @@ const IOTrix = () => {
             {/* Background Image with Gradient Overlay */}
             <div className="absolute inset-0 overflow-hidden">
               <img 
-                src="/iotrix_bg.svg" 
+                src="/iotrix_bg.webp" 
                 alt="IOTrix background"
                 className="w-full h-full object-cover"
               />
@@ -76,7 +76,7 @@ const IOTrix = () => {
               }}
             >
               <img 
-                src="/iotrix.svg" 
+                src="/iotrix.webp" 
                 alt="IOTrix logo"
                 className="w-full h-full object-contain transition-all duration-500 group-hover:brightness-125 group-hover:contrast-110"
                 style={{

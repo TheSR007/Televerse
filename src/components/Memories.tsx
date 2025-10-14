@@ -58,7 +58,7 @@ const eventPhotos = [
   },
 ];
 
-export const Highlights = () => {
+export const Memories = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isDragging, setIsDragging] = useState(false);
   const [imageLoaded, setImageLoaded] = useState(false);
@@ -112,7 +112,7 @@ export const Highlights = () => {
   const currentPhoto = eventPhotos[currentIndex];
 
   return (
-    <section id="highlights" className="relative py-20 overflow-hidden bg-cyber-black/50">
+    <section id="memories" className="relative py-20 overflow-hidden bg-cyber-black/50">
       <div className="absolute inset-0 cyber-grid opacity-5" />
       <div className="scan-line absolute inset-0 pointer-events-none" />
 

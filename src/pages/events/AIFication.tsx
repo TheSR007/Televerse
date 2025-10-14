@@ -49,7 +49,7 @@ const AIFication = () => {
             {/* Background Image with Gradient Overlay */}
             <div className="absolute inset-0 overflow-hidden">
               <img 
-                src="/ai_fication_bg.svg" 
+                src="/ai_fication_bg.webp" 
                 alt="AI-Fication background"
                 className="w-full h-full object-cover"
               />
@@ -79,7 +79,7 @@ const AIFication = () => {
               }}
             >
               <img 
-                src="/ai_fication.svg" 
+                src="/ai_fication.webp" 
                 alt="AI-Fication logo"
                 className="w-full h-full object-contain transition-all duration-500 group-hover:brightness-125 group-hover:contrast-110"
                 style={{

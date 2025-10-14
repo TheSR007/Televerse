@@ -45,7 +45,7 @@ const APIAvengers = () => {
             {/* Background Image with Gradient Overlay */}
             <div className="absolute inset-0 overflow-hidden">
               <img 
-                src="/api_avengers_bg.svg" 
+                src="/api_avengers_bg.webp" 
                 alt="API Avengers background"
                 className="w-full h-full object-cover"
               />
@@ -75,7 +75,7 @@ const APIAvengers = () => {
               }}
             >
               <img 
-                src="/api_avengers.svg" 
+                src="/api_avengers.webp" 
                 alt="API Avengers logo"
                 className="w-full h-full object-contain transition-all duration-500 group-hover:brightness-125 group-hover:contrast-110"
                 style={{

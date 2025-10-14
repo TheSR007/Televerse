@@ -45,7 +45,7 @@ const StealthFlags = () => {
             {/* Background Image with Gradient Overlay */}
             <div className="absolute inset-0 overflow-hidden">
               <img 
-                src="/stealth_flag_bg.svg" 
+                src="/stealth_flag_bg.webp" 
                 alt="StealthFlags background"
                 className="w-full h-full object-cover"
               />
@@ -75,7 +75,7 @@ const StealthFlags = () => {
               }}
             >
               <img 
-                src="/stealth_flag.svg" 
+                src="/stealth_flag.webp" 
                 alt="StealthFlags logo"
                 className="w-full h-full object-contain transition-all duration-500 group-hover:brightness-125 group-hover:contrast-110"
                 style={{
