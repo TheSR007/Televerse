@@ -5,54 +5,54 @@ import { useRef, useEffect, useState } from 'react';
 const eventPhotos = [
   {
     id: 1,
-    url: '/memories/1.jpg',
+    url: '/memories/1.webp',
     title: 'Rally by Students',
     description: 'Ignition of Infixon'
   },
   {
     id: 2,
-    url: '/memories/2.jpg',
+    url: '/memories/2.webp',
     title: 'Rally by Teachers',
     description: 'Ignition of Infixon'
   },
   {
     id: 3,
-    url: '/memories/3.jpg',
+    url: '/memories/3.webp',
     title: 'Opening ceremony',
     description: 'Opening Ceremony at Auditorium'
   },
   {
     id: 4,
-    url: '/memories/4.jpg',
+    url: '/memories/4.webp',
     title: 'Audience',
     description: 'Audience at Auditorium'
   },
   {
     id: 5,
-    url: '/memories/5.jpg',
+    url: '/memories/5.webp',
     title: 'Award Ceremony',
     description: 'Celebrating outstanding achievements'
   },
   {
     id: 6,
-    url: '/memories/6.jpg',
+    url: '/memories/6.webp',
     title: 'ETE family',
     description: 'Group photo of ETE family batch 18 to 22'
   },
   {
     id: 7,
-    url: '/memories/7.jpg',
+    url: '/memories/7.webp',
     title: 'Infixon Organizers',
     description: 'Organizers on the stage'
   },
   {
     id: 8,
-    url: '/memories/8.jpg',
+    url: '/memories/8.webp',
     title: 'Cultural Events',
     description: "Traditional performances and celebrations"
   },  {
     id: 9,
-    url: '/memories/9.jpg',
+    url: '/memories/9.webp',
     title: 'Prize Giving',
     description: 'Prize Giving of Cultural Events'
   },
