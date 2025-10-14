@@ -37,10 +37,18 @@ const scheduleData = {
     {
       id: 3,
       time: "04:00 PM",
+      title: "Tribute",
+      location: "BasketBall Ground",
+      description: "Tribute Event",
+      type: "yellow",
+    },
+    {
+      id: 4,
+      time: "05:00 PM",
       title: "Flashmob",
       location: "BasketBall Ground",
       description: "Surprise flashmob performance",
-      type: "yellow",
+      type: "cyan",
     },
   ],
   day2: [
@@ -108,7 +116,7 @@ const scheduleData = {
       time: "05:00 PM",
       title: "Closing Ceremony",
       speaker: "Chief Guest & Faculty",
-      location: "Auditorium",
+      location: "Basketball Ground",
       description: "Award ceremony and closing remarks",
       type: "yellow",
     },
@@ -429,7 +437,7 @@ export function Schedule() {
                             opacity: [0, 0.05, 0],
                           }}
                           transition={{
-                            duration: 0.2,
+                            duration: 0.5,
                             repeat: Number.POSITIVE_INFINITY,
                           }}
                         />

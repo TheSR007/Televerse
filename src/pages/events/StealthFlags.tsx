@@ -41,7 +41,7 @@ const StealthFlags = () => {
           className="max-w-6xl mx-auto"
         >
           {/* Header Section */}
-          <div className="relative min-h-[400px] lg:min-h-[500px] rounded-lg lg:rounded-none overflow-hidden group mb-8 lg:mb-12">
+          <div className="relative rounded-lg lg:rounded-none overflow-hidden group mb-8 lg:mb-12">
             {/* Background Image with Gradient Overlay */}
             <div className="absolute inset-0 overflow-hidden">
               <img 
@@ -92,7 +92,7 @@ const StealthFlags = () => {
             </motion.div>
 
             {/* Content */}
-            <div className="relative z-10 h-full flex flex-col justify-center p-6 lg:p-8 max-w-4xl">
+            <div className="relative z-10 h-full flex flex-col justify-center p-6 lg:p-8">
               {/* Category Badge */}
               <div className="flex justify-start mb-4 lg:mb-6">
                 <div className="inline-block px-3 py-1 lg:px-4 lg:py-2 font-mono text-xs lg:text-sm font-bold border-2 bg-black/70 backdrop-blur-sm rounded-sm text-[hsl(var(--cyber-cyan))] border-[hsl(var(--cyber-cyan))] shadow-[0_0_15px_hsl(var(--cyber-cyan))]">
@@ -116,7 +116,7 @@ const StealthFlags = () => {
               </p>
               
               {/* Description */}
-              <p className="text-gray-300 text-sm sm:text-base lg:text-lg leading-relaxed mb-6 lg:mb-8 max-w-2xl">
+              <p className="text-gray-300 text-sm sm:text-base lg:text-lg leading-relaxed mb-6 lg:mb-8">
                 A dynamic Capture the Flag (CTF) competition designed to challenge and nurture the next generation 
                 of cybersecurity talent. Features challenges in web exploitation, cryptography, reverse engineering, 
                 forensics, binary exploitation, OSINT, and more.
@@ -411,7 +411,7 @@ const StealthFlags = () => {
             <h3 className="text-2xl font-mono text-[#FFD700] mb-4">Need Help?</h3>
             <p className="text-gray-300 mb-4">Contact us for any queries about the competition</p>
             <div className="flex justify-center gap-6">
-              <a href="mailto:eteteleverse@gmail.com" className="flex items-center gap-2 text-[#00FFFF] hover:underline">
+              <a href="mailto:eteteleverse@gmail.com?subject=Query%20For%20StealthFlags" className="flex items-center gap-2 text-[#00FFFF] hover:underline">
                 <Mail className="w-5 h-5" />
                 Email Us
               </a>

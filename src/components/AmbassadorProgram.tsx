@@ -187,7 +187,7 @@ export const AmbassadorProgram = () => {
                   }}
                   transition={{ duration: 2, repeat: Infinity, repeatType: "reverse" }}
                 >
-                  👉 Apply Now!
+                   Apply Now!
                 </motion.h3>
                 
                 <p className="text-cyan-200 font-mono mb-6">

@@ -42,7 +42,7 @@ const IOTrix = () => {
           className="max-w-6xl mx-auto"
         >
           {/* Header Section */}
-          <div className="relative min-h-[400px] lg:min-h-[500px] rounded-lg lg:rounded-none overflow-hidden group mb-8 lg:mb-12">
+          <div className="relative rounded-lg lg:rounded-none overflow-hidden group mb-8 lg:mb-12">
             {/* Background Image with Gradient Overlay */}
             <div className="absolute inset-0 overflow-hidden">
               <img 
@@ -93,7 +93,7 @@ const IOTrix = () => {
             </motion.div>
 
             {/* Content */}
-            <div className="relative z-10 h-full flex flex-col justify-center p-6 lg:p-8 max-w-4xl">
+            <div className="relative z-10 h-full flex flex-col justify-center p-6 lg:p-8">
               {/* Category Badge */}
               <div className="flex justify-start mb-4 lg:mb-6">
                 <div className="inline-block px-3 py-1 lg:px-4 lg:py-2 font-mono text-xs lg:text-sm font-bold border-2 bg-black/70 backdrop-blur-sm rounded-sm text-[hsl(var(--cyber-pink))] border-[hsl(var(--cyber-pink))] shadow-[0_0_15px_hsl(var(--cyber-pink))]">
@@ -117,7 +117,7 @@ const IOTrix = () => {
               </p>
               
               {/* Description */}
-              <p className="text-gray-300 text-sm sm:text-base lg:text-lg leading-relaxed mb-6 lg:mb-8 max-w-2xl">
+              <p className="text-gray-300 text-sm sm:text-base lg:text-lg leading-relaxed mb-6 lg:mb-8">
                 A national level IoT competition that challenges participants to build innovative IoT solutions. 
                 Showcase your skills in embedded systems, sensors, and smart device integration to solve real-world problems.
               </p>

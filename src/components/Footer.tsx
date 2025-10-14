@@ -78,9 +78,14 @@ export const Footer = () => {
             <div className="space-y-3">
               <div className="flex items-start gap-3">
                 <MapPin className="text-secondary mt-1" size={18} />
-                <p className="text-muted-foreground font-mono text-sm">
-                  Department of ETE, CUET.
-                </p>
+                <a 
+                  href="https://maps.app.goo.gl/HreW6HuFHpfsDJ2NA" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="text-muted-foreground hover:text-secondary transition-colors font-mono text-sm"
+                >
+                Department of ETE, CUET.
+                </a>
               </div>
               <div className="flex items-center gap-3">
                 <Mail className="text-secondary" size={18} />

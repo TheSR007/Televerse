@@ -120,25 +120,25 @@ export function SectionDivider({ color = "hsl(var(--cyber-cyan))" }: SectionDivi
         />
       </div>
       
-      {/* Optional: Binary code effect */}
+      {/* Binary code effect */}
       <motion.div
-        className="absolute top-1/2 left-0 right-0 -translate-y-1/2 flex justify-center space-x-1 text-xs font-mono opacity-20 pointer-events-none"
+        className="absolute top-1/2 left-0 right-0 -translate-y-1/2 w-full flex flex-wrap justify-center gap-4 md:gap-8 text-xs font-mono opacity-20 pointer-events-none px-4"
         style={{ color }}
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 0.2 }}
         viewport={{ once: true }}
       >
-        {['01101000', '01100101', '01110010', '01101111'].map((binary, index) => (
+        {Array.from({ length: 16 }, (_, index) => (
           <motion.span
             key={index}
             animate={{ opacity: [0.1, 1, 0.1] }}
             transition={{ 
               duration: 2, 
               repeat: Number.POSITIVE_INFINITY,
-              delay: index * 0.3 
+              delay: index * 0.2 
             }}
           >
-            {binary}
+            {Math.random().toString(2).substring(2, 10).padStart(8, '0')}
           </motion.span>
         ))}
       </motion.div>

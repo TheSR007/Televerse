@@ -45,7 +45,7 @@ const AIFication = () => {
           className="max-w-6xl mx-auto"
         >
           {/* Header Section */}
-          <div className="relative min-h-[400px] lg:min-h-[500px] rounded-lg lg:rounded-none overflow-hidden group mb-8 lg:mb-12">
+          <div className="relative rounded-lg lg:rounded-none overflow-hidden group mb-8 lg:mb-12">
             {/* Background Image with Gradient Overlay */}
             <div className="absolute inset-0 overflow-hidden">
               <img 
@@ -96,7 +96,7 @@ const AIFication = () => {
             </motion.div>
 
             {/* Content */}
-            <div className="relative z-10 h-full flex flex-col justify-center p-6 lg:p-8 max-w-4xl">
+            <div className="relative z-10 h-full flex flex-col justify-center p-6 lg:p-8">
               {/* Category Badge */}
               <div className="flex justify-start mb-4 lg:mb-6">
                 <div className="inline-block px-3 py-1 lg:px-4 lg:py-2 font-mono text-xs lg:text-sm font-bold border-2 bg-black/70 backdrop-blur-sm rounded-sm text-[hsl(var(--cyber-yellow))] border-[hsl(var(--cyber-yellow))] shadow-[0_0_15px_hsl(var(--cyber-yellow))]">
@@ -115,7 +115,7 @@ const AIFication = () => {
               </p>
               
               {/* Description */}
-              <p className="text-gray-300 text-sm sm:text-base lg:text-lg leading-relaxed mb-6 lg:mb-8 max-w-2xl">
+              <p className="text-gray-300 text-sm sm:text-base lg:text-lg leading-relaxed mb-6 lg:mb-8">
                 A competitive AI hackathon designed to bring together talented individuals and teams to solve real-world problems through innovative artificial intelligence solutions. Participants will showcase their technical expertise, creativity, and problem-solving abilities across both online and offline phases.
               </p>
 
@@ -287,7 +287,7 @@ const AIFication = () => {
               <h3 className="text-2xl font-mono text-[#00FFFF] mb-4">Phase 2: Final Presentation</h3>
               <p className="text-gray-300 mb-6">
                 The top 12 teams will present their final solutions in front of judges and audience. 
-                Each team gets 8 minutes to present followed by 5 minutes Q&A session.
+                Each team gets 8 minutes to present followed by a 5 minutes Q&A session.
               </p>
               <p> Note: The organizing committee/admin reserves the right to change the dates if necessary. </p>
               

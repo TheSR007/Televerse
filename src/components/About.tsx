@@ -1,5 +1,9 @@
 import { motion } from 'framer-motion';
 import { Users, Zap, MapPin, Trophy, Code, Cpu, Shield, Brain, Calendar, GamepadIcon, Mic, BookOpen, Network } from 'lucide-react';
+import { getAllEvents } from "@/lib/event_data"
+import { Link } from "react-router-dom"
+
+const events = getAllEvents()
 
 const stats = [
   {
@@ -32,24 +36,28 @@ const competitions = [
   {
     icon: Cpu,
     title: "IOTrix",
+    slug: "iotrix",
     description: "IoT and Embedded Systems Competition",
     color: "hsl(var(--cyber-cyan))",
   },
   {
     icon: Shield,
     title: "StealthFlags",
+    slug: "stealthflags",
     description: "Cybersecurity CTF Competition",
     color: "hsl(var(--cyber-pink))",
   },
   {
     icon: Code,
     title: "API Avengers",
+    slug: "api-avengers",
     description: "Microservice Hackathon",
     color: "hsl(var(--cyber-yellow))",
   },
   {
     icon: Brain,
     title: "AI-FICATION",
+    slug: "ai-fication",
     description: "AI & Machine Learning Challenge",
     color: "hsl(var(--cyber-cyan2))",
   },
@@ -64,12 +72,12 @@ const highlights = [
   {
     icon: GamepadIcon,
     title: "Gaming & Sports",
-    description: "FIFA, eFootball, Chess, and Cricket tournaments",
+    description: "FIFA, eFootball, Chess, and Intra Dept Cricket tournaments",
   },
   {
     icon: Calendar,
     title: "ETE Reunion",
-    description: "Networking with alumni and industry professionals",
+    description: "ETE Dept current students networking with ETE alumni",
   },
   {
     icon: Users,
@@ -135,13 +143,13 @@ export const About = () => {
               <div className="absolute bottom-0 right-0 w-6 h-6 border-b-2 border-r-2 border-cyan-400" />
 
               <p className="text-base md:text-lg lg:text-xl text-foreground leading-relaxed mb-4">
-                <span className="text-cyan-400">{'>'}</span> In today's information technology era, communication engineering is crucial. CUET established the Electronics and Telecommunication Engineering (ETE) department in 2012 to develop skilled engineers with strong research and innovation capabilities.
+                <span className="text-cyan-400">{'>'}</span> In today’s fast-evolving digital era, communication engineering drives the pulse of global connectivity — blending signal processing, electronics, and coding to power intelligent systems that shape our world. To lead this technological frontier, CUET established the Department of Electronics and Telecommunication Engineering (ETE) in 2012, committed to nurturing innovative minds with the skills to transform ideas into impact.
               </p>
               <p className="text-base md:text-lg lg:text-xl text-foreground leading-relaxed mb-4">
-                <span className="text-cyan-400">{'>'}</span> TeleVerse 1.0 is a technology festival hosted by CUET ETE, designed to bring together the brightest minds in electronics and telecommunications. The event challenges participants in national-level competitions including IOTrix, StealthFlags, API Avengers, and AI-Fications.
+                <span className="text-cyan-400">{'>'}</span> TeleVerse 1.0 is the flagship technology festival of CUET ETE — a thrilling celebration of innovation, creativity, and collaboration. It unites the brightest talents in electronics, telecommunications, and computing, inviting students from all backgrounds to dive into the ever-expanding universe of technology through national competitions like IOTrix, StealthFlags, API Avengers, and AI-Fications.
               </p>
               <p className="text-base md:text-lg lg:text-xl text-foreground leading-relaxed">
-                <span className="text-cyan-400">{'>'}</span> With an expected participation of 3,000+ students and 355k+ prizepool, this flagship event is set to be a groundbreaking moment in Bangladesh's technology landscape, fostering innovation and collaboration across universities nationwide.
+                <span className="text-cyan-400">{'>'}</span> With 3,000+ participants and a 355k+ prize pool, TeleVerse 1.0 is set to make waves in Bangladesh’s tech scene — igniting innovation, empowering collaboration, and redefining the future of intelligent communication.
               </p>
 
               <div className="scan-line absolute inset-0 pointer-events-none" />
@@ -231,30 +239,36 @@ export const About = () => {
                 {competitions.map((comp, index) => {
                   const Icon = comp.icon;
                   return (
-                    <motion.div
-                      key={index}
-                      initial={{ opacity: 0, x: 20 }}
-                      whileInView={{ opacity: 1, x: 0 }}
-                      viewport={{ once: true }}
-                      transition={{ delay: index * 0.1 }}
-                      className="flex items-center gap-3 p-3 hover:bg-cyan-500/10 transition-colors group"
+                    <Link 
+                      to={`/events/${comp.slug}`}
+                      className="flex-1"
+                      onClick={() => window.scrollTo(0, 0)}
                     >
-                      <Icon 
-                        className="w-6 h-6 flex-shrink-0" 
-                        style={{ color: comp.color }} 
-                      />
-                      <div>
-                        <div 
-                          className="font-mono font-bold text-sm"
-                          style={{ color: comp.color }}
-                        >
-                          {comp.title}
+                      <motion.div
+                        key={index}
+                        initial={{ opacity: 0, x: 20 }}
+                        whileInView={{ opacity: 1, x: 0 }}
+                        viewport={{ once: true }}
+                        transition={{ delay: index * 0.1 }}
+                        className="flex items-center gap-3 p-3 hover:bg-cyan-500/10 transition-colors group"
+                      >
+                        <Icon 
+                          className="w-6 h-6 flex-shrink-0" 
+                          style={{ color: comp.color }} 
+                        />
+                        <div>
+                          <div 
+                            className="font-mono font-bold text-sm"
+                            style={{ color: comp.color }}
+                          >
+                            {comp.title}
+                          </div>
+                          <div className="text-xs text-muted-foreground">
+                            {comp.description}
+                          </div>
                         </div>
-                        <div className="text-xs text-muted-foreground">
-                          {comp.description}
-                        </div>
-                      </div>
-                    </motion.div>
+                      </motion.div>
+                    </Link>
                   );
                 })}
               </div>

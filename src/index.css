@@ -186,13 +186,13 @@
   }
   
   .glitch::before {
-    animation: glitch-anim 0.3s infinite;
+    animation: glitch-anim 0.45s infinite;
     color: hsl(var(--cyber-cyan));
     z-index: -1;
   }
   
   .glitch::after {
-    animation: glitch-anim 0.3s infinite reverse;
+    animation: glitch-anim 0.45s infinite reverse;
     color: hsl(var(--cyber-pink));
     z-index: -2;
   }
@@ -259,13 +259,13 @@
   }
 
   .glitch-subtle::before {
-    animation: glitch-anim-subtle 0.3s infinite;
+    animation: glitch-anim-subtle 0.45s infinite;
     color: hsl(var(--cyber-cyan));
     z-index: -1;
   }
 
   .glitch-subtle::after {
-    animation: glitch-anim-subtle 0.3s infinite reverse;
+    animation: glitch-anim-subtle 0.45s infinite reverse;
     color: hsl(var(--cyber-pink));
     z-index: -2;
   }
