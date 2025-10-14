@@ -56,7 +56,7 @@ const scheduleData = {
       id: 5,
       time: "04:00 PM",
       title: "TalkByte",
-      speaker: "N/A",
+      speaker: "Industry Experts",
       location: "Auditorium",
       description: "Insightful tech talks by industry leaders",
       type: "pink",

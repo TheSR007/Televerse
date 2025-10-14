@@ -102,9 +102,9 @@ const IOTrix = () => {
               </div>
 
               {/* Title */}
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold font-mono text-[#00F0FF] mb-3 lg:mb-4 neon-text">
+              <div className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold font-mono text-[#00F0FF] mb-3 lg:mb-4 neon-text">
                 IOTrix
-              </h1>
+              </div>
               
               {/* Tagline */}
               <p className="text-lg sm:text-xl lg:text-xl font-mono text-[#FFD700] mb-3 lg:mb-6 neon-text-yellow">

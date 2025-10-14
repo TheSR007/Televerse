@@ -105,9 +105,9 @@ const AIFication = () => {
               </div>
 
               {/* Title */}
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold font-mono text-[#00F0FF] mb-3 lg:mb-4 neon-text">
+              <div className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold font-mono text-[#00F0FF] mb-3 lg:mb-4 neon-text">
                 AI-Fication
-              </h1>
+              </div>
               
               {/* Tagline */}
               <p className="text-2xl font-mono text-[#FFD700] mb-3 lg:mb-4 neon-text-yellow">
@@ -116,9 +116,7 @@ const AIFication = () => {
               
               {/* Description */}
               <p className="text-gray-300 text-sm sm:text-base lg:text-lg leading-relaxed mb-6 lg:mb-8 max-w-2xl">
-                An AI hackathon focused on creating systems that process regional dialects of Bangla. 
-                Build models that transcribe spoken dialect speech into dialect text and convert it into 
-                standardized pure Bangla text, bridging the gap in digital inclusion.
+                A competitive AI hackathon designed to bring together talented individuals and teams to solve real-world problems through innovative artificial intelligence solutions. Participants will showcase their technical expertise, creativity, and problem-solving abilities across both online and offline phases.
               </p>
 
               {/* Prize Pool */}
@@ -145,7 +143,7 @@ const AIFication = () => {
           </div>
 
           {/* Details Grid */}
-          <motion.div
+          {/* <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.4 }}
@@ -174,7 +172,7 @@ const AIFication = () => {
               </div>
               <p className="text-gray-300 font-mono text-lg">CUET Premises</p>
             </div>
-          </motion.div>
+          </motion.div> */}
 
           {/* Prize Breakdown */}
           <motion.div
@@ -283,8 +281,9 @@ const AIFication = () => {
                 The top 12 teams will present their final solutions in front of judges and audience. 
                 Each team gets 8 minutes to present followed by 5 minutes Q&A session.
               </p>
+              <p> Note: The organizing committee/admin reserves the right to change the dates if necessary. </p>
               
-              <div className="grid md:grid-cols-3 gap-4 mb-6">
+              {/* <div className="grid md:grid-cols-3 gap-4 mb-6">
                 <div className="flex items-center gap-3 text-gray-300">
                   <Calendar className="w-5 h-5 text-[#00FFFF]" />
                   <span className="font-mono">November 22, 2025</span>
@@ -297,7 +296,7 @@ const AIFication = () => {
                   <MapPin className="w-5 h-5 text-[#FFD700]" />
                   <span className="font-mono">CUET Premises</span>
                 </div>
-              </div>
+              </div> */}
 
               <button className="px-6 py-3 bg-[hsl(var(--cyber-yellow))] text-white font-mono font-bold hover:bg-[#FF0066] transition-colors">
                 Finish Phase 1 First!

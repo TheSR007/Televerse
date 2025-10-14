@@ -99,7 +99,7 @@ export const Countdown = () => {
             transition={{ delay: 0.5 }}
             className="text-lg md:text-xl text-muted-foreground mb-12 font-mono"
           >
-            November 20, 2025 | CUET Campus
+            November 20-22, 2025 | CUET Campus
           </motion.p>
 
           {/* Countdown Timer */}

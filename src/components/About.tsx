@@ -58,7 +58,7 @@ const competitions = [
 const highlights = [
   {
     icon: Mic,
-    title: "TalkByte & Seminars",
+    title: "TalkByte",
     description: "Industry experts sharing insights on emerging technologies",
   },
   {
