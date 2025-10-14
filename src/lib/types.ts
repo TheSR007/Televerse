@@ -8,5 +8,7 @@ export interface Event {
   location: string
   category: string
   registration_link: string
+  prizepool: string
   image_url?: string
+  bg_url?: string
 }
