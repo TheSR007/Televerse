@@ -89,6 +89,7 @@
 @layer components {
   /* Neon Text Effect */
   .neon-text {
+    will-change: text-shadow;
     text-shadow: 
       0 0 10px hsl(var(--cyber-cyan) / 0.8),
       0 0 20px hsl(var(--cyber-cyan) / 0.6),
@@ -487,5 +488,17 @@
   html {
     scrollbar-color: var(--scrollbar-pink) var(--scrollbar-track);
     scrollbar-width: thin;
+  }
+}
+
+.countdown-number {
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

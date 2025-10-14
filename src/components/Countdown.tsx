@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useCallback, useRef } from 'react';
 import { motion } from 'framer-motion';
 
 interface TimeLeft {
@@ -7,6 +7,7 @@ interface TimeLeft {
   minutes: number;
   seconds: number;
 }
+
 const scrollToSection = (href: string) => {
   const element = document.querySelector(href);
   if (element) {
@@ -22,11 +23,20 @@ export const Countdown = () => {
     seconds: 0,
   });
 
+  const animationFrameRef = useRef<number>();
+  const lastUpdateRef = useRef<number>(0);
+
   useEffect(() => {
     const targetDate = new Date('2025-11-20T00:00:00').getTime();
 
-    const interval = setInterval(() => {
-      const now = new Date().getTime();
+    const updateCountdown = () => {
+      const now = Date.now();
+      
+      if (now - lastUpdateRef.current < 1000) {
+        animationFrameRef.current = requestAnimationFrame(updateCountdown);
+        return;
+      }
+
       const difference = targetDate - now;
 
       if (difference > 0) {
@@ -36,10 +46,19 @@ export const Countdown = () => {
           minutes: Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60)),
           seconds: Math.floor((difference % (1000 * 60)) / 1000),
         });
+        lastUpdateRef.current = now;
       }
-    }, 1000);
 
-    return () => clearInterval(interval);
+      animationFrameRef.current = requestAnimationFrame(updateCountdown);
+    };
+
+    animationFrameRef.current = requestAnimationFrame(updateCountdown);
+
+    return () => {
+      if (animationFrameRef.current) {
+        cancelAnimationFrame(animationFrameRef.current);
+      }
+    };
   }, []);
 
   const timeUnits = [
@@ -49,26 +68,21 @@ export const Countdown = () => {
     { label: 'Seconds', value: timeLeft.seconds },
   ];
 
+  const scrollToEvents = useCallback(() => scrollToSection('#events'), []);
+  const scrollToAbout = useCallback(() => scrollToSection('#about'), []);
+
   return (
     <section id="countdown" className="relative min-h-screen flex items-center justify-center py-20 overflow-hidden">
       {/* Background Effects */}
       <div className="absolute inset-0 cyber-grid opacity-10" />
       <div className="scan-line absolute inset-0 pointer-events-none" />
-      
-      {/* Floating Elements */}
-      {/* <div className="absolute top-20 left-10 text-secondary opacity-30 text-6xl animate-float">
-        {'</>'}
-      </div>
-      <div className="absolute bottom-20 right-10 text-accent opacity-30 text-6xl animate-float" style={{ animationDelay: '1s' }}>
-        {'{}'}
-      </div> */}
 
       <div className="container mx-auto px-4 relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8 }}
+          viewport={{ once: true, margin: "-100px" }}
+          transition={{ duration: 0.6 }}
           className="text-center"
         >
           {/* Main Title */}
@@ -79,7 +93,10 @@ export const Countdown = () => {
               '0 0 40px hsl(var(--cyber-cyan) / 0.6)',
               '0 0 20px hsl(var(--cyber-cyan) / 0.8)',
             ]}}
-            transition={{ duration: 2, repeat: Infinity }}
+            initial={{ opacity: 0, scale: 0.9 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8, ease: "easeOut" }}
           >
             <span className="glitch" data-text="TeleVerse 1.0">TeleVerse 1.0</span>
           </motion.h1>
@@ -87,7 +104,8 @@ export const Countdown = () => {
           <motion.p
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
-            transition={{ delay: 0.3 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.2, duration: 0.5 }}
             className="text-xl sm:text-2xl md:text-3xl lg:text-5xl text-primary mb-4 font-cyber neon-text-yellow-half px-1"
           >
             Shaped by Signal Ruled by Code
@@ -96,45 +114,45 @@ export const Countdown = () => {
           <motion.p
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
-            transition={{ delay: 0.5 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.3, duration: 0.5 }}
             className="text-lg md:text-xl text-muted-foreground mb-12 font-mono"
           >
             November 20-22, 2025 | CUET Campus
           </motion.p>
 
-          {/* Countdown Timer */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8 max-w-4xl mx-auto mb-12">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-6 max-w-4xl mx-auto mb-12">
             {timeUnits.map((unit, index) => (
               <motion.div
                 key={unit.label}
                 initial={{ opacity: 0, scale: 0 }}
                 whileInView={{ opacity: 1, scale: 1 }}
-                transition={{ delay: index * 0.1, type: 'spring' }}
-                viewport={{ once: true }}
+                viewport={{ once: true, margin: "-50px" }}
+                transition={{ delay: index * 0.1, duration: 0.3, ease: "easeOut" }}
                 className="relative"
               >
-                <div className="neon-border bg-card p-6 md:p-8 rounded-none relative overflow-hidden group hover:animate-glow">
-                  {/* Animated Background */}
-                  <div className="absolute inset-0 bg-gradient-to-br from-secondary/10 to-accent/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                <div className="neon-border bg-card p-4 md:p-6 rounded-none relative overflow-hidden group">
+                  <div className="absolute inset-0 bg-gradient-to-br from-secondary/5 to-accent/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                   
                   <motion.div
                     key={unit.value}
                     initial={{ y: -20, opacity: 0 }}
                     animate={{ y: 0, opacity: 1 }}
-                    className="text-5xl md:text-7xl font-cyber text-primary neon-text-yellow relative z-10"
+                    transition={{ duration: 0.2, ease: "easeOut" }}
+                    className="text-4xl md:text-6xl font-cyber text-primary neon-text-yellow relative z-10"
                   >
                     {unit.value.toString().padStart(2, '0')}
                   </motion.div>
                   
-                  <div className="text-sm md:text-lg text-secondary font-mono mt-2 relative z-10">
+                  <div className="text-sm md:text-base text-secondary font-mono mt-2 relative z-10">
                     {unit.label.toUpperCase()}
                   </div>
 
                   {/* Corner Accents */}
-                  <div className="absolute top-0 left-0 w-4 h-4 border-t-2 border-l-2 border-accent" />
-                  <div className="absolute top-0 right-0 w-4 h-4 border-t-2 border-r-2 border-accent" />
-                  <div className="absolute bottom-0 left-0 w-4 h-4 border-b-2 border-l-2 border-accent" />
-                  <div className="absolute bottom-0 right-0 w-4 h-4 border-b-2 border-r-2 border-accent" />
+                  <div className="absolute top-0 left-0 w-3 h-3 border-t-2 border-l-2 border-accent" />
+                  <div className="absolute top-0 right-0 w-3 h-3 border-t-2 border-r-2 border-accent" />
+                  <div className="absolute bottom-0 left-0 w-3 h-3 border-b-2 border-l-2 border-accent" />
+                  <div className="absolute bottom-0 right-0 w-3 h-3 border-b-2 border-r-2 border-accent" />
                 </div>
               </motion.div>
             ))}
@@ -144,24 +162,24 @@ export const Countdown = () => {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.8 }}
-            className="flex flex-col md:flex-row gap-4 justify-center items-center"
+            viewport={{ once: true }}
+            transition={{ delay: 0.5, duration: 0.5 }}
+            className="flex flex-col md:flex-row gap-3 justify-center items-center"
           >
             <motion.button
-              onClick={() => scrollToSection('#events')}
-              className="cyber-button px-8 py-4 bg-primary text-primary-foreground font-cyber text-lg neon-border hover:scale-105 transition-transform"
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
+              onClick={scrollToEvents}
+              className="cyber-button px-6 py-3 bg-primary text-primary-foreground font-cyber text-base neon-border transition-transform"
+              whileHover={{ scale: 1.02 }}
+              whileTap={{ scale: 0.98 }}
             >
               EXPLORE EVENTS
-              {/* Coming Soon */}
             </motion.button>
             
             <motion.button
-              onClick={() => scrollToSection('#about')}
-              className="cyber-button px-8 py-4 bg-transparent text-secondary font-cyber text-lg neon-border hover:bg-secondary/10 hover:scale-105 transition-all"
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
+              onClick={scrollToAbout}
+              className="cyber-button px-6 py-3 bg-transparent text-secondary font-cyber text-base neon-border hover:bg-secondary/10 transition-all"
+              whileHover={{ scale: 1.02 }}
+              whileTap={{ scale: 0.98 }}
             >
               LEARN MORE
             </motion.button>
