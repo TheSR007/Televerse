@@ -177,7 +177,7 @@ export function EventCard({ event, index }: EventCardProps) {
             </div>
 
             {/* Hover effect line */}
-            <div className="absolute -bottom-1 left-0 right-0 h-1 bg-gradient-to-r from-[#00FFFF] via-[#FF1493] to-[#FFD700] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left" />
+            {/* <div className="absolute -bottom-1 left-0 right-0 h-1 bg-gradient-to-r from-[#00FFFF] via-[#FF1493] to-[#FFD700] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left" /> */}
           </div>
         </motion.div>
       </div>

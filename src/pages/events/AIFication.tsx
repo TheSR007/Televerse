@@ -74,7 +74,7 @@ const AIFication = () => {
             <motion.div 
               className="absolute top-4 right-4 w-16 h-16 sm:w-20 sm:h-20 lg:w-24 lg:h-24 z-10 opacity-80 group-hover:opacity-100 transition-all duration-300"
               whileHover={{ 
-                scale: 1.3,
+                scale: 1.5,
                 rotate: 5
               }}
             >
@@ -220,7 +220,7 @@ const AIFication = () => {
               <h3 className="text-2xl font-mono text-[#00FFFF] mb-4">Phase 1: Online Competition</h3>
               <p className="text-gray-300 mb-6">
                 Participants will submit their solutions through Kaggle platform. The competition problem will be 
-                released on Kaggle at the start of the online phase. Evaluation based on hidden test sets, notebook quality, and documentation.
+                released on Kaggle at the start of the online phase. Evaluation based on hidden test sets.
               </p>
               
               <div className="grid md:grid-cols-3 gap-4 mb-6">
@@ -228,10 +228,10 @@ const AIFication = () => {
                   <Calendar className="w-5 h-5 text-[#00FFFF]" />
                   <span className="font-mono">Nov 7, 2025</span>
                 </div>
-                <div className="flex items-center gap-3 text-gray-300">
+                {/* <div className="flex items-center gap-3 text-gray-300">
                   <Clock className="w-5 h-5 text-[hsl(var(--cyber-yellow))]" />
                   <span className="font-mono">48-hour submission window</span>
-                </div>
+                </div> */}
                 <div className="flex items-center gap-3 text-gray-300">
                   <MapPin className="w-5 h-5 text-[#FFD700]" />
                   <span className="font-mono">Online (Kaggle)</span>
@@ -266,6 +266,10 @@ const AIFication = () => {
                 <Calendar className="w-5 h-5 text-[#FFD700]" />
                 <span className="font-mono">November 18, 00:00 </span>
               </div>
+              <div className="flex items-center gap-3 text-gray-300">
+                  <MapPin className="w-5 h-5 text-[#FFD700]" />
+                  <span className="font-mono">on Google Classroom</span>
+                </div>
             </div>
 
             {/* Top Teams Announcement */}
@@ -273,7 +277,7 @@ const AIFication = () => {
               <h3 className="text-xl font-mono text-[hsl(var(--cyber-yellow))] mb-4">Top 12 Teams Announcement</h3>
               <div className="flex items-center gap-3 text-gray-300 mb-2">
                 <Calendar className="w-5 h-5 text-[hsl(var(--cyber-yellow))]" />
-                <span className="font-mono">November 19, 2025</span>
+                <span className="font-mono">November 18, 2025</span>
               </div>
               <p className="text-gray-300">Selection will be made on the basis of online phase results and originality of the submitted resources</p>
             </div>

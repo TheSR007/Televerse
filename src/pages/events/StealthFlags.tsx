@@ -1,6 +1,6 @@
 import { motion } from "framer-motion"
 import { Link, useNavigate } from "react-router-dom"
-import { ArrowLeft, Calendar, Clock, MapPin, Trophy, ExternalLink, Shield, Lock, Key, Download } from "lucide-react"
+import { ArrowLeft, Calendar, Clock, MapPin, Mail, Trophy, ExternalLink, Shield, Lock, Key, Download } from "lucide-react"
 
 const StealthFlags = () => {
   const navigate = useNavigate()
@@ -184,7 +184,7 @@ const StealthFlags = () => {
             transition={{ duration: 0.6, delay: 0.6 }}
             className="bg-black/50 backdrop-blur-sm border-2 border-[#FFD700]/20 p-8 mb-12"
           >
-            <h2 className="text-3xl font-mono text-[#FFD700] mb-6 neon-text-yellow">Prize Breakdown (Total: 100,000 Tk)</h2>
+            <h2 className="text-3xl font-mono text-[#FFD700] mb-6 neon-text-yellow">Prize Breakdown (Total: 95,000 Tk)</h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 text-gray-300">
               <div className="text-center p-4 border border-[#FFD700]/30 rounded-lg">
                 <Trophy className="w-8 h-8 text-[#FFD700] mx-auto mb-2" />
@@ -206,8 +206,8 @@ const StealthFlags = () => {
               <div className="text-center p-4 border border-[hsl(var(--cyber-cyan))]/30 rounded-lg">
                 <Trophy className="w-8 h-8 text-[hsl(var(--cyber-cyan))] mx-auto mb-2" />
                 <h3 className="text-xl font-mono text-[hsl(var(--cyber-cyan))]">Flag Hunter</h3>
-                <p className="text-2xl font-bold text-white">5,000 Tk</p>
-                <p className="text-sm text-gray-400">CUET Award</p>
+                <p className="text-2xl font-bold text-white">TBA</p>
+                <p className="text-sm text-gray-400">CUET Rising Award</p>
               </div>
             </div>
           </motion.div>
@@ -399,6 +399,24 @@ const StealthFlags = () => {
               Be part of history in the making. Join us for the very first Capture the Flag competition 
               at Chittagong University of Engineering and Technology.
             </p>
+          </motion.div>
+
+          {/* Contact Information */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 1.0 }}
+            className="bg-black/50 backdrop-blur-sm border-2 border-[#FFD700]/20 p-8 text-center"
+          >
+            <h3 className="text-2xl font-mono text-[#FFD700] mb-4">Need Help?</h3>
+            <p className="text-gray-300 mb-4">Contact us for any queries about the competition</p>
+            <div className="flex justify-center gap-6">
+              <a href="mailto:eteteleverse@gmail.com" className="flex items-center gap-2 text-[#00FFFF] hover:underline">
+                <Mail className="w-5 h-5" />
+                Email Us
+              </a>
+              <p> Ensure your subject is Query For StealthFlags</p>
+            </div>
           </motion.div>
         </motion.div>
       </div>
