@@ -60,6 +60,7 @@ export const Header = () => {
                 src={logo} 
                 alt="TeleVerse Logo" 
                 className="h-16 inline-block"
+                rel="preload"
               />
             </span>
             {/* <span className="glitch" data-text="TeleVerse">TeleVerse</span>
