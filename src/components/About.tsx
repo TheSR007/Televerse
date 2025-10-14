@@ -141,7 +141,7 @@ export const About = () => {
                 <span className="text-cyan-400">{'>'}</span> TeleVerse 1.0 is a technology festival hosted by CUET ETE, designed to bring together the brightest minds in electronics and telecommunications. The event challenges participants in national-level competitions including IOTrix, StealthFlags, API Avengers, and AI-Fications.
               </p>
               <p className="text-base md:text-lg lg:text-xl text-foreground leading-relaxed">
-                <span className="text-cyan-400">{'>'}</span> With an expected participation of 3,000+ students and 360k prizepool, this flagship event is set to be a groundbreaking moment in Bangladesh's technology landscape, fostering innovation and collaboration across universities nationwide.
+                <span className="text-cyan-400">{'>'}</span> With an expected participation of 3,000+ students and 355k+ prizepool, this flagship event is set to be a groundbreaking moment in Bangladesh's technology landscape, fostering innovation and collaboration across universities nationwide.
               </p>
 
               <div className="scan-line absolute inset-0 pointer-events-none" />

@@ -25,7 +25,7 @@ export function EventCard({ event, index }: EventCardProps) {
       transition={{ duration: 0.5, delay: index * 0.1 }}
       className="h-full"
     >
-      <Link to={`/events/${event.slug}`} className="block h-full">
+      <Link to={`/events/${event.slug}`} className="block h-full" onClick={() => window.scrollTo(0, 0)}>
         <motion.div
           whileHover={{ scale: 1.02, y: -5 }}
           className="relative bg-black/80 backdrop-blur-sm border-2 border-[#00FFFF]/30 hover:border-[#00FFFF] transition-all duration-300 p-6 h-full group overflow-hidden"

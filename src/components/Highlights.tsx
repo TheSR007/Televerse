@@ -5,52 +5,57 @@ import { useRef, useEffect, useState } from 'react';
 const eventPhotos = [
   {
     id: 1,
-    url: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=600&fit=crop',
-    title: 'Opening Ceremony 2024',
-    description: 'Grand opening with keynote speakers'
+    url: '/memories/1.jpg',
+    title: 'Rally by Students',
+    description: 'Ignition of Infixon'
   },
   {
     id: 2,
-    url: 'https://images.unsplash.com/photo-1511578314322-379afb476865?w=800&h=600&fit=crop',
-    title: 'Tech Workshops',
-    description: 'Students participating in hands-on sessions'
+    url: '/memories/2.jpg',
+    title: 'Rally by Teachers',
+    description: 'Ignition of Infixon'
   },
   {
     id: 3,
-    url: 'https://images.unsplash.com/photo-1535223289827-42f1e9919769?w=800&h=600&fit=crop',
-    title: 'Hackathon Finals',
-    description: 'Teams presenting their innovative projects'
+    url: '/memories/3.jpg',
+    title: 'Opening ceremony',
+    description: 'Opening Ceremony at Auditorium'
   },
   {
     id: 4,
-    url: 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&h=600&fit=crop',
-    title: 'Industry Networking',
-    description: 'Students connecting with industry leaders'
+    url: '/memories/4.jpg',
+    title: 'Audience',
+    description: 'Audience at Auditorium'
   },
   {
     id: 5,
-    url: 'https://images.unsplash.com/photo-1551135049-8a33b42738b4?w=800&h=600&fit=crop',
+    url: '/memories/5.jpg',
     title: 'Award Ceremony',
     description: 'Celebrating outstanding achievements'
   },
   {
     id: 6,
-    url: 'https://images.unsplash.com/photo-1543269865-cbf427effbad?w=800&h=600&fit=crop',
-    title: 'Cultural Events',
-    description: 'Traditional performances and celebrations'
+    url: '/memories/6.jpg',
+    title: 'ETE family',
+    description: 'Group photo of ETE family batch 18 to 22'
   },
   {
     id: 7,
-    url: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=800&h=600&fit=crop',
-    title: 'Robotics Competition',
-    description: 'Teams showcasing their robotic creations'
+    url: '/memories/7.jpg',
+    title: 'Infixon Organizers',
+    description: 'Organizers on the stage'
   },
   {
     id: 8,
-    url: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=600&fit=crop',
-    title: 'Closing Ceremony',
-    description: 'Final celebrations and farewells'
-  }
+    url: '/memories/8.jpg',
+    title: 'Cultural Events',
+    description: "Traditional performances and celebrations"
+  },  {
+    id: 9,
+    url: '/memories/9.jpg',
+    title: 'Prize Giving',
+    description: 'Prize Giving of Cultural Events'
+  },
 ];
 
 export const Highlights = () => {
