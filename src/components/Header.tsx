@@ -82,14 +82,14 @@ export const Header = () => {
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-secondary group-hover:w-full transition-all duration-300" />
               </motion.button>
             ))}
-            {/* <motion.button
-              onClick={() => scrollToSection('#countdown')}
+            <motion.button
+              onClick={() => scrollToSection('#events')}
               className="cyber-button px-6 py-2 bg-primary text-primary-foreground font-cyber hover:bg-primary/80 neon-border"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
               Register Now
-            </motion.button> */}
+            </motion.button>
           </div>
 
           {/* Mobile Menu Button */}
@@ -125,13 +125,13 @@ export const Header = () => {
                     {'>'} {item.name}
                   </motion.button>
                 ))}
-                {/* <motion.button
-                  onClick={() => scrollToSection('#countdown')}
+                <motion.button
+                  onClick={() => scrollToSection('#events')}
                   className="cyber-button px-6 py-3 bg-primary text-primary-foreground font-cyber hover:bg-primary/80 neon-border text-center"
                   whileTap={{ scale: 0.95 }}
                 >
                   Register Now
-                </motion.button> */}
+                </motion.button>
               </div>
             </motion.div>
           )}

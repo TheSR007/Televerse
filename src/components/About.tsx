@@ -79,7 +79,7 @@ const highlights = [
   {
     icon: BookOpen,
     title: "Publication",
-    description: "TeleTales - Official department magazine",
+    description: "TeleTales - Official departmental magazine",
   },
   {
     icon: Network,
