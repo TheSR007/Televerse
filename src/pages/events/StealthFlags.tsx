@@ -219,66 +219,102 @@ const StealthFlags = () => {
             transition={{ duration: 0.6, delay: 0.8 }}
             className="mb-12"
           >
-            <h2 className="text-3xl font-mono text-[hsl(var(--cyber-cyan))] mb-8 neon-text">Challenge Categories</h2>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {/* Web Exploitation */}
-              <div className="bg-black/50 backdrop-blur-sm border-2 border-[hsl(var(--cyber-cyan))]/30 p-6 hover:border-[hsl(var(--cyber-cyan))] transition-all duration-300">
-                <div className="flex items-center gap-3 mb-3">
-                  <Shield className="w-6 h-6 text-[hsl(var(--cyber-cyan))]" />
-                  <h3 className="text-xl font-mono text-[hsl(var(--cyber-cyan))]">Web Exploitation</h3>
+            <h2 className="text-3xl font-mono text-[hsl(var(--cyber-cyan))] mb-8 neon-text">CTF Categories (in Pentesting Order)</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+              {/* Information Gathering */}
+              <div className="bg-black/50 backdrop-blur-sm border-2 border-[hsl(var(--cyber-cyan))]/30 p-4 hover:border-[hsl(var(--cyber-cyan))] transition-all duration-300">
+                <div className="flex items-center gap-3 mb-2">
+                  <MapPin className="w-6 h-6 text-[hsl(var(--cyber-cyan))]" />
+                  <h3 className="text-lg font-mono text-[hsl(var(--cyber-cyan))]">Information Gathering</h3>
                 </div>
-                <p className="text-gray-300">Uncover and exploit vulnerabilities in web applications</p>
+                <p className="text-gray-300 text-sm">Collecting intelligence and reconnaissance data</p>
+              </div>
+
+              {/* Web Exploitation */}
+              <div className="bg-black/50 backdrop-blur-sm border-2 border-[hsl(var(--cyber-cyan))]/30 p-4 hover:border-[hsl(var(--cyber-cyan))] transition-all duration-300">
+                <div className="flex items-center gap-3 mb-2">
+                  <Shield className="w-6 h-6 text-[hsl(var(--cyber-cyan))]" />
+                  <h3 className="text-lg font-mono text-[hsl(var(--cyber-cyan))]">Web Exploitation</h3>
+                </div>
+                <p className="text-gray-300 text-sm">Uncover and exploit vulnerabilities in web applications</p>
               </div>
 
               {/* Cryptography */}
-              <div className="bg-black/50 backdrop-blur-sm border-2 border-[hsl(var(--cyber-cyan))]/30 p-6 hover:border-[hsl(var(--cyber-cyan))] transition-all duration-300">
-                <div className="flex items-center gap-3 mb-3">
+              <div className="bg-black/50 backdrop-blur-sm border-2 border-[hsl(var(--cyber-cyan))]/30 p-4 hover:border-[hsl(var(--cyber-cyan))] transition-all duration-300">
+                <div className="flex items-center gap-3 mb-2">
                   <Lock className="w-6 h-6 text-[hsl(var(--cyber-cyan))]" />
-                  <h3 className="text-xl font-mono text-[hsl(var(--cyber-cyan))]">Cryptography</h3>
+                  <h3 className="text-lg font-mono text-[hsl(var(--cyber-cyan))]">Cryptography</h3>
                 </div>
-                <p className="text-gray-300">Break ciphers and decode hidden messages</p>
+                <p className="text-gray-300 text-sm">Break ciphers and decode hidden messages</p>
+              </div>
+
+              {/* Steganography */}
+              <div className="bg-black/50 backdrop-blur-sm border-2 border-[#FFD700]/30 p-4 hover:border-[#FFD700] transition-all duration-300">
+                <div className="flex items-center gap-3 mb-2">
+                  <Download className="w-6 h-6 text-[#FFD700]" />
+                  <h3 className="text-lg font-mono text-[#FFD700]">Steganography</h3>
+                </div>
+                <p className="text-gray-300 text-sm">Find hidden data in images and files</p>
               </div>
 
               {/* Reverse Engineering */}
-              <div className="bg-black/50 backdrop-blur-sm border-2 border-[#FFD700]/30 p-6 hover:border-[#FFD700] transition-all duration-300">
-                <div className="flex items-center gap-3 mb-3">
-                  <Key className="w-6 h-6 text-[#FFD700]" />
-                  <h3 className="text-xl font-mono text-[#FFD700]">Reverse Engineering</h3>
+              <div className="bg-black/50 backdrop-blur-sm border-2 border-[#FF1493]/30 p-4 hover:border-[#FF1493] transition-all duration-300">
+                <div className="flex items-center gap-3 mb-2">
+                  <Key className="w-6 h-6 text-[#FF1493]" />
+                  <h3 className="text-lg font-mono text-[#FF1493]">Reverse Engineering</h3>
                 </div>
-                <p className="text-gray-300">Analyze binaries and uncover their secrets</p>
-              </div>
-
-              {/* Forensics */}
-              <div className="bg-black/50 backdrop-blur-sm border-2 border-[hsl(var(--cyber-cyan))]/30 p-6 hover:border-[hsl(var(--cyber-cyan))] transition-all duration-300">
-                <div className="flex items-center gap-3 mb-3">
-                  <Shield className="w-6 h-6 text-[hsl(var(--cyber-cyan))]" />
-                  <h3 className="text-xl font-mono text-[hsl(var(--cyber-cyan))]">Forensics</h3>
-                </div>
-                <p className="text-gray-300">Investigate digital evidence and network traces</p>
+                <p className="text-gray-300 text-sm">Analyze binaries and uncover their secrets</p>
               </div>
 
               {/* Binary Exploitation */}
-              <div className="bg-black/50 backdrop-blur-sm border-2 border-[hsl(var(--cyber-cyan))]/30 p-6 hover:border-[hsl(var(--cyber-cyan))] transition-all duration-300">
-                <div className="flex items-center gap-3 mb-3">
-                  <Lock className="w-6 h-6 text-[hsl(var(--cyber-cyan))]" />
-                  <h3 className="text-xl font-mono text-[hsl(var(--cyber-cyan))]">Binary Exploitation</h3>
+              <div className="bg-black/50 backdrop-blur-sm border-2 border-[hsl(var(--cyber-cyan))]/30 p-4 hover:border-[hsl(var(--cyber-cyan))] transition-all duration-300">
+                <div className="flex items-center gap-3 mb-2">
+                  <Shield className="w-6 h-6 text-[hsl(var(--cyber-cyan))]" />
+                  <h3 className="text-lg font-mono text-[hsl(var(--cyber-cyan))]">Binary Exploitation</h3>
                 </div>
-                <p className="text-gray-300">Exploit low-level program vulnerabilities</p>
+                <p className="text-gray-300 text-sm">Exploit low-level program vulnerabilities</p>
               </div>
 
-              {/* OSINT */}
-              <div className="bg-black/50 backdrop-blur-sm border-2 border-[#FFD700]/30 p-6 hover:border-[#FFD700] transition-all duration-300">
-                <div className="flex items-center gap-3 mb-3">
-                  <Key className="w-6 h-6 text-[#FFD700]" />
-                  <h3 className="text-xl font-mono text-[#FFD700]">OSINT</h3>
+              {/* Forensics */}
+              <div className="bg-black/50 backdrop-blur-sm border-2 border-[#00FF00]/30 p-4 hover:border-[#00FF00] transition-all duration-300">
+                <div className="flex items-center gap-3 mb-2">
+                  <Clock className="w-6 h-6 text-[#00FF00]" />
+                  <h3 className="text-lg font-mono text-[#00FF00]">Forensics</h3>
                 </div>
-                <p className="text-gray-300">Gather intelligence from public sources</p>
+                <p className="text-gray-300 text-sm">Investigate digital evidence and network traces</p>
+              </div>
+
+              {/* Malware Analysis */}
+              <div className="bg-black/50 backdrop-blur-sm border-2 border-[#FFD700]/30 p-4 hover:border-[#FFD700] transition-all duration-300">
+                <div className="flex items-center gap-3 mb-2">
+                  <Download className="w-6 h-6 text-[#FFD700]" />
+                  <h3 className="text-lg font-mono text-[#FFD700]">Malware Analysis</h3>
+                </div>
+                <p className="text-gray-300 text-sm">Analyze and understand malicious software</p>
+              </div>
+
+              {/* AI/ML in Cybersecurity */}
+              <div className="bg-black/50 backdrop-blur-sm border-2 border-[#FF1493]/30 p-4 hover:border-[#FF1493] transition-all duration-300">
+                <div className="flex items-center gap-3 mb-2">
+                  <Key className="w-6 h-6 text-[#FF1493]" />
+                  <h3 className="text-lg font-mono text-[#FF1493]">AI/ML in Cybersecurity</h3>
+                </div>
+                <p className="text-gray-300 text-sm">Machine learning for security applications</p>
+              </div>
+
+              {/* And many more */}
+              <div className="bg-black/50 backdrop-blur-sm border-2 border-[hsl(var(--cyber-cyan))]/30 p-4 hover:border-[hsl(var(--cyber-cyan))] transition-all duration-300">
+                <div className="flex items-center gap-3 mb-2">
+                  <Trophy className="w-6 h-6 text-[hsl(var(--cyber-cyan))]" />
+                  <h3 className="text-lg font-mono text-[hsl(var(--cyber-cyan))]">And many more...</h3>
+                </div>
+                <p className="text-gray-300 text-sm">Additional challenges and surprise categories</p>
               </div>
             </div>
           </motion.div>
 
           {/* Workshop Schedule */}
-          <motion.div
+          {/* <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 1.0 }}
@@ -309,6 +345,45 @@ const StealthFlags = () => {
                 <Download className="w-4 h-4" />
                 Download Rulebook & Resources
               </button>
+            </div>
+          </motion.div> */}
+
+          {/* Eligibility & Team Rules */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 1.0 }}
+            className="mb-12"
+          >
+            <h2 className="text-3xl font-mono text-[hsl(var(--cyber-cyan))] mb-6 neon-text">Eligibility & Team Rules</h2>
+            
+            <div className="bg-black/50 backdrop-blur-sm border-2 border-[#FFD700]/30 p-6 rounded-lg">
+              <div className="space-y-3">
+                <div className="flex items-start gap-3">
+                  <div className="w-2 h-2 bg-[#FFD700] rounded-full mt-2 flex-shrink-0" />
+                  <p className="text-gray-300">Open to Bangladeshi students from any institution (University, Polytechnic, College, School).</p>
+                </div>
+                
+                <div className="flex items-start gap-3">
+                  <div className="w-2 h-2 bg-[#FF1493] rounded-full mt-2 flex-shrink-0" />
+                  <p className="text-gray-300">No industry professionals allowed; only current students.</p>
+                </div>
+                
+                <div className="flex items-start gap-3">
+                  <div className="w-2 h-2 bg-[#00FFFF] rounded-full mt-2 flex-shrink-0" />
+                  <p className="text-gray-300">Student ID and verification will be required for prize claim.</p>
+                </div>
+                
+                <div className="flex items-start gap-3">
+                  <div className="w-2 h-2 bg-[#00FF00] rounded-full mt-2 flex-shrink-0" />
+                  <p className="text-gray-300">Teams can have up to 4 members.</p>
+                </div>
+                
+                <div className="flex items-start gap-3">
+                  <div className="w-2 h-2 bg-[#FFD700] rounded-full mt-2 flex-shrink-0" />
+                  <p className="text-gray-300">Cross-institution teams are allowed if all members are eligible students.</p>
+                </div>
+              </div>
             </div>
           </motion.div>
 
