@@ -181,7 +181,7 @@ const AIFication = () => {
             transition={{ duration: 0.6, delay: 0.6 }}
             className="mb-12"
           >
-            <h2 className="text-3xl font-mono text-[#00FFFF] mb-8 neon-text">Competition Phases</h2>
+            <h2 className="text-3xl font-mono text-[#00FFFF] mb-8 text-center  neon-text">Competition Phases</h2>
             
             {/* Phase 1 */}
             <div className="bg-black/50 backdrop-blur-sm border-2 border-[#00FFFF]/30 p-8 mb-8">
@@ -340,7 +340,7 @@ const AIFication = () => {
       
           </motion.div>
 
-                    {/* Judging/Scoring Criteria Section */}
+          {/* Judging/Scoring Criteria Section */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -399,7 +399,6 @@ const AIFication = () => {
                 <span className="text-[#FFD700] font-bold font-mono text-lg neon-text-yellow">
                   Google Classroom
                 </span>
-                .
               </p>
             </motion.div>
           </motion.div>
@@ -415,7 +414,7 @@ const AIFication = () => {
             
             <div className="grid md:grid-cols-1 gap-6 mb-6">
               <div className="text-center">
-                <h4 className="text-xl font-mono text-[#00FFFF] mb-2">S.M. Shahriar</h4>
+                <h4 className="text-xl font-mono text-[#00FFFF] mb-2">S.M.Shahriar</h4>
                 <p className="text-gray-300 mb-1">Event Lead</p>
                 <a href="tel:+8801313264635" className="text-[hsl(var(--cyber-pink))] hover:underline flex items-center justify-center gap-2">
                   <Phone className="w-4 h-4" />
