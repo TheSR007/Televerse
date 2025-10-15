@@ -1,6 +1,6 @@
 import { motion } from "framer-motion"
 import { Link, useNavigate } from "react-router-dom"
-import { ArrowLeft, Calendar, Clock, MapPin, Trophy, ExternalLink, Users, Code, Server, Download } from "lucide-react"
+import { ArrowLeft, Calendar, Clock, MapPin, Mail, Phone, Trophy, ExternalLink, Users, Code, Server, Download } from "lucide-react"
 
 const APIAvengers = () => {
   const navigate = useNavigate()
@@ -127,7 +127,7 @@ const APIAvengers = () => {
 
               {/* Registration Button */}
               <motion.a
-                href="https://docs.google.com/forms/"
+                href="https://forms.gle/hRhseLD6EE17jBRW7"
                 target="_blank"
                 rel="noopener noreferrer"
                 whileHover={{ scale: 1.03 }}
@@ -145,71 +145,71 @@ const APIAvengers = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.4 }}
-            className="bg-black/50 backdrop-blur-sm border-2 border-[#FF1493]/20 p-8 mb-12"
+            className="bg-black/50 backdrop-blur-sm border-2 border-[hsl(var(--cyber-pink))]/20 p-8 mb-12"
           >
-            <h2 className="text-3xl font-mono text-[#FF1493] mb-8 neon-text-pink">Event Schedule</h2>
-            
-            <div className="space-y-6">
+            <h2 className="text-3xl font-mono text-[hsl(var(--cyber-pink))] mb-6 neon-text-pink">Competition Structure</h2>
+            <div className="grid md:grid-cols-3 gap-6">
               {/* Workshop */}
-              <div className="grid md:grid-cols-4 gap-4 items-center p-4 border border-[#00FFFF]/30 rounded-lg">
-                <div className="md:col-span-1">
-                  <div className="flex items-center gap-2 text-[#00FFFF]">
-                    <Calendar className="w-5 h-5" />
-                    <span className="font-mono">Nov 6, 2025</span>
+              <div className="text-center p-6 border border-[#00FFFF]/30 rounded-lg">
+                <div className="text-4xl font-mono text-[#00FFFF] mb-2">WORKSHOP</div>
+                <h3 className="text-xl font-mono text-[#00FFFF] mb-4">Containerization & CI/CD</h3>
+                <div className="space-y-2 text-gray-300">
+                  <div className="flex items-center justify-center gap-2">
+                    <Calendar className="w-5 h-5 text-[#00FFFF]" />
+                    <span>Nov 6, 2025</span>
                   </div>
-                </div>
-                <div className="md:col-span-2">
-                  <h3 className="text-xl font-mono text-white">Workshop: Containerization & CI/CD</h3>
-                  <p className="text-gray-300">Learn about Docker, Kubernetes, and pipeline setup</p>
-                </div>
-                <div className="md:col-span-1">
-                  <div className="flex items-center gap-2 text-[hsl(var(--cyber-yellow))]">
-                    <Clock className="w-5 h-5" />
-                    <span className="font-mono">8:00 - 9:00 PM</span>
+                  <div className="flex items-center justify-center gap-2">
+                    <Clock className="w-5 h-5 text-[hsl(var(--cyber-pink))]" />
+                    <span>8:00 - 9:00 PM</span>
                   </div>
-                  <div className="text-gray-400 text-sm">Online - Free</div>
+                  <div className="flex items-center justify-center gap-2">
+                    <MapPin className="w-5 h-5 text-[#00FFFF]" />
+                    <span>Online</span>
+                  </div>
+                  <p className="text-sm mt-4">Learn about Docker, Kubernetes, and pipeline setup</p>
+                  <div className="text-[hsl(var(--cyber-yellow))] text-sm font-mono">Free</div>
+                </div>
+              </div>
+              
+              {/* Phase 1 */}
+              <div className="text-center p-6 border border-[#FF1493]/30 rounded-lg">
+                <h3 className="text-4xl font-mono text-[#FF1493] mb-2">Preliminary Round</h3>
+                <div className="space-y-2 text-gray-300">
+                  <div className="flex items-center justify-center gap-2">
+                    <Calendar className="w-5 h-5 text-[#FF1493]" />
+                    <span>Nov 13, 2025</span>
+                  </div>
+                  <div className="flex items-center justify-center gap-2">
+                    <Clock className="w-5 h-5 text-[hsl(var(--cyber-pink))]" />
+                    <span>9:00 - 11:00 PM</span>
+                  </div>
+                  <div className="flex items-center justify-center gap-2">
+                    <MapPin className="w-5 h-5 text-[#FF1493]" />
+                    <span>Online</span>
+                  </div>
+                  <p className="text-sm mt-4">MCQ and software development problems</p>
+                  <div className="text-[hsl(var(--cyber-yellow))] text-sm font-mono">200 BDT/Team</div>
                 </div>
               </div>
 
-              {/* Preliminary Round */}
-              <div className="grid md:grid-cols-4 gap-4 items-center p-4 border border-[#FF1493]/30 rounded-lg">
-                <div className="md:col-span-1">
-                  <div className="flex items-center gap-2 text-[#00FFFF]">
-                    <Calendar className="w-5 h-5" />
-                    <span className="font-mono">Nov 13, 2025</span>
+              {/* Phase 2 */}
+              <div className="text-center p-6 border border-[#FFD700]/30 rounded-lg bg-[#FFD700]/10">
+                <h3 className="text-4xl font-mono text-[#FFD700] mb-2">Final Hackathon</h3>
+                <div className="space-y-2 text-gray-300">
+                  <div className="flex items-center justify-center gap-2">
+                    <Calendar className="w-5 h-5 text-[#FFD700]" />
+                    <span>Nov 21, 2025</span>
                   </div>
-                </div>
-                <div className="md:col-span-2">
-                  <h3 className="text-xl font-mono text-white">Preliminary Round</h3>
-                  <p className="text-gray-300">MCQ and software development problems</p>
-                </div>
-                <div className="md:col-span-1">
-                  <div className="flex items-center gap-2 text-[hsl(var(--cyber-yellow))]">
-                    <Clock className="w-5 h-5" />
-                    <span className="font-mono">9:00 - 11:00 PM</span>
+                  <div className="flex items-center justify-center gap-2">
+                    <Clock className="w-5 h-5 text-[hsl(var(--cyber-pink))]" />
+                    <span>9:00 - 8:00 PM</span>
                   </div>
-                  <div className="text-gray-400 text-sm">Online - 200 BDT/Team</div>
-                </div>
-              </div>
-
-              {/* Final Round */}
-              <div className="grid md:grid-cols-4 gap-4 items-center p-4 border border-[hsl(var(--cyber-yellow))]/30 rounded-lg bg-[hsl(var(--cyber-yellow))]/10">
-                <div className="md:col-span-1">
-                  <div className="flex items-center gap-2 text-[#00FFFF]">
-                    <Calendar className="w-5 h-5" />
-                    <span className="font-mono">Nov 21, 2025</span>
+                  <div className="flex items-center justify-center gap-2">
+                    <MapPin className="w-5 h-5 text-[#FFD700]" />
+                    <span>CUET Premises</span>
                   </div>
-                </div>
-                <div className="md:col-span-2">
-                  <h3 className="text-xl font-mono text-[hsl(var(--cyber-yellow))]">Final Hackathon</h3>
-                  <p className="text-gray-300">End-to-end web application development and presentation</p>
-                </div>
-                <div className="md:col-span-1">
-                  <div className="flex items-center gap-2 text-[hsl(var(--cyber-yellow))]">
-                    <Clock className="w-5 h-5" />
-                    <span className="font-mono">9:00 AM - 8:00 PM</span>
-                  </div>
-                  <div className="text-gray-400 text-sm">Offline - 2000 BDT/Team</div>
+                  <p className="text-sm mt-4">End-to-end web application development and presentation</p>
+                  <div className="text-[hsl(var(--cyber-yellow))] text-sm font-mono">2000 BDT/Team</div>
                 </div>
               </div>
             </div>
@@ -222,27 +222,27 @@ const APIAvengers = () => {
             transition={{ duration: 0.6, delay: 0.6 }}
             className="bg-black/50 backdrop-blur-sm border-2 border-[hsl(var(--cyber-yellow))]/20 p-8 mb-12"
           >
-            <h2 className="text-3xl font-mono text-[hsl(var(--cyber-yellow))] mb-6 neon-text-yellow">Prize Breakdown (Total: 70,000 Tk)</h2>
+            <h2 className="text-3xl font-mono text-[hsl(var(--cyber-yellow))] mb-6 neon-text-yellow">Prize Breakdown (Total: 72,000 Tk)</h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 text-gray-300">
               <div className="text-center p-4 border border-[hsl(var(--cyber-yellow))]/30 rounded-lg">
                 <Trophy className="w-8 h-8 text-[hsl(var(--cyber-yellow))] mx-auto mb-2" />
                 <h3 className="text-xl font-mono text-[hsl(var(--cyber-yellow))]">Champion</h3>
-                <p className="text-2xl font-bold text-white">30,000 Tk</p>
+                <p className="text-2xl font-bold text-white">35,000 Tk</p>
               </div>
               <div className="text-center p-4 border border-[#C0C0C0]/30 rounded-lg">
                 <Trophy className="w-8 h-8 text-[#C0C0C0] mx-auto mb-2" />
                 <h3 className="text-xl font-mono text-[#C0C0C0]">1st Runner-up</h3>
-                <p className="text-2xl font-bold text-white">20,000 Tk</p>
+                <p className="text-2xl font-bold text-white">25,000 Tk</p>
               </div>
               <div className="text-center p-4 border border-[#CD7F32]/30 rounded-lg">
                 <Trophy className="w-8 h-8 text-[#CD7F32] mx-auto mb-2" />
                 <h3 className="text-xl font-mono text-[#CD7F32]">2nd Runner-up</h3>
                 <p className="text-2xl font-bold text-white">12,000 Tk</p>
               </div>
-              <div className="text-center p-4 border border-[#FF1493]/30 rounded-lg">
-                <Trophy className="w-8 h-8 text-[#FF1493] mx-auto mb-2" />
-                <h3 className="text-xl font-mono text-[#FF1493]">CUET Rising Team</h3>
-                <p className="text-2xl font-bold text-white">8,000 Tk</p>
+              <div className="text-center p-4 border border-[hsl(var(--cyber-cyan))]/30 rounded-lg">
+                <Trophy className="w-8 h-8 text-[hsl(var(--cyber-cyan))] mx-auto mb-2" />
+                <h3 className="text-xl font-mono text-[hsl(var(--cyber-cyan))]">CUET Rising Team</h3>
+                <p className="text-2xl font-bold text-white">TBA</p>
               </div>
             </div>
           </motion.div>
@@ -272,14 +272,14 @@ const APIAvengers = () => {
                   <div className="w-2 h-2 bg-[#00FFFF] rounded-full" />
                   Must be physically present for finals
                 </div>
-                <div className="flex items-center gap-2">
+                {/* <div className="flex items-center gap-2">
                   <div className="w-2 h-2 bg-[#00FFFF] rounded-full" />
                   New GitHub repository created onsite
                 </div>
                 <div className="flex items-center gap-2">
                   <div className="w-2 h-2 bg-[#00FFFF] rounded-full" />
                   No pre-developed code allowed
-                </div>
+                </div> */}
               </div>
             </div>
 
@@ -305,16 +305,16 @@ const APIAvengers = () => {
                   <div className="w-2 h-2 bg-[#FF1493] rounded-full" />
                   API Development
                 </div>
-                <div className="flex items-center gap-2">
+                {/* <div className="flex items-center gap-2">
                   <div className="w-2 h-2 bg-[#FF1493] rounded-full" />
                   Production Deployment
-                </div>
+                </div> */}
               </div>
             </div>
           </motion.div>
 
           {/* Example Challenge */}
-          <motion.div
+          {/* <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 1.0 }}
@@ -378,7 +378,50 @@ const APIAvengers = () => {
                 Download Complete Rulebook
               </button>
             </div>
+          </motion.div> */}
+
+          {/* Contact Information */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 1.8 }}
+            className="bg-black/50 backdrop-blur-sm border-2 border-[#FFD700]/20 p-8 text-center mb-12"
+          >
+            <h2 className="text-3xl font-mono text-[#FFD700] mb-6 neon-text-yellow">Contact Information</h2>
+            
+            <div className="grid md:grid-cols-2 gap-6 mb-6">
+              <div className="text-center">
+                <h4 className="text-xl font-mono text-[#00FFFF] mb-2">Ridwan Mahmoud</h4>
+                <p className="text-gray-300 mb-1">Event Lead</p>
+                <a href="tel:01537345408" className="text-[hsl(var(--cyber-pink))] hover:underline flex items-center justify-center gap-2">
+                  <Phone className="w-4 h-4" />
+                  01537345408
+                </a>
+              </div>
+              
+              <div className="text-center">
+                <h4 className="text-xl font-mono text-[#00FFFF] mb-2">Farhan Tanvir</h4>
+                <p className="text-gray-300 mb-1">Event Manager</p>
+                <a href="tel:015373384030" className="text-[hsl(var(--cyber-pink))] hover:underline flex items-center justify-center gap-2">
+                  <Phone className="w-4 h-4" />
+                  015373384030
+                </a>
+              </div>
+            </div>
+
+            <div className="text-center mb-4">
+              <a href="mailto:eteteleverse@gmail.com" className="text-[#00FFFF] hover:underline flex items-center justify-center gap-2 text-lg">
+                <Mail className="w-5 h-5" />
+                eteteleverse@gmail.com
+              </a>
+            </div>
+
+            <div className="mt-6 pt-6 border-t border-[#FFD700]/30">
+              <p className="text-gray-300">Organized by Department of Electronics and Telecommunication Engineering</p>
+              <p className="text-[#00FFFF] font-mono">Chittagong University of Engineering and Technology</p>
+            </div>
           </motion.div>
+
         </motion.div>
       </div>
     </div>

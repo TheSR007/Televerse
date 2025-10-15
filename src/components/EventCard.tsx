@@ -13,6 +13,7 @@ export function EventCard({ event, index }: EventCardProps) {
     CTF: "hsl(var(--cyber-cyan))",
     Techathon: "hsl(var(--cyber-pink))",
     Hackathon: "hsl(var(--cyber-yellow))",
+    AIQuest: "hsl(var(--cyber-purple))",
   }
 
   const categoryColor = categoryColors[event.category] || "hsl(var(--cyber-cyan))"

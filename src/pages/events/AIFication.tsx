@@ -90,7 +90,7 @@ const AIFication = () => {
               <div 
                 className="absolute inset-0 rounded-full opacity-0 group-hover:opacity-40 blur-xl transition-all duration-500 -z-10"
                 style={{
-                  backgroundColor: 'hsl(var(--cyber-yellow))',
+                  backgroundColor: 'hsl(var(--cyber-purple))',
                 }}
               />
             </motion.div>
@@ -99,8 +99,8 @@ const AIFication = () => {
             <div className="relative z-10 h-full flex flex-col justify-center p-6 lg:p-8">
               {/* Category Badge */}
               <div className="flex justify-start mb-4 lg:mb-6">
-                <div className="inline-block px-3 py-1 lg:px-4 lg:py-2 font-mono text-xs lg:text-sm font-bold border-2 bg-black/70 backdrop-blur-sm rounded-sm text-[hsl(var(--cyber-yellow))] border-[hsl(var(--cyber-yellow))] shadow-[0_0_15px_hsl(var(--cyber-yellow))]">
-                  HACKATHON
+                <div className="inline-block px-3 py-1 lg:px-4 lg:py-2 font-mono text-xs lg:text-sm font-bold border-2 bg-black/70 backdrop-blur-sm rounded-sm text-[hsl(var(--cyber-purple))] border-[hsl(var(--cyber-purple))] shadow-[0_0_15px_hsl(var(--cyber-purple))]">
+                  AIQuest
                 </div>
               </div>
 
