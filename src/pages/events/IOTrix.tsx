@@ -130,18 +130,34 @@ const IOTrix = () => {
                 </span>
               </div>
 
-              {/* Registration Button */}
-              <motion.a
-                href="https://docs.google.com/forms/"
-                target="_blank"
-                rel="noopener noreferrer"
-                whileHover={{ scale: 1.03 }}
-                whileTap={{ scale: 0.98 }}
-                className="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-[#00F0FF] to-[#00FF94] text-black font-mono font-bold text-sm hover:shadow-md hover:shadow-[#00F0FF]/20 transition-all duration-300 w-fit justify-center rounded-sm"
-              >
-                Register Now
-                <ExternalLink className="w-3 h-3" />
-              </motion.a>
+              {/* Buttons Container */}
+              <div className="flex flex-col sm:flex-row gap-4">
+                {/* Registration Button */}
+                <motion.a
+                  href="N/A"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  whileHover={{ scale: 1.03 }}
+                  whileTap={{ scale: 0.98 }}
+                  className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-[#00F0FF] to-[#00FF94] text-black font-mono font-bold hover:shadow-md hover:shadow-[#00F0FF]/20 transition-all duration-300 justify-center rounded-sm"
+                >
+                  Register Now
+                  <ExternalLink className="w-4 h-4" />
+                </motion.a>
+                
+                {/* RuleBook Button */}
+                <motion.a
+                  href="https://drive.google.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  whileHover={{ scale: 1.03 }}
+                  whileTap={{ scale: 0.98 }}
+                  className="px-6 py-3 border-2 border-[#FF1493] text-[#FF1493] font-mono font-bold hover:bg-[#FF1493] hover:text-black transition-all duration-300 flex items-center gap-2"
+                >
+                  <Download className="w-4 h-4" />
+                  Download Rulebook
+                </motion.a>
+              </div>
             </div>
           </div>
 

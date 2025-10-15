@@ -69,10 +69,6 @@ const APIAvengers = () => {
             {/* Event Logo in Corner */}
             <motion.div 
               className="absolute top-4 right-4 w-16 h-16 sm:w-20 sm:h-20 lg:w-24 lg:h-24 z-10 opacity-80 group-hover:opacity-100 transition-all duration-300"
-              whileHover={{ 
-                scale: 1.15,
-                rotate: 5
-              }}
             >
               <img 
                 src="/api_avengers.webp" 
@@ -125,18 +121,34 @@ const APIAvengers = () => {
                 </span>
               </div>
 
-              {/* Registration Button */}
-              <motion.a
-                href="https://forms.gle/hRhseLD6EE17jBRW7"
-                target="_blank"
-                rel="noopener noreferrer"
-                whileHover={{ scale: 1.03 }}
-                whileTap={{ scale: 0.98 }}
-                className="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-[#00F0FF] to-[#00FF94] text-black font-mono font-bold text-sm hover:shadow-md hover:shadow-[#00F0FF]/20 transition-all duration-300 w-fit justify-center rounded-sm"
-              >
-                Register Now
-                <ExternalLink className="w-3 h-3" />
-              </motion.a>
+              {/* Buttons Container */}
+              <div className="flex flex-col sm:flex-row gap-4">
+                {/* Registration Button */}
+                <motion.a
+                  href="https://forms.gle/hRhseLD6EE17jBRW7"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  whileHover={{ scale: 1.03 }}
+                  whileTap={{ scale: 0.98 }}
+                  className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-[#00F0FF] to-[#00FF94] text-black font-mono font-bold hover:shadow-md hover:shadow-[#00F0FF]/20 transition-all duration-300 justify-center rounded-sm"
+                >
+                  Register Now
+                  <ExternalLink className="w-4 h-4" />
+                </motion.a>
+                
+                {/* RuleBook Button */}
+                <motion.a
+                  href="https://drive.google.com/uc?export=download&id=1Ksjwd75sfpywHSLvua2ojJ3EQlQiOfKt"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  whileHover={{ scale: 1.03 }}
+                  whileTap={{ scale: 0.98 }}
+                  className="px-6 py-3 border-2 border-[#FF1493] text-[#FF1493] font-mono font-bold hover:bg-[#FF1493] hover:text-black transition-all duration-300 flex items-center gap-2"
+                >
+                  <Download className="w-4 h-4" />
+                  Download Rulebook
+                </motion.a>
+              </div>
             </div>
           </div>
 
@@ -147,10 +159,10 @@ const APIAvengers = () => {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="bg-black/50 backdrop-blur-sm border-2 border-[hsl(var(--cyber-pink))]/20 p-8 mb-12"
           >
-            <h2 className="text-3xl font-mono text-[hsl(var(--cyber-pink))] mb-6 neon-text-pink">Competition Structure</h2>
-            <div className="grid md:grid-cols-3 gap-6">
+            <h2 className="text-3xl font-mono text-[#FF1493] mb-6 neon-text-pink">Competition Structure</h2>
+            <div className="grid md:grid-cols-2 gap-8">
               {/* Workshop */}
-              <div className="text-center p-6 border border-[#00FFFF]/30 rounded-lg">
+              {/* <div className="text-center p-6 border border-[#00FFFF]/30 rounded-lg">
                 <div className="text-4xl font-mono text-[#00FFFF] mb-2">WORKSHOP</div>
                 <h3 className="text-xl font-mono text-[#00FFFF] mb-4">Containerization & CI/CD</h3>
                 <div className="space-y-2 text-gray-300">
@@ -169,32 +181,34 @@ const APIAvengers = () => {
                   <p className="text-sm mt-4">Learn about Docker, Kubernetes, and pipeline setup</p>
                   <div className="text-[hsl(var(--cyber-yellow))] text-sm font-mono">Free</div>
                 </div>
-              </div>
+              </div> */}
               
               {/* Phase 1 */}
-              <div className="text-center p-6 border border-[#FF1493]/30 rounded-lg">
-                <h3 className="text-4xl font-mono text-[#FF1493] mb-2">Preliminary Round</h3>
+              <div className="text-center p-6 border border-[#00FFFF]/30 rounded-lg">
+                <div className="text-4xl font-mono text-[#00FFFF] mb-2">PHASE 1</div>
+                <h3 className="text-xl font-mono text-[#FFD700] mb-4">Preliminary Round</h3>
                 <div className="space-y-2 text-gray-300">
                   <div className="flex items-center justify-center gap-2">
-                    <Calendar className="w-5 h-5 text-[#FF1493]" />
+                    <Calendar className="w-5 h-5 text-[#00FFFF]" />
                     <span>Nov 13, 2025</span>
                   </div>
                   <div className="flex items-center justify-center gap-2">
                     <Clock className="w-5 h-5 text-[hsl(var(--cyber-pink))]" />
-                    <span>9:00 - 11:00 PM</span>
+                    <span>9:00 - 12:00 PM</span>
                   </div>
                   <div className="flex items-center justify-center gap-2">
-                    <MapPin className="w-5 h-5 text-[#FF1493]" />
+                    <MapPin className="w-5 h-5 text-[#00FFFF]" />
                     <span>Online</span>
                   </div>
-                  <p className="text-sm mt-4">MCQ and software development problems</p>
+                  <p className="text-sm mt-4">Screening test including MCQs and problem-solving tasks related to software development and system design</p>
                   <div className="text-[hsl(var(--cyber-yellow))] text-sm font-mono">200 BDT/Team</div>
                 </div>
               </div>
 
               {/* Phase 2 */}
               <div className="text-center p-6 border border-[#FFD700]/30 rounded-lg bg-[#FFD700]/10">
-                <h3 className="text-4xl font-mono text-[#FFD700] mb-2">Final Hackathon</h3>
+                <div className="text-4xl font-mono text-[#FFD700] mb-2">Phase 2</div>
+                <h3 className="text-xl font-mono text-[#FFD700] mb-4">Final Round</h3>
                 <div className="space-y-2 text-gray-300">
                   <div className="flex items-center justify-center gap-2">
                     <Calendar className="w-5 h-5 text-[#FFD700]" />
@@ -208,7 +222,7 @@ const APIAvengers = () => {
                     <MapPin className="w-5 h-5 text-[#FFD700]" />
                     <span>CUET Premises</span>
                   </div>
-                  <p className="text-sm mt-4">End-to-end web application development and presentation</p>
+                  <p className="text-sm mt-4">8-hour hands-on hackathon followed by team presentations before the judging panel</p>
                   <div className="text-[hsl(var(--cyber-yellow))] text-sm font-mono">2000 BDT/Team</div>
                 </div>
               </div>
