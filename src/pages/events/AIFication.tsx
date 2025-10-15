@@ -150,7 +150,7 @@ const AIFication = () => {
             className="bg-black/50 backdrop-blur-sm border-2 border-[#FFD700]/20 p-8 mb-8"
           >
             <h2 className="text-3xl font-mono text-[#FFD700] mb-6 neon-text-yellow">Prize Breakdown (Total: 70,000 Tk)</h2>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 text-gray-300">
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 text-gray-300">
               <div className="text-center p-4 border border-[#FFD700]/30 rounded-lg">
                 <Trophy className="w-8 h-8 text-[#FFD700] mx-auto mb-2" />
                 <h3 className="text-xl font-mono text-[#FFD700]">Champion</h3>
@@ -248,7 +248,7 @@ const AIFication = () => {
 
             {/* Phase 2 */}
             <div className="bg-black/50 backdrop-blur-sm border-2 border-[#00FFFF]/30 p-8">
-              <h3 className="text-2xl font-mono text-[#00FFFF] mb-4">Phase 2: Final Presentation</h3>
+              <h3 className="text-2xl font-mono text-[#00FFFF] mb-4">Phase 2: Final Presentation (On-Site)</h3>
               <p className="text-gray-300 mb-6">
                 The top 12 teams will present their final solutions in front of judges and audience. 
                 Each team gets 8 minutes to present followed by a 5 minutes Q&A session.
@@ -262,7 +262,85 @@ const AIFication = () => {
             </div>
           </motion.div>
 
-          {/* Judging/Scoring Criteria Section */}
+          {/* Competition Rules and Guidelines*/}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 1.0 }}
+            className="grid md:grid-cols-2 gap-8 mb-12"
+          >
+            {/* Competition Rules */}
+            <div className="bg-black/50 backdrop-blur-sm border-2 border-[hsl(var(--cyber-yellow))]/20 p-6">
+              <h3 className="text-2xl font-mono text-[hsl(var(--cyber-yellow))] mb-4">Competition Rules</h3>
+              <div className="space-y-4 text-gray-300">
+                {/* Rules 1-7 */}
+                <div className="space-y-3">
+                  <div className="flex items-start gap-2">
+                    <span className="text-[hsl(var(--cyber-yellow))] font-mono text-sm mt-0.5">1.</span>
+                    <span>Use of external datasets and fine-tuned models must respect licenses and terms.</span>
+                  </div>
+                  <div className="flex items-start gap-2">
+                    <span className="text-[hsl(var(--cyber-yellow))] font-mono text-sm mt-0.5">2.</span>
+                    <span>Only open-source models are permitted.</span>
+                  </div>
+                  <div className="flex items-start gap-2">
+                    <span className="text-[hsl(var(--cyber-yellow))] font-mono text-sm mt-0.5">3.</span>
+                    <span>APIs or closed-source commercial models (e.g. <strong>OpenAI, Gemini, Claude</strong>, etc.) are not allowed.</span>
+                  </div>
+                  <div className="flex items-start gap-2">
+                    <span className="text-[hsl(var(--cyber-yellow))] font-mono text-sm mt-0.5">4.</span>
+                    <span>Teams must clearly disclose any pretrained models, datasets, or generated content used in their work.</span>
+                  </div>
+                  <div className="flex items-start gap-2">
+                    <span className="text-[hsl(var(--cyber-yellow))] font-mono text-sm mt-0.5">5.</span>
+                    <span>Plagiarism or misrepresentation results in disqualification.</span>
+                  </div>
+                  <div className="flex items-start gap-2">
+                    <span className="text-[hsl(var(--cyber-yellow))] font-mono text-sm mt-0.5">6.</span>
+                    <span>Manual labeling of the test dataset is prohibited and will lead to disqualification.</span>
+                  </div>
+                  <div className="flex items-start gap-2">
+                    <span className="text-[hsl(var(--cyber-yellow))] font-mono text-sm mt-0.5">7.</span>
+                    <span>The organizing committee's decisions are final.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Participation Guidelines */}
+            <div className="bg-black/50 backdrop-blur-sm border-2 border-[hsl(var(--cyber-yellow))]/20 p-6">
+              <h3 className="text-2xl font-mono text-[hsl(var(--cyber-yellow))] mb-4">Participation Guidelines</h3>
+              <div className="space-y-2 text-gray-300">
+                <div className="flex items-center gap-2">
+                  <div className="w-2 h-2 bg-[hsl(var(--cyber-yellow))] rounded-full" />
+                  Team size: 1-3 members
+                </div>
+                <div className="flex items-center gap-2">
+                  <div className="w-2 h-2 bg-[hsl(var(--cyber-yellow))] rounded-full" />
+                  Cross-institution teams allowed
+                </div>
+                <div className="flex items-center gap-2">
+                  <div className="w-2 h-2 bg-[hsl(var(--cyber-yellow))] rounded-full" />
+                  A Participant can register with only one team
+                </div>
+                <div className="flex items-center gap-2">
+                  <div className="w-2 h-2 bg-[hsl(var(--cyber-yellow))] rounded-full" />
+                  No external model APIs allowed
+                </div>
+                <div className="flex items-center gap-2">
+                  <div className="w-2 h-2 bg-[hsl(var(--cyber-yellow))] rounded-full" />
+                  5 submissions per day on Kaggle
+                </div>
+                <div className="flex items-center gap-2">
+                  <div className="w-2 h-2 bg-[hsl(var(--cyber-yellow))] rounded-full" />
+                  All participants get certificates
+                </div>
+              </div>
+            </div>
+      
+          </motion.div>
+
+                    {/* Judging/Scoring Criteria Section */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -309,63 +387,53 @@ const AIFication = () => {
               </div>
             </div>
 
-            <div className="bg-black/40 backdrop-blur-sm border border-gray-600/50 p-4 text-center">
-              <p className="text-gray-300 italic">
-                Further instructions and updates will be shared on Google Classroom.
+            {/* Google Classroom Note */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 1.2 }}
+              className="bg-gradient-to-r from-[#00FFFF]/10 to-[#FFD700]/10 backdrop-blur-sm border-2 border-[#00FFFF]/30 p-6 text-center mb-12"
+            >
+              <p className="text-gray-300">
+                Further instructions and updates will be shared on{" "}
+                <span className="text-[#FFD700] font-bold font-mono text-lg neon-text-yellow">
+                  Google Classroom
+                </span>
+                .
               </p>
-            </div>
+            </motion.div>
           </motion.div>
 
-          {/* Problem Domain & Rules */}
+          {/* Contact Information */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 1.0 }}
-            className="grid md:grid-cols-2 gap-8 mb-12"
+            transition={{ duration: 0.6, delay: 1.8 }}
+            className="bg-black/50 backdrop-blur-sm border-2 border-[#FFD700]/20 p-8 text-center mb-12"
           >
-            {/* Key Rules */}
-            <div className="bg-black/50 backdrop-blur-sm border-2 border-[hsl(var(--cyber-yellow))]/20 p-6">
-              <h3 className="text-2xl font-mono text-[hsl(var(--cyber-yellow))] mb-4">Key Rules</h3>
-              <div className="space-y-2 text-gray-300">
-                <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-[hsl(var(--cyber-yellow))] rounded-full" />
-                  Team size: 1-3 members
-                </div>
-                <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-[hsl(var(--cyber-yellow))] rounded-full" />
-                  Cross-institution teams allowed
-                </div>
-                <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-[hsl(var(--cyber-yellow))] rounded-full" />
-                  No external model APIs allowed
-                </div>
-                <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-[hsl(var(--cyber-yellow))] rounded-full" />
-                  5 submissions per day on Kaggle
-                </div>
-                <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-[hsl(var(--cyber-yellow))] rounded-full" />
-                  All participants get certificates
-                </div>
+            <h2 className="text-3xl font-mono text-[#FFD700] mb-6 neon-text-yellow">Contact Information</h2>
+            
+            <div className="grid md:grid-cols-1 gap-6 mb-6">
+              <div className="text-center">
+                <h4 className="text-xl font-mono text-[#00FFFF] mb-2">S.M. Shahriar</h4>
+                <p className="text-gray-300 mb-1">Event Lead</p>
+                <a href="tel:+8801313264635" className="text-[hsl(var(--cyber-pink))] hover:underline flex items-center justify-center gap-2">
+                  <Phone className="w-4 h-4" />
+                  +8801313264635
+                </a>
+                <a href="mailto:sayeem26s@gmail.com" className="text-[#00FFFF] hover:underline flex items-center justify-center gap-2 mt-2">
+                  <Mail className="w-4 h-4" />
+                  sayeem26s@gmail.com
+                </a>
               </div>
             </div>
 
-            {/* Contact Information */}
-            <div className="bg-black/50 backdrop-blur-sm border-2 border-[#FFD700]/20 p-6">
-              <h3 className="text-2xl font-mono text-[#FFD700] mb-4">Need Help?</h3>
-              <p className="text-gray-300 mb-4">Contact S.M. Shahriar for any queries about the competition</p>
-              <div className="flex flex-col gap-3">
-                <a href="mailto:sayeem26s@gmail.com" className="flex items-center gap-2 text-[#00FFFF] hover:underline">
-                  <Mail className="w-5 h-5" />
-                  Email Us
-                </a>
-                <a href="tel:+8801313264635" className="flex items-center gap-2 text-[#00FFFF] hover:underline">
-                  <Phone className="w-5 h-5" />
-                  Call Us
-                </a>
-              </div>
+            <div className="mt-6 pt-6 border-t border-[#FFD700]/30">
+              <p className="text-gray-300">Organized by Department of Electronics and Telecommunication Engineering</p>
+              <p className="text-[#00FFFF] font-mono">Chittagong University of Engineering and Technology</p>
             </div>
           </motion.div>
+
         </motion.div>
       </div>
     </div>
