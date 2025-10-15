@@ -29,6 +29,22 @@ const Index = () => {
     // }
   }, [isLoading]);
 
+  useEffect(() => {
+    if (isMobile) {
+      const setVH = () => {
+        const vh = window.innerHeight;
+        document.documentElement.style.setProperty('--mobile-vh', `${vh}px`);
+      };
+      
+      setVH();
+      window.addEventListener('load', setVH);
+      
+      return () => {
+        window.removeEventListener('load', setVH);
+      };
+    }
+  }, [isMobile]);
+
   return (
     <>
       {/* <AnimatePresence mode="wait">
@@ -43,13 +59,17 @@ const Index = () => {
           <div className="relative min-h-screen">
             {isMobile ? (
               // Static image for mobile
-              <div className="absolute inset-0 z-0">
-                <img 
-                  src="/poster.webp" 
-                  alt="Background"
-                  className="fixed top-1/2 min-w-full w-auto h-auto object-cover opacity-20"
-                />
-              </div>
+              <img 
+                src="/poster.webp" 
+                alt="Background"
+                className="fixed top-0 left-0 z-0 object-contain opacity-20"
+                style={{
+                  width: '100vw',
+                  height: 'var(--mobile-vh, 100vh)',
+                  minWidth: '100vw',
+                  minHeight: 'var(--mobile-vh, 100vh)',
+                }}
+              />
             ) : (
               // Video for desktop
               <VideoBackground
