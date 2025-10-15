@@ -56,7 +56,7 @@ export const EVENTS: Event[] = [
     time: "9:00 AM - 5:00 PM",
     location: "CUET Premises",
     category: "AIQuest",
-    registration_link: "https://docs.google.com/forms/",
+    registration_link: "https://docs.google.com/forms/d/1Si8Te7tqeR0m2RhewW7bcA8_fumXdl7AsCZfm95h9bM/viewform?pli=1&pli=1&edit_requested=true",
     prizepool: "70k+",
     image_url: "/ai_fication.webp",
     bg_url: "/ai_fication_bg.webp",

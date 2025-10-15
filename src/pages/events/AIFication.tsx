@@ -74,7 +74,7 @@ const AIFication = () => {
             <motion.div 
               className="absolute top-4 right-4 w-16 h-16 sm:w-20 sm:h-20 lg:w-24 lg:h-24 z-10 opacity-80 group-hover:opacity-100 transition-all duration-300"
               whileHover={{ 
-                scale: 1.5,
+                scale: 1.15,
                 rotate: 5
               }}
             >
@@ -131,7 +131,7 @@ const AIFication = () => {
               <div className="flex flex-col sm:flex-row gap-4">
                 {/* Registration Button */}
                 <motion.a
-                  href="N/A"
+                  href="https://docs.google.com/forms/d/1Si8Te7tqeR0m2RhewW7bcA8_fumXdl7AsCZfm95h9bM/viewform?pli=1&pli=1&edit_requested=true"
                   target="_blank"
                   rel="noopener noreferrer"
                   whileHover={{ scale: 1.03 }}
@@ -144,12 +144,12 @@ const AIFication = () => {
                 
                 {/* RuleBook Button */}
                 <motion.a
-                  href="https://drive.google.com/"
+                  href="https://drive.google.com/file/d/1PzT_4PP4PJ1eTeqnbdHexE5xN1cbdmoi/view?usp=sharing"
                   target="_blank"
                   rel="noopener noreferrer"
                   whileHover={{ scale: 1.03 }}
                   whileTap={{ scale: 0.98 }}
-                  className="px-6 py-3 border-2 border-[#FF1493] text-[#FF1493] font-mono font-bold hover:bg-[#FF1493] hover:text-black transition-all duration-300 flex items-center gap-2"
+                  className="px-6 py-3 border-2 border-[hsl(var(--cyber-yellow))] text-[hsl(var(--cyber-yellow))] font-mono font-bold hover:bg-[hsl(var(--cyber-yellow))] hover:text-black transition-all duration-300 flex items-center gap-2"
                 >
                   <Download className="w-4 h-4" />
                   Download Rulebook
@@ -216,17 +216,42 @@ const AIFication = () => {
                   <MapPin className="w-5 h-5 text-[#FFD700]" />
                   <span className="font-mono">Online (Kaggle)</span>
                 </div>
+                <div className="text-[hsl(var(--cyber-yellow))] text-sm font-mono">Registration Fee 750 BDT/Team</div>
               </div>
 
-              <div className="flex gap-4">
-                <button className="px-6 py-3 bg-[#00F0FF] text-black font-mono font-bold hover:bg-[#00FFFF] transition-colors">
-                  Register for Phase 1
-                </button>
-                <button className="px-6 py-3 border-2 border-[hsl(var(--cyber-yellow))] text-[hsl(var(--cyber-yellow))] font-mono font-bold hover:bg-[hsl(var(--cyber-yellow))] hover:text-black transition-colors flex items-center gap-2">
-                  <Download className="w-4 h-4" />
-                  Download Rulebook
-                </button>
-              </div>
+                <div className="flex gap-4">
+                  {/* Buttons Container */}
+                  <div className="flex flex-col sm:flex-row gap-4">
+                    {/* Registration Button */}
+                    <motion.a
+                      href="https://docs.google.com/forms/d/1Si8Te7tqeR0m2RhewW7bcA8_fumXdl7AsCZfm95h9bM/viewform?pli=1&pli=1&edit_requested=true"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      whileHover={{ scale: 1.03 }}
+                      whileTap={{ scale: 0.98 }}
+                      className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-[#00F0FF] to-[#00FF94] text-black font-mono font-bold hover:shadow-md hover:shadow-[#00F0FF]/20 transition-all duration-300 justify-center rounded-sm"
+                    >
+                      Register for Phase 1
+                      <ExternalLink className="w-4 h-4" />
+                    </motion.a>
+                    
+                    {/* RuleBook Button */}
+                    <motion.a
+                      href="https://drive.google.com/file/d/1PzT_4PP4PJ1eTeqnbdHexE5xN1cbdmoi/view?usp=sharing"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      whileHover={{ scale: 1.03 }}
+                      whileTap={{ scale: 0.98 }}
+                      className="px-6 py-3 border-2 border-[hsl(var(--cyber-yellow))] text-[hsl(var(--cyber-yellow))] font-mono font-bold hover:bg-[hsl(var(--cyber-yellow))] hover:text-black transition-all duration-300 flex items-center gap-2"
+                    >
+                      <Download className="w-4 h-4" />
+                      Download Rulebook
+                    </motion.a>
+                    
+                  </div>
+
+                </div>
+
             </div>
 
             {/* Results Announcement */}
@@ -338,14 +363,6 @@ const AIFication = () => {
                 <div className="flex items-center gap-2">
                   <div className="w-2 h-2 bg-[hsl(var(--cyber-yellow))] rounded-full" />
                   A Participant can register with only one team
-                </div>
-                <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-[hsl(var(--cyber-yellow))] rounded-full" />
-                  No external model APIs allowed
-                </div>
-                <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-[hsl(var(--cyber-yellow))] rounded-full" />
-                  5 submissions per day on Kaggle
                 </div>
                 <div className="flex items-center gap-2">
                   <div className="w-2 h-2 bg-[hsl(var(--cyber-yellow))] rounded-full" />

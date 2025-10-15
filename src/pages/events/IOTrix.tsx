@@ -583,12 +583,12 @@ const IOTrix = () => {
               <div className="space-y-4 text-gray-300">
                 <div className="p-3 border border-[#00FFFF]/30 rounded">
                   <div className="font-mono text-[#00FFFF]">Phase 1 Registration</div>
-                  <div className="text-sm">Deadline: October 5, 2025 (7:00 PM)</div>
+                  <div className="text-sm">Deadline: November 5, 2025 (7:00 PM)</div>
                   <div className="text-[#FFD700] font-bold">Fee: 200 BDT/team</div>
                 </div>
                 <div className="p-3 border border-[#FFD700]/30 rounded">
                   <div className="font-mono text-[#FFD700]">Phase 2 Registration</div>
-                  <div className="text-sm">Deadline: October 17, 2025 (for qualified teams)</div>
+                  <div className="text-sm">Deadline: November 17, 2025 (for qualified teams)</div>
                   <div className="text-[#FFD700] font-bold">Fee: 3,000 BDT/team</div>
                 </div>
               </div>

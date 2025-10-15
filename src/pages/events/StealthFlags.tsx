@@ -152,7 +152,7 @@ const StealthFlags = () => {
                   rel="noopener noreferrer"
                   whileHover={{ scale: 1.03 }}
                   whileTap={{ scale: 0.98 }}
-                  className="px-6 py-3 border-2 border-[#FF1493] text-[#FF1493] font-mono font-bold hover:bg-[#FF1493] hover:text-black transition-all duration-300 flex items-center gap-2"
+                  className="px-6 py-3 border-2 border-[hsl(var(--cyber-cyan))] text-[hsl(var(--cyber-cyan))] font-mono font-bold hover:bg-[hsl(var(--cyber-cyan))] hover:text-black transition-all duration-300 flex items-center gap-2"
                 >
                   <Download className="w-4 h-4" />
                   Download Rulebook
