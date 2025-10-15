@@ -11,7 +11,7 @@ export const EVENTS: Event[] = [
     time: "8:00 AM - 4:00 PM",
     location: "CUET Premises",
     category: "Techathon",
-    registration_link: "https://docs.google.com/forms/",
+    registration_link: "https://forms.gle/4x5fFzhMa4p2Lwv66",
     prizepool: "120k",
     image_url: "/iotrix.webp",
     bg_url: "/iotrix_bg.webp",

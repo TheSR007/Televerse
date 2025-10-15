@@ -133,7 +133,7 @@ const IOTrix = () => {
               <div className="flex flex-col sm:flex-row gap-4">
                 {/* Registration Button */}
                 <motion.a
-                  href="N/A"
+                  href="https://forms.gle/4x5fFzhMa4p2Lwv66"
                   target="_blank"
                   rel="noopener noreferrer"
                   whileHover={{ scale: 1.03 }}
@@ -146,7 +146,7 @@ const IOTrix = () => {
                 
                 {/* RuleBook Button */}
                 <motion.a
-                  href="https://drive.google.com/"
+                  href="https://drive.google.com/drive/folders/1qfs6N16-NoAU1zTpHQ3-QoXE-Xm80s4u?usp=sharing"
                   target="_blank"
                   rel="noopener noreferrer"
                   whileHover={{ scale: 1.03 }}
@@ -494,15 +494,34 @@ const IOTrix = () => {
               </div>
             </div>
 
-            <div className="flex gap-4">
-              <button className="px-6 py-3 bg-[#00F0FF] text-black font-mono font-bold hover:bg-[#00FFFF] transition-colors">
-                Register for Phase 1
-              </button>
-              <button className="px-6 py-3 border-2 border-[hsl(var(--cyber-pink))] text-[hsl(var(--cyber-pink))] font-mono font-bold hover:bg-[hsl(var(--cyber-pink))] hover:text-black transition-colors flex items-center gap-2">
-                <Download className="w-4 h-4" />
-                Download Rulebook
-              </button>
-            </div>
+            {/* Buttons Container */}
+              <div className="flex flex-col sm:flex-row gap-4">
+                {/* Registration Button */}
+                <motion.a
+                  href="https://forms.gle/4x5fFzhMa4p2Lwv66"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  whileHover={{ scale: 1.03 }}
+                  whileTap={{ scale: 0.98 }}
+                  className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-[#00F0FF] to-[#00FF94] text-black font-mono font-bold hover:shadow-md hover:shadow-[#00F0FF]/20 transition-all duration-300 justify-center rounded-sm"
+                >
+                  Register Now
+                  <ExternalLink className="w-4 h-4" />
+                </motion.a>
+                
+                {/* RuleBook Button */}
+                <motion.a
+                  href="https://drive.google.com/drive/folders/1qfs6N16-NoAU1zTpHQ3-QoXE-Xm80s4u?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  whileHover={{ scale: 1.03 }}
+                  whileTap={{ scale: 0.98 }}
+                  className="px-6 py-3 border-2 border-[hsl(var(--cyber-pink))] text-[hsl(var(--cyber-pink))] font-mono font-bold hover:bg-[hsl(var(--cyber-pink))] hover:text-black transition-all duration-300 flex items-center gap-2"
+                >
+                  <Download className="w-4 h-4" />
+                  Download Rulebook
+                </motion.a>
+              </div>
           </motion.div>
 
           {/* Phase 2 Details */}
