@@ -1,3 +1,5 @@
+"use client";
+
 import { useState, useEffect } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import { VideoBackground } from '@/components/VideoBackground';
@@ -13,8 +15,10 @@ import { Team } from '@/components/Team';
 import { Sponsors } from '@/components/Sponsors';
 import { Memories } from '@/components/Memories';
 import { Footer } from '@/components/Footer';
+import { useIsMobile } from "@/hooks/use-mobile";
 
 const Index = () => {
+  const isMobile = useIsMobile();
   const [isLoading, setIsLoading] = useState(true);
   useEffect(() => {
     // Prevent scroll during loading
@@ -34,23 +38,37 @@ const Index = () => {
       </AnimatePresence> */}
 
       {/* {!isLoading && ( */}
-        <div className="relative min-h-screen">
-          <VideoBackground
-            src="/logo.mp4"
-            webmSrc="/logo.webm"
-            opacity={0.2} // Adjust opacity as needed
-            fallbackImage="/poster.webp"
-            poster="/poster.webp"
-          />
+      <div className="min-h-screen bg-black relative overflow-hidden">
+          {/* Background Section */}
+          <div className="relative min-h-screen">
+            {isMobile ? (
+              // Static image for mobile
+              <div className="absolute inset-0 z-0">
+                <img 
+                  src="/poster.webp" 
+                  alt="Background"
+                  className="fixed top-1/2 min-w-full w-auto h-auto object-cover opacity-20"
+                />
+              </div>
+            ) : (
+              // Video for desktop
+              <VideoBackground
+                src="/logo.mp4"
+                webmSrc="/logo.webm"
+                opacity={0.2}
+                fallbackImage="/poster.webp"
+                poster="/poster.webp"
+              />
+            )}
 
           {/* Cyber Grid Overlay - Make sure this is above the video */}
-          <div className="fixed inset-0 cyber-grid opacity-10 pointer-events-none z-10" />
+          {/* <div className="fixed inset-0 cyber-grid opacity-10 pointer-events-none z-10" /> */}
           
           {/* Gradient Overlay */}
-          <div className="fixed inset-0 bg-gradient-to-b from-background/30 to-background/50 z-10" />
+          {/* <div className="fixed inset-0 bg-gradient-to-b from-background/30 to-background/50 z-10" /> */}
           
           {/* Main Content */}
-          <div className="relative z-20"></div>
+          <div className="relative z-10"></div>
             <Header />
             
             <main>
@@ -72,6 +90,7 @@ const Index = () => {
             <Footer />
         </div>
       {/* )} */}
+      </div>
     </>
   );
 };
