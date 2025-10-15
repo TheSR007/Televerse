@@ -73,7 +73,7 @@ export const Memories = () => {
       setDirection(1);
       setCurrentIndex((prev) => (prev + 1) % eventPhotos.length);
       setImageLoaded(false);
-    }, 9000);
+    }, 6000);
 
     return () => clearInterval(interval);
   }, [isDragging]);
@@ -126,7 +126,7 @@ const slideVariants = {
   enter: (direction: number) => ({
     x: direction > 0 ? "100%" : "-100%",
     opacity: 0,
-    scale: 1
+    scale: 0.95
   }),
   center: {
     x: 0,
@@ -136,27 +136,33 @@ const slideVariants = {
   exit: (direction: number) => ({
     x: direction > 0 ? "-100%" : "100%",
     opacity: 0,
-    scale: 1
+    scale: 0.95
   })
 };
 
 const slideTransition = {
   type: "tween" as const,
   ease: "easeOut",
-  duration: 4
+  duration: 1
 };
 
   // Text animation variants
-const textVariants = {
-  hidden: { 
-    opacity: 0, 
-    y: 20,
-  },
-  visible: { 
-    opacity: 1, 
-    y: 0,
-  }
-};
+  const textVariants = {
+    hidden: { 
+      opacity: 0, 
+      y: 30,
+      filter: "blur(10px)"
+    },
+    visible: { 
+      opacity: 1, 
+      y: 0,
+      filter: "blur(0px)",
+      transition: {
+        duration: 1,
+        ease: [0.25, 0.46, 0.45, 0.94]
+      }
+    }
+  };
 
   return (
     <section id="memories" className="relative py-20 overflow-hidden bg-cyber-black/50">
