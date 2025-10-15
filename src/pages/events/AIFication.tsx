@@ -142,38 +142,6 @@ const AIFication = () => {
             </div>
           </div>
 
-          {/* Details Grid */}
-          {/* <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.4 }}
-            className="grid md:grid-cols-3 gap-6 mb-12"
-          >
-            <div className="bg-black/50 backdrop-blur-sm border-2 border-[#00FFFF]/30 p-6 hover:border-[#00FFFF] transition-all duration-300">
-              <div className="flex items-center gap-3 mb-3">
-                <Calendar className="w-6 h-6 text-[#00FFFF]" />
-                <h3 className="text-xl font-mono text-[#00FFFF]">Date</h3>
-              </div>
-              <p className="text-gray-300 font-mono text-lg">22 Nov 2025</p>
-            </div>
-
-            <div className="bg-black/50 backdrop-blur-sm border-2 border-[hsl(var(--cyber-yellow))]/30 p-6 hover:border-[hsl(var(--cyber-yellow))] transition-all duration-300">
-              <div className="flex items-center gap-3 mb-3">
-                <Clock className="w-6 h-6 text-[hsl(var(--cyber-yellow))]" />
-                <h3 className="text-xl font-mono text-[hsl(var(--cyber-yellow))]">Time</h3>
-              </div>
-              <p className="text-gray-300 font-mono text-lg">9:00 AM - 5:00 PM</p>
-            </div>
-
-            <div className="bg-black/50 backdrop-blur-sm border-2 border-[#FFD700]/30 p-6 hover:border-[#FFD700] transition-all duration-300">
-              <div className="flex items-center gap-3 mb-3">
-                <MapPin className="w-6 h-6 text-[#FFD700]" />
-                <h3 className="text-xl font-mono text-[#FFD700]">Location</h3>
-              </div>
-              <p className="text-gray-300 font-mono text-lg">CUET Premises</p>
-            </div>
-          </motion.div> */}
-
           {/* Prize Breakdown */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -228,10 +196,6 @@ const AIFication = () => {
                   <Calendar className="w-5 h-5 text-[#00FFFF]" />
                   <span className="font-mono">Nov 7, 2025</span>
                 </div>
-                {/* <div className="flex items-center gap-3 text-gray-300">
-                  <Clock className="w-5 h-5 text-[hsl(var(--cyber-yellow))]" />
-                  <span className="font-mono">48-hour submission window</span>
-                </div> */}
                 <div className="flex items-center gap-3 text-gray-300">
                   <MapPin className="w-5 h-5 text-[#FFD700]" />
                   <span className="font-mono">Online (Kaggle)</span>
@@ -291,20 +255,6 @@ const AIFication = () => {
               </p>
               <p> Note: The organizing committee/admin reserves the right to change the dates if necessary. </p>
               
-              {/* <div className="grid md:grid-cols-3 gap-4 mb-6">
-                <div className="flex items-center gap-3 text-gray-300">
-                  <Calendar className="w-5 h-5 text-[#00FFFF]" />
-                  <span className="font-mono">November 22, 2025</span>
-                </div>
-                <div className="flex items-center gap-3 text-gray-300">
-                  <Clock className="w-5 h-5 text-[hsl(var(--cyber-yellow))]" />
-                  <span className="font-mono">9:00 AM - 5:00 PM</span>
-                </div>
-                <div className="flex items-center gap-3 text-gray-300">
-                  <MapPin className="w-5 h-5 text-[#FFD700]" />
-                  <span className="font-mono">CUET Premises</span>
-                </div>
-              </div> */}
               <br></br>
               <button className="px-6 py-3 bg-[hsl(var(--cyber-yellow))] text-black font-mono font-bold transition-colors">
                 Finish Phase 1 First!
@@ -312,93 +262,68 @@ const AIFication = () => {
             </div>
           </motion.div>
 
-          {/* Problem Domain & Rules */}
+          {/* Judging/Scoring Criteria Section */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.8 }}
-            className="grid md:grid-cols-2 gap-8 mb-12"
+            className="mb-12"
           >
-          <div className="bg-black/50 backdrop-blur-sm border-2 border-[#00FFFF]/20 p-6">
-            <h3 className="text-2xl font-mono text-[#00FFFF] mb-4">Problem Domain</h3>
+            <h2 className="text-3xl font-mono text-[#00FFFF] mb-8 text-center neon-text">JUDGING/SCORING CRITERIA</h2>
             
-            <div className="space-y-4 text-gray-300">
-              {/* Text-based */}
-              <div>
-                <div className="flex items-center gap-2 mb-2">
-                  <div className="w-3 h-3 bg-[#00FFFF] rounded-full" />
-                  <span className="font-mono text-[#00FFFF]">Text-based:</span>
-                </div>
-                <div className="ml-5 space-y-1">
-                  <div className="flex items-center gap-2">
-                    <span className="text-[#00FFFF] text-xs">a.</span>
-                    Text classification (spam, sentiment)
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <span className="text-[#00FFFF] text-xs">b.</span>
-                    Text translation
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <span className="text-[#00FFFF] text-xs">c.</span>
-                    Text summarization and generation
+            <div className="grid md:grid-cols-2 gap-8 mb-8">
+              <div className="bg-black/50 backdrop-blur-sm border-2 border-[#00FFFF]/20 p-6">
+                <h3 className="text-2xl font-mono text-[#00FFFF] mb-4">Online Phase</h3>
+                
+                <div className="space-y-4 text-gray-300">
+                  <div>
+                    <div className="flex items-center gap-2 mb-2">
+                      <div className="w-3 h-3 bg-[#00FFFF] rounded-full" />
+                      <span className="font-mono text-[#00FFFF]">Leaderboard Performance</span>
+                    </div>
+                    <div className="ml-5">
+                      <div className="flex items-center gap-2 text-[#00FFFF] font-mono text-lg">
+                        70% of total score
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
 
-              {/* Vision-based */}
-              <div>
-                <div className="flex items-center gap-2 mb-2">
-                  <div className="w-3 h-3 bg-[#00FFFF] rounded-full" />
-                  <span className="font-mono text-[#00FFFF]">Vision-based:</span>
-                </div>
-                <div className="ml-5 space-y-1">
-                  <div className="flex items-center gap-2">
-                    <span className="text-[#00FFFF] text-xs">a.</span>
-                    Optical Character Recognition (OCR)
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <span className="text-[#00FFFF] text-xs">b.</span>
-                    Image classification and object detection
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <span className="text-[#00FFFF] text-xs">c.</span>
-                    Activity and action recognition in video
-                  </div>
-                </div>
-              </div>
-
-              {/* Speech & Audio-based */}
-              <div>
-                <div className="flex items-center gap-2 mb-2">
-                  <div className="w-3 h-3 bg-[#00FFFF] rounded-full" />
-                  <span className="font-mono text-[#00FFFF]">Speech & Audio-based:</span>
-                </div>
-                <div className="ml-5 space-y-1">
-                  <div className="flex items-center gap-2">
-                    <span className="text-[#00FFFF] text-xs">a.</span>
-                    Speaker identification
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <span className="text-[#00FFFF] text-xs">b.</span>
-                    Emotion recognition from voice
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <span className="text-[#00FFFF] text-xs">c.</span>
-                    Speech-to-text transcription
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <span className="text-[#00FFFF] text-xs">d.</span>
-                    Voice command detection
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <span className="text-[#00FFFF] text-xs">e.</span>
-                    Speech synthesis (Text-to-Speech)
+              <div className="bg-black/50 backdrop-blur-sm border-2 border-[hsl(var(--cyber-yellow))]/20 p-6">
+                <h3 className="text-2xl font-mono text-[hsl(var(--cyber-yellow))] mb-4">Offline Phase</h3>
+                
+                <div className="space-y-4 text-gray-300">
+                  <div>
+                    <div className="flex items-center gap-2 mb-2">
+                      <div className="w-3 h-3 bg-[hsl(var(--cyber-yellow))] rounded-full" />
+                      <span className="font-mono text-[hsl(var(--cyber-yellow))]">Final Presentation & Evaluation</span>
+                    </div>
+                    <div className="ml-5">
+                      <div className="flex items-center gap-2 text-[hsl(var(--cyber-yellow))] font-mono text-lg">
+                        30% of total score
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
-          </div>
 
+            <div className="bg-black/40 backdrop-blur-sm border border-gray-600/50 p-4 text-center">
+              <p className="text-gray-300 italic">
+                Further instructions and updates will be shared on Google Classroom.
+              </p>
+            </div>
+          </motion.div>
+
+          {/* Problem Domain & Rules */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 1.0 }}
+            className="grid md:grid-cols-2 gap-8 mb-12"
+          >
+            {/* Key Rules */}
             <div className="bg-black/50 backdrop-blur-sm border-2 border-[hsl(var(--cyber-yellow))]/20 p-6">
               <h3 className="text-2xl font-mono text-[hsl(var(--cyber-yellow))] mb-4">Key Rules</h3>
               <div className="space-y-2 text-gray-300">
@@ -424,26 +349,21 @@ const AIFication = () => {
                 </div>
               </div>
             </div>
-          </motion.div>
 
-          {/* Contact Information */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 1.0 }}
-            className="bg-black/50 backdrop-blur-sm border-2 border-[#FFD700]/20 p-8 text-center"
-          >
-            <h3 className="text-2xl font-mono text-[#FFD700] mb-4">Need Help?</h3>
-            <p className="text-gray-300 mb-4">Contact us for any queries about the competition</p>
-            <div className="flex justify-center gap-6">
-              <a href="mailto:sayeem26s@gmail.com" className="flex items-center gap-2 text-[#00FFFF] hover:underline">
-                <Mail className="w-5 h-5" />
-                Email Us
-              </a>
-              <a href="tel:+8801313264635" className="flex items-center gap-2 text-[#00FFFF] hover:underline">
-                <Phone className="w-5 h-5" />
-                Call Us
-              </a>
+            {/* Contact Information */}
+            <div className="bg-black/50 backdrop-blur-sm border-2 border-[#FFD700]/20 p-6">
+              <h3 className="text-2xl font-mono text-[#FFD700] mb-4">Need Help?</h3>
+              <p className="text-gray-300 mb-4">Contact S.M. Shahriar for any queries about the competition</p>
+              <div className="flex flex-col gap-3">
+                <a href="mailto:sayeem26s@gmail.com" className="flex items-center gap-2 text-[#00FFFF] hover:underline">
+                  <Mail className="w-5 h-5" />
+                  Email Us
+                </a>
+                <a href="tel:+8801313264635" className="flex items-center gap-2 text-[#00FFFF] hover:underline">
+                  <Phone className="w-5 h-5" />
+                  Call Us
+                </a>
+              </div>
             </div>
           </motion.div>
         </motion.div>

@@ -91,35 +91,35 @@
   .neon-text {
     will-change: text-shadow;
     text-shadow: 
-      0 0 10px hsl(var(--cyber-cyan) / 0.8),
-      0 0 20px hsl(var(--cyber-cyan) / 0.6),
-      0 0 30px hsl(var(--cyber-cyan) / 0.4),
-      0 0 40px hsl(var(--cyber-cyan) / 0.2);
+      0 0 10px hsl(var(--cyber-cyan) / 0.4),
+      0 0 20px hsl(var(--cyber-cyan) / 0.3),
+      0 0 30px hsl(var(--cyber-cyan) / 0.2),
+      0 0 40px hsl(var(--cyber-cyan) / 0.1);
   }
   
   .neon-text-pink {
     text-shadow: 
-      0 0 10px hsl(var(--cyber-pink) / 0.8),
-      0 0 20px hsl(var(--cyber-pink) / 0.6),
-      0 0 30px hsl(var(--cyber-pink) / 0.4),
-      0 0 40px hsl(var(--cyber-pink) / 0.2);
+      0 0 10px hsl(var(--cyber-pink) / 0.4),
+      0 0 20px hsl(var(--cyber-pink) / 0.3),
+      0 0 30px hsl(var(--cyber-pink) / 0.2),
+      0 0 40px hsl(var(--cyber-pink) / 0.1);
   }
   
   .neon-text-yellow {
     text-shadow: 
-      0 0 10px hsl(var(--cyber-yellow) / 0.8),
-      0 0 20px hsl(var(--cyber-yellow) / 0.6),
-      0 0 30px hsl(var(--cyber-yellow) / 0.4),
-      0 0 40px hsl(var(--cyber-yellow) / 0.2),
-      0 0 50px hsl(var(--cyber-yellow) / 0.1);
+      0 0 10px hsl(var(--cyber-yellow) / 0.4),
+      0 0 20px hsl(var(--cyber-yellow) / 0.3),
+      0 0 30px hsl(var(--cyber-yellow) / 0.2),
+      0 0 40px hsl(var(--cyber-yellow) / 0.1),
+      0 0 50px hsl(var(--cyber-yellow) / 0.05);
   }
 
   .neon-text-yellow-half {
     text-shadow: 
-      0 0 10px hsl(var(--cyber-yellow) / 0.4),
-      0 0 20px hsl(var(--cyber-yellow) / 0.3),
-      0 0 30px hsl(var(--cyber-yellow) / 0.2),
-      0 0 40px hsl(var(--cyber-yellow) / 0.1);
+      0 0 10px hsl(var(--cyber-yellow) / 0.2),
+      0 0 20px hsl(var(--cyber-yellow) / 0.15),
+      0 0 30px hsl(var(--cyber-yellow) / 0.1),
+      0 0 40px hsl(var(--cyber-yellow) / 0.05);
   }
 
   .animate-pulse-neon {
