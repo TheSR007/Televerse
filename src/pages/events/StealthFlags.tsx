@@ -134,7 +134,7 @@ const StealthFlags = () => {
               <div className="flex flex-col sm:flex-row gap-4">
                 {/* Registration Button */}
                 <motion.a
-                  href="N/A"
+                  href="https://forms.gle/JB899ot2wsMANyHQ7"
                   target="_blank"
                   rel="noopener noreferrer"
                   whileHover={{ scale: 1.03 }}
@@ -147,7 +147,7 @@ const StealthFlags = () => {
                 
                 {/* RuleBook Button */}
                 <motion.a
-                  href="https://drive.google.com/"
+                  href="https://drive.google.com/file/d/1l1Wh1_1x2fTVlBMn24ArITx6-0inw8D1/view?usp=drive_link"
                   target="_blank"
                   rel="noopener noreferrer"
                   whileHover={{ scale: 1.03 }}

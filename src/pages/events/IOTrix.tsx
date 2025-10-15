@@ -118,8 +118,7 @@ const IOTrix = () => {
               
               {/* Description */}
               <p className="text-gray-300 text-sm sm:text-base lg:text-lg leading-relaxed mb-6 lg:mb-8">
-                A national level IoT competition that challenges participants to build innovative IoT solutions. 
-                Showcase your skills in embedded systems, sensors, and smart device integration to solve real-world problems.
+                A national level IoT hackathon that challenges participants to build innovative hardware-software automation systems. For the first time in Bangladesh, featuring a Shark Tank-style onsite final where teams build and pitch practical IoT solutions to industry experts.
               </p>
 
               {/* Prize Pool */}
@@ -152,7 +151,7 @@ const IOTrix = () => {
                   rel="noopener noreferrer"
                   whileHover={{ scale: 1.03 }}
                   whileTap={{ scale: 0.98 }}
-                  className="px-6 py-3 border-2 border-[#FF1493] text-[#FF1493] font-mono font-bold hover:bg-[#FF1493] hover:text-black transition-all duration-300 flex items-center gap-2"
+                  className="px-6 py-3 border-2 border-[hsl(var(--cyber-pink))] text-[hsl(var(--cyber-pink))] font-mono font-bold hover:bg-[hsl(var(--cyber-pink))] hover:text-black transition-all duration-300 flex items-center gap-2"
                 >
                   <Download className="w-4 h-4" />
                   Download Rulebook
@@ -180,7 +179,7 @@ const IOTrix = () => {
                   </div>
                   <div className="flex items-center justify-center gap-2">
                     <Clock className="w-5 h-5 text-[hsl(var(--cyber-pink))]" />
-                    <span>48-hour Challenge</span>
+                    <span>72-hour Challenge</span>
                   </div>
                   <p className="text-sm mt-4">Remote hardware-software integration challenge</p>
                 </div>
@@ -202,6 +201,9 @@ const IOTrix = () => {
                 </div>
               </div>
             </div>
+            <p className="text-gray-300 italic text-center mb-6 text-center p-4 rounded-lg bg-black/30 neon-text-yellow">
+            <strong>A pre-competition workshop (around 12 November 2025, date TBA) will be held regarding the competition</strong>
+          </p>
           </motion.div>
 
           {/* Prize Breakdown */}
@@ -268,19 +270,28 @@ const IOTrix = () => {
             </div>
 
             <div className="bg-black/50 backdrop-blur-sm border-2 border-[hsl(var(--cyber-pink))]/20 p-6">
-              <h3 className="text-2xl font-mono text-[hsl(var(--cyber-pink))] mb-4">Team Roles</h3>
-              <div className="space-y-3 text-gray-300">
-                <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-[hsl(var(--cyber-pink))] rounded-full" />
-                  <strong>Hardware Specialist:</strong> Circuit design, Microcontroller
+              <h3 className="text-2xl font-mono text-[hsl(var(--cyber-pink))] mb-6 neon-text-pink">Team Roles</h3>
+              <div className="space-y-4 text-gray-300">
+                <div className="flex items-start gap-3">
+                  <div className="w-3 h-3 bg-[hsl(var(--cyber-pink))] rounded-full mt-1.5 flex-shrink-0" />
+                  <div>
+                    <span className="font-bold text-[#00FFFF] block mb-1">Hardware Specialist:</span>
+                    <span className="text-sm">Circuit design, Microcontroller programming, Simulation. (Raspberry Pi is not included as part of micro-computer)</span>
+                  </div>
                 </div>
-                <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-[hsl(var(--cyber-pink))] rounded-full" />
-                  <strong>Software Developer:</strong> Backend, Frontend, ML
+                <div className="flex items-start gap-3">
+                  <div className="w-3 h-3 bg-[hsl(var(--cyber-pink))] rounded-full mt-1.5 flex-shrink-0" />
+                  <div>
+                    <span className="font-bold text-[#00FFFF] block mb-1">Software Developer:</span>
+                    <span className="text-sm">Backend logic, Frontend, Data visualization, ML skills</span>
+                  </div>
                 </div>
-                <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-[hsl(var(--cyber-pink))] rounded-full" />
-                  <strong>Documentation & Presenter:</strong> Technical writing
+                <div className="flex items-start gap-3">
+                  <div className="w-3 h-3 bg-[hsl(var(--cyber-pink))] rounded-full mt-1.5 flex-shrink-0" />
+                  <div>
+                    <span className="font-bold text-[#00FFFF] block mb-1">Documentation & Presenter:</span>
+                    <span className="text-sm">Technical writing</span>
+                  </div>
                 </div>
               </div>
             </div>
@@ -455,7 +466,10 @@ const IOTrix = () => {
 
             {/* Judging Criteria */}
             <div className="mb-6">
-              <h3 className="text-2xl font-mono text-[#FFD700] mb-4">Judging Criteria (Phase 1)</h3>
+              <h3 className="text-2xl font-mono text-[#FFD700] text-center mb-4">Judging Criteria (Phase 1)</h3>
+              <p className="text-gray-300 italic mb-6 text-center p-4 rounded-lg bg-black/30">
+                <strong>(These criteria will vary based on the given problem set)</strong>
+              </p>
               <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 text-gray-300">
                 <div className="text-center p-4 border border-[#00FFFF]/30 rounded-lg">
                   <div className="text-2xl font-bold text-[#00FFFF]">30%</div>
@@ -528,6 +542,10 @@ const IOTrix = () => {
                 <div className="space-y-3 text-gray-300">
                   <div className="flex items-center gap-2">
                     <div className="w-2 h-2 bg-[hsl(var(--cyber-pink))] rounded-full" />
+                    A complete Presentation of the Design Philosophy
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <div className="w-2 h-2 bg-[hsl(var(--cyber-pink))] rounded-full" />
                     Shark Tank-style pitch to industry experts
                   </div>
                   <div className="flex items-center gap-2">
@@ -547,8 +565,8 @@ const IOTrix = () => {
             </div>
 
             <div className="text-center">
-              <button className="px-6 py-3 bg-[hsl(var(--cyber-pink))] text-white font-mono font-bold hover:bg-[#FF0066] transition-colors">
-                Qualify through Phase 1 First!
+              <button className="px-6 py-3 bg-[hsl(var(--cyber-pink))] text-white font-mono font-bold transition-colors">
+                For Phase 1 Qualified Contestants
               </button>
             </div>
           </motion.div>
@@ -602,8 +620,6 @@ const IOTrix = () => {
               </div>
             </div>
           </motion.div>
-
-          {/* Contact Information */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -618,7 +634,7 @@ const IOTrix = () => {
                 <p className="text-gray-300 mb-1">Event Lead</p>
                 <a href="tel:0187620119" className="text-[hsl(var(--cyber-pink))] hover:underline flex items-center justify-center gap-2">
                   <Phone className="w-4 h-4" />
-                  0187620119
+                  01876220119
                 </a>
               </div>
               
@@ -633,7 +649,7 @@ const IOTrix = () => {
               
               <div className="text-center">
                 <h4 className="text-xl font-mono text-[#00FFFF] mb-2">Tahmid Fuad Khan</h4>
-                <p className="text-gray-300 mb-1">Convener</p>
+                <p className="text-gray-300 mb-1">Convenor</p>
                 <a href="tel:01815681428" className="text-[hsl(var(--cyber-pink))] hover:underline flex items-center justify-center gap-2">
                   <Phone className="w-4 h-4" />
                   01815681428

@@ -104,7 +104,16 @@ export const Footer = () => {
         <div className="pt-8 border-t border-secondary/20">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-muted-foreground font-mono text-sm">
-              © 2025 TeleVerse 1.0 All rights reserved. Made by TheSR.
+              © 2025 TeleVerse 1.0 All rights reserved. Made by <motion.a
+                  href="https://github.com/TheSR007"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  whileHover={{ scale: 1.35 }}
+                  whileTap={{ scale: 0.98 }}
+                  className="inline-flex items-center"
+                >
+                  TheSR
+                </motion.a>.
             </p>
             {/* <div className="flex gap-6">
               <button className="text-muted-foreground hover:text-secondary transition-colors font-mono text-sm">

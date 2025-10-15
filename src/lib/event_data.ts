@@ -6,7 +6,7 @@ export const EVENTS: Event[] = [
     title: "IOTrix",
     slug: "iotrix",
     description:
-      "A national level IoT competition that challenges participants to build innovative IoT solutions. Showcase your skills in embedded systems, sensors, and smart device integration to solve real-world problems.",
+      "A national level IoT hackathon that challenges participants to build innovative hardware-software automation systems. For the first time in Bangladesh, featuring a Shark Tank-style onsite final where teams build and pitch practical IoT solutions.",
     date: "20 Nov 2025",
     time: "8:00 AM - 4:00 PM",
     location: "CUET Premises",
@@ -26,7 +26,7 @@ export const EVENTS: Event[] = [
     time: "8:00 AM - 4:00 PM",
     location: "CUET Premises",
     category: "CTF",
-    registration_link: "https://docs.google.com/forms/",
+    registration_link: "https://forms.gle/JB899ot2wsMANyHQ7",
     prizepool: "95k+",
     image_url: "/stealth_flag.webp",
     bg_url: "/stealth_flag_bg.webp",
