@@ -242,16 +242,33 @@ export function Schedule() {
             <motion.button
               key={day.id}
               onClick={() => setSelectedDay(day.id)}
-              className={`px-6 py-3 rounded-lg font-mono border-2 transition-all duration-300 ${
+              className={`px-6 py-3 rounded-lg font-mono border-2 transition-all duration-300 relative overflow-hidden ${
                 selectedDay === day.id
-                  ? "bg-cyber-cyan/20 border-cyber-cyan text-cyber-cyan shadow-lg shadow-cyber-cyan/30"
-                  : "border-cyber-cyan/30 text-cyber-cyan/70 hover:border-cyber-cyan hover:text-cyber-cyan"
+                  ? "bg-gradient-to-r from-cyan-500/30 to-pink-500/30 border-cyan-400 text-cyan-300 shadow-lg shadow-cyan-500/40"
+                  : "border-cyan-400/30 text-cyan-400/70 hover:border-cyan-400 hover:text-cyan-300 hover:bg-cyan-500/10"
               }`}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
-              <div className="text-lg font-bold">{day.label}</div>
-              <div className="text-sm opacity-80">{day.date}</div>
+              {/* Glow effect for selected day */}
+              {selectedDay === day.id && (
+                <motion.div
+                  className="absolute inset-0"
+                  style={{
+                    background: "linear-gradient(45deg, transparent, rgba(0, 240, 255, 0.1), transparent)",
+                  }}
+                  animate={{
+                    x: ['-100%', '100%'],
+                  }}
+                  transition={{
+                    duration: 4,
+                    repeat: Number.POSITIVE_INFINITY,
+                    repeatType: 'loop',
+                  }}
+                />
+              )}
+              <div className="text-lg font-bold  relative z-10">{day.label}</div>
+              <div className="text-sm opacity-80  relative z-10">{day.date}</div>
             </motion.button>
           ))}
         </motion.div>
