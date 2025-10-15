@@ -102,7 +102,7 @@ const APIAvengers = () => {
               </div>
               
               {/* Tagline */}
-              <p className="text-lg sm:text-xl lg:text-xl font-mono text-[#FF1493] mb-3 lg:mb-6 neon-text-pink">
+              <p className="text-lg sm:text-xl lg:text-xl font-mono text-[hsl(var(--cyber-yellow))] mb-3 lg:mb-6 neon-text-pink">
                 Assemble your services. Save the system.
               </p>
               
@@ -143,7 +143,7 @@ const APIAvengers = () => {
                   rel="noopener noreferrer"
                   whileHover={{ scale: 1.03 }}
                   whileTap={{ scale: 0.98 }}
-                  className="px-6 py-3 border-2 border-[#FF1493] text-[#FF1493] font-mono font-bold hover:bg-[#FF1493] hover:text-black transition-all duration-300 flex items-center gap-2"
+                  className="px-6 py-3 border-2 border-[hsl(var(--cyber-yellow))] text-[hsl(var(--cyber-yellow))] font-mono font-bold hover:bg-[hsl(var(--cyber-yellow))] hover:text-black transition-all duration-300 flex items-center gap-2"
                 >
                   <Download className="w-4 h-4" />
                   Download Rulebook
@@ -159,7 +159,7 @@ const APIAvengers = () => {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="bg-black/50 backdrop-blur-sm border-2 border-[hsl(var(--cyber-pink))]/20 p-8 mb-12"
           >
-            <h2 className="text-3xl font-mono text-[#FF1493] mb-6 neon-text-pink">Competition Structure</h2>
+            <h2 className="text-3xl font-mono text-[hsl(var(--cyber-yellow))] mb-6 neon-text-pink">Competition Structure</h2>
             <div className="grid md:grid-cols-2 gap-8">
               {/* Workshop */}
               {/* <div className="text-center p-6 border border-[#00FFFF]/30 rounded-lg">
@@ -216,7 +216,7 @@ const APIAvengers = () => {
                   </div>
                   <div className="flex items-center justify-center gap-2">
                     <Clock className="w-5 h-5 text-[hsl(var(--cyber-pink))]" />
-                    <span>9:00 - 8:00 PM</span>
+                    <span>9:00 - 7:00 PM</span>
                   </div>
                   <div className="flex items-center justify-center gap-2">
                     <MapPin className="w-5 h-5 text-[#FFD700]" />
@@ -236,7 +236,7 @@ const APIAvengers = () => {
             transition={{ duration: 0.6, delay: 0.6 }}
             className="bg-black/50 backdrop-blur-sm border-2 border-[hsl(var(--cyber-yellow))]/20 p-8 mb-12"
           >
-            <h2 className="text-3xl font-mono text-[hsl(var(--cyber-yellow))] mb-6 neon-text-yellow">Prize Breakdown (Total: 72,000 Tk)</h2>
+            <h2 className="text-3xl font-mono text-[hsl(var(--cyber-yellow))] mb-6 neon-text-yellow">Prize Breakdown (Total: 70,000+ Tk)</h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 text-gray-300">
               <div className="text-center p-4 border border-[hsl(var(--cyber-yellow))]/30 rounded-lg">
                 <Trophy className="w-8 h-8 text-[hsl(var(--cyber-yellow))] mx-auto mb-2" />
@@ -297,30 +297,30 @@ const APIAvengers = () => {
               </div>
             </div>
 
-            <div className="bg-black/50 backdrop-blur-sm border-2 border-[#FF1493]/20 p-6">
-              <h3 className="text-2xl font-mono text-[#FF1493] mb-4 flex items-center gap-2">
+            <div className="bg-black/50 backdrop-blur-sm border-2 border-[hsl(var(--cyber-yellow))]/20 p-6">
+              <h3 className="text-2xl font-mono text-[hsl(var(--cyber-yellow))] mb-4 flex items-center gap-2">
                 <Server className="w-6 h-6" />
                 Technical Stack
               </h3>
               <div className="space-y-3 text-gray-300">
                 <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-[#FF1493] rounded-full" />
+                  <div className="w-2 h-2 bg-[hsl(var(--cyber-yellow))] rounded-full" />
                   Microservices Architecture
                 </div>
                 <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-[#FF1493] rounded-full" />
+                  <div className="w-2 h-2 bg-[hsl(var(--cyber-yellow))] rounded-full" />
                   Docker Containerization
                 </div>
                 <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-[#FF1493] rounded-full" />
+                  <div className="w-2 h-2 bg-[hsl(var(--cyber-yellow))] rounded-full" />
                   CI/CD Pipeline Setup
                 </div>
                 <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-[#FF1493] rounded-full" />
+                  <div className="w-2 h-2 bg-[hsl(var(--cyber-yellow))] rounded-full" />
                   API Development
                 </div>
                 {/* <div className="flex items-center gap-2">
-                  <div className="w-2 h-2 bg-[#FF1493] rounded-full" />
+                  <div className="w-2 h-2 bg-[hsl(var(--cyber-yellow))] rounded-full" />
                   Production Deployment
                 </div> */}
               </div>
@@ -364,22 +364,22 @@ const APIAvengers = () => {
                 </ul>
               </div>
               <div>
-                <h4 className="text-xl font-mono text-[#FF1493] mb-3">Technical Requirements</h4>
+                <h4 className="text-xl font-mono text-[hsl(var(--cyber-yellow))] mb-3">Technical Requirements</h4>
                 <ul className="space-y-2">
                   <li className="flex items-center gap-2">
-                    <div className="w-2 h-2 bg-[#FF1493] rounded-full" />
+                    <div className="w-2 h-2 bg-[hsl(var(--cyber-yellow))] rounded-full" />
                     Docker containerization
                   </li>
                   <li className="flex items-center gap-2">
-                    <div className="w-2 h-2 bg-[#FF1493] rounded-full" />
+                    <div className="w-2 h-2 bg-[hsl(var(--cyber-yellow))] rounded-full" />
                     CI/CD pipeline setup
                   </li>
                   <li className="flex items-center gap-2">
-                    <div className="w-2 h-2 bg-[#FF1493] rounded-full" />
+                    <div className="w-2 h-2 bg-[hsl(var(--cyber-yellow))] rounded-full" />
                     Unit testing implementation
                   </li>
                   <li className="flex items-center gap-2">
-                    <div className="w-2 h-2 bg-[#FF1493] rounded-full" />
+                    <div className="w-2 h-2 bg-[hsl(var(--cyber-yellow))] rounded-full" />
                     Monitoring and logging
                   </li>
                 </ul>
@@ -387,7 +387,7 @@ const APIAvengers = () => {
             </div>
 
             <div className="mt-6">
-              <button className="px-6 py-3 border-2 border-[#FF1493] text-[#FF1493] font-mono font-bold hover:bg-[#FF1493] hover:text-black transition-colors flex items-center gap-2">
+              <button className="px-6 py-3 border-2 border-[hsl(var(--cyber-yellow))] text-[hsl(var(--cyber-yellow))] font-mono font-bold hover:bg-[hsl(var(--cyber-yellow))] hover:text-black transition-colors flex items-center gap-2">
                 <Download className="w-4 h-4" />
                 Download Complete Rulebook
               </button>
