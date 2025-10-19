@@ -38,14 +38,14 @@ const competitions = [
     title: "IOTrix",
     slug: "iotrix",
     description: "IoT and Embedded Systems Competition",
-    color: "hsl(var(--cyber-cyan))",
+    color: "hsl(var(--cyber-pink))",
   },
   {
     icon: Shield,
     title: "StealthFlags",
     slug: "stealthflags",
     description: "Cybersecurity CTF Competition",
-    color: "hsl(var(--cyber-pink))",
+    color: "hsl(var(--cyber-cyan))",
   },
   {
     icon: Code,
@@ -59,7 +59,7 @@ const competitions = [
     title: "AI-FICATION",
     slug: "ai-fication",
     description: "AI & Machine Learning Challenge",
-    color: "hsl(var(--cyber-cyan2))",
+    color: "hsl(var(--cyber-purple))",
   },
 ];
 
