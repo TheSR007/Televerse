@@ -10,9 +10,8 @@ export const Header = () => {
 
   const navItems = [
     { name: 'About', href: '#about' },
-    { name: 'Ambassador', href: '#ambassador'},
-    { name: 'Schedule', href: '#schedule' },
     { name: 'Events', href: '#events' },
+    { name: 'Schedule', href: '#schedule' },
     // { name: 'Speakers', href: '#team' }, // Team/Ambassador
     { name: 'Sponsors', href: '#sponsors' }, //SPonsors
     { name: 'Memories', href: '#memories' },

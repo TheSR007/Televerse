@@ -503,3 +503,13 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* tier-based neon borders */
+.neon-border-accent   { border: 2px solid hsl(var(--accent));   box-shadow: 0 0 10px hsl(var(--accent)/0.5),   inset 0 0 10px hsl(var(--accent)/0.2); }
+.neon-border-primary  { border: 2px solid hsl(var(--primary));  box-shadow: 0 0 10px hsl(var(--primary)/0.5),  inset 0 0 10px hsl(var(--primary)/0.2); }
+.neon-border-secondary{ border: 2px solid hsl(var(--secondary));box-shadow: 0 0 10px hsl(var(--secondary)/0.5),inset 0 0 10px hsl(var(--secondary)/0.2); }
+
+/* glow on hover */
+.group:hover .glow-accent   { box-shadow: 0 0 20px hsl(var(--accent)/0.8),   0 0 40px hsl(var(--accent)/0.4); }
+.group:hover .glow-primary  { box-shadow: 0 0 20px hsl(var(--primary)/0.8),  0 0 40px hsl(var(--primary)/0.4); }
+.group:hover .glow-secondary{ box-shadow: 0 0 20px hsl(var(--secondary)/0.8),0 0 40px hsl(var(--secondary)/0.4); }

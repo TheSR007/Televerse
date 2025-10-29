@@ -1,225 +1,145 @@
-import { motion } from 'framer-motion';
-import { Award, Users, Star, Target, Clock, ExternalLink } from 'lucide-react';
+import { motion, AnimatePresence } from 'framer-motion';
+import { useEffect, useState } from 'react';
 
-export const AmbassadorProgram = () => {
-  const benefits = [
-    {
-      icon: Award,
-      title: 'National Recognition',
-      description: 'E-Certificate & Official Ambassador Title'
-    },
-    {
-      icon: Star,
-      title: 'Exclusive Benefits',
-      description: 'Special competition discounts & perks'
-    },
-    {
-      icon: Users,
-      title: 'Leadership Experience',
-      description: 'Develop leadership & networking skills'
-    },
-    {
-      icon: Target,
-      title: 'National Spotlight',
-      description: 'Featured on our national platform'
-    }
-  ];
+// ── Data: university → ambassadors ─────────────────────────────────────────────
+const universityAmbassadors: Record<string, string[]> = {
+  'BUET': ['MD_Rafi_Ahmed', 'SHAZZADUL_ALAM'],
+  'CUET': ['Md_Asif_Hasan'],
+  'KUET': ['Indrajit_Gupta', 'Anika_Bushra', 'Sumaiya_Khan'],
+  'RUET': ['Zubayer_Jahin', 'Md_Atique_Ashfak_Arib', 'Md_Adib_Hasan', 'Md_Sanzid_Alam_Sahil', 'Mahinoor_Zaman_Sayeda'],
+  'IUT': ['Md_Irfan_Hakim_Bhuiyan', 'Sharar_Ayman_Yune'],
+  'DU': ['Soumitra_Paul'],
+  'KU': ['Pervez_Mosharf', 'Md_Robiul'],
+  'MIST': ['Md_Ashiful_Islam'],
+  'BRAC': ['Shahriar_Kabir_Ayon', 'Jarin_Subah'],
+  'PREMIER': ['Mehedi_Hassan', 'Ahmed_Afeef_Murad'],
+  'NSU': ['Swapnil_Barua', 'Md_Monirul_Hoque_Riyad'],
+  'COMILLA': ['Md_Ridwanul_Islam'],
+  'BGCTUB': ['Touhidul_Alam_Seyam'],
+  'IIUC': ['Md_Saiful_Chowdhury'],
+  'RAJSHAHI': ['MOHAMMAD_JAWADUL_ISLAM'],
+  'AIUB': ['Ittehad_Siddiquee', 'Adib'],
+  'EDU': ['Bijoy_Dey'],
+  'SONARGAON': ['Md_Jonayed_Ahamed'],
+  'DIU': ['MD_MUNTASIR_FAHIM'],
+  'UIU': ['Md_Ashfaqur_Rahman'],
+  'NSTU': ['Mehedy_Hasan_Naeem', 'Samia_Chowdhury', 'Md_Mofasel_Hossain'],
+  'USTC': ['ASM_Arsad_Ahamed_Safone'],
+  'EWU': ['Ibn_Alif'],
+  'AUST': ['Ishruq_Ahmed', 'Nabila_Rahman_Goongoon', 'Soumic_Kundu_Paul'],
+  'BUP': ['Shahed_Shahrier'],
+  'BRUR': ['MD_SHAHADAT_HOSSAIN_HIMEL'],
+  'JAGANNATH': ['Muhammad_Naiymur_Rahman', 'Afrin_Akter_Rimpi'],
+  'SOUTHEAST': ['Shahira_Tishat'],
+  'UAP': ['Mohammad_Arafat_Hossain'],
+  'PCIU': ['Manik_Mia', 'Farhana_Mariyan_Tarannum']
+};
 
-  const handleApplyClick = () => {
-    window.open('https://forms.gle/dL5mdrmKbmDb9EgT6', '_blank');
-  };
+// ── Single-carousel hook ──────────────────────────────────────────────────────
+const useCarousel = (list: string[], interval = 4000) => {
+  const [idx, setIdx] = useState(0);
+  useEffect(() => {
+    const id = setInterval(() => setIdx((i) => (i + 1) % list.length), interval);
+    return () => clearInterval(id);
+  }, [list.length, interval]);
+  return idx;
+};
+
+// ── Ambassador card ───────────────────────────────────────────────────────────
+const AmbassadorCard = ({ name, color }: { name: string; color: string }) => (
+  <div
+    className={`relative h-40 md:h-52 w-full rounded-2xl border border-white/20 bg-white/5 
+                backdrop-blur-sm shadow-lg overflow-hidden`}
+  >
+    <img
+      src={`/ambassadors/${name}.webp`}
+      alt={name}
+      className={`h-full w-full object-contain drop-shadow-[0_0_12px_hsl(var(--${color}))]`}
+    />
+  </div>
+);
+
+// ── One university row ────────────────────────────────────────────────────────
+const UniversityRow = ({
+  university,
+  ambassadors,
+  color,
+}: {
+  university: string;
+  ambassadors: string[];
+  color: string;
+}) => {
+  const index = useCarousel(ambassadors);
 
   return (
-    <section id="ambassador" className="relative py-20 overflow-hidden from-cyan-900/10 to-pink-900/10">
-      {/* Background Effects */}
-      {/* <div className="absolute inset-0 cyber-grid opacity-10" />
-      <div className="absolute inset-0 bg-gradient-to-br from-cyan-500/5 via-transparent to-pink-500/5" />
-      <div className="scan-line absolute inset-0 pointer-events-none" /> */}
-      
+    <motion.div
+      initial={{ opacity: 0, y: 30 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      className="mb-12 text-center"
+    >
+      <h3 className={`text-2xl md:text-3xl font-cyber mb-6 text-${color}`}>
+        {university}
+      </h3>
+
+      <div className="max-w-md mx-auto relative h-40 md:h-52">
+        <AnimatePresence initial={false} custom={index}>
+          <motion.div
+            key={`${university}-${index}`}
+            initial={{ x: 300, opacity: 0 }}
+            animate={{ x: 0, opacity: 1 }}
+            exit={{ x: -300, opacity: 0 }}
+            transition={{ type: 'spring', stiffness: 300, damping: 30 }}
+            className="absolute inset-0"
+          >
+            <AmbassadorCard name={ambassadors[index]} color={color} />
+          </motion.div>
+        </AnimatePresence>
+      </div>
+    </motion.div>
+  );
+};
+
+// ── Main component ────────────────────────────────────────────────────────────
+export const Ambassadors = () => {
+  const colors = ['accent', 'secondary', 'primary'];
+  const entries = Object.entries(universityAmbassadors);
+
+  return (
+    <section id="ambassadors" className="relative py-20 overflow-hidden">
+      <div className="absolute inset-0 cyber-grid opacity-5" />
+
       <div className="container mx-auto px-4 relative z-10">
-        {/* Header Section */}
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2
-            className="text-4xl md:text-6xl font-cyber mb-4 neon-text-pink"
-          >
-            CAMPUS AMBASSADOR
+          <h2 className="text-4xl md:text-6xl font-cyber mb-4 neon-text-pink">
+            CAMPUS AMBASSADORS
           </h2>
           <motion.div
-            className="inline-block h-1 w-48"
+            className="inline-block h-1 w-40"
             style={{
-              background: "linear-gradient(90deg, hsl(var(--cyber-cyan)), hsl(var(--cyber-pink))",
+              background:
+                'linear-gradient(90deg, hsl(var(--cyber-cyan)), hsl(var(--cyber-pink)))',
             }}
-            animate={{
-              scaleX: [1, 1.5, 1],
-            }}
-            transition={{
-              duration: 2,
-              repeat: Number.POSITIVE_INFINITY,
-            }}
+            animate={{ scaleX: [1, 1.5, 1] }}
+            transition={{ duration: 2, repeat: Number.POSITIVE_INFINITY }}
           />
-          {/* <motion.h3 
-            className="text-xl md:text-2xl font-cyber mb-2 neon-text"
-            initial={{ scale: 0.9 }}
-            whileInView={{ scale: 1 }}
-            viewport={{ once: true }}
-            transition={{ type: "spring", stiffness: 100 }}
-          >
-            <span className="block text-cyan-400">Lead.</span>
-            <span className="block text-pink-400">Represent.</span>
-            <span className="block text-yellow-400">Inspire.</span>
-          </motion.h3> */}
-          
-          {/* <motion.p 
-            className="text-xl md:text-2xl text-cyan-200 max-w-4xl mx-auto font-mono mb-8"
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.2 }}
-          >
-            Become a <span className="text-yellow-400 font-cyber">TeleVerse 1.0</span> Campus Ambassador 
-            and bring the tech revolution to your campus!
-          </motion.p> */}
-
-          {/* <div className="h-1 w-48 bg-gradient-to-r from-cyan-400 to-pink-400 mx-auto neon-border rounded-full" /> */}
         </motion.div>
 
-        {/* <div className="grid lg:grid-cols-2 gap-12 max-w-7xl mx-auto"> */}
-          {/* Left Column - Benefits */}
-          {/* <motion.div
-            initial={{ opacity: 0, x: -50 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            className="space-y-8"
-          >
-            <div className="text-center lg:text-left">
-              <h3 className="text-3xl font-cyber text-yellow-400 neon-text-yellow mb-6">
-                ✨ Why Join?
-              </h3>
-            </div>
-
-            <div className="grid gap-6">
-              {benefits.map((benefit, index) => {
-                const Icon = benefit.icon;
-                return (
-                  <motion.div
-                    key={index}
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ delay: index * 0.1 }}
-                    whileHover={{ scale: 1.02, x: 10 }}
-                    className="flex items-start space-x-4 p-4 bg-black/30 backdrop-blur-sm rounded-lg neon-border group cursor-pointer"
-                  >
-                    <div className="flex-shrink-0 p-3 bg-gradient-to-br from-cyan-500/20 to-pink-500/20 rounded-lg neon-border">
-                      <Icon className="text-cyan-400 group-hover:text-yellow-400 transition-colors" size={24} />
-                    </div>
-                    <div>
-                      <h4 className="text-lg font-cyber text-cyan-400 group-hover:text-yellow-400 transition-colors mb-2">
-                        {benefit.title}
-                      </h4>
-                      <p className="text-cyan-200 text-sm font-mono">
-                        {benefit.description}
-                      </p>
-                    </div>
-                  </motion.div>
-                );
-              })}
-            </div>
-          </motion.div> */}
-
-          {/* Right Column - Mission & CTA */}
-          <motion.div
-            initial={{ opacity: 0, x: 50 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            className="space-y-8 "
-          >
-            {/* Mission Card */}
-            {/* <div className="neon-border bg-black/40 backdrop-blur-sm p-8 rounded-xl relative">
-              <div className="absolute top-0 left-0 w-6 h-6 border-t-2 border-l-2 border-yellow-400" />
-              <div className="absolute top-0 right-0 w-6 h-6 border-t-2 border-r-2 border-yellow-400" />
-              <div className="absolute bottom-0 left-0 w-6 h-6 border-b-2 border-l-2 border-yellow-400" />
-              <div className="absolute bottom-0 right-0 w-6 h-6 border-b-2 border-r-2 border-yellow-400" />
-              
-              <h3 className="text-2xl font-cyber text-yellow-400 neon-text-yellow mb-4">
-                🎯 Your Mission:
-              </h3>
-              <p className="text-cyan-200 text-lg font-mono leading-relaxed">
-                Spread the word, inspire participation & be the bridge between{' '}
-                <span className="text-yellow-400 font-cyber">TeleVerse 1.0</span> and your university!
-              </p>
-              
-              <div className="mt-6 p-4 bg-gradient-to-r from-cyan-500/10 to-pink-500/10 rounded-lg border border-cyan-400/30">
-                <div className="flex items-center space-x-3 text-cyan-300">
-                  <Clock className="text-yellow-400" size={20} />
-                  <span className="font-cyber text-sm">DEADLINE:</span>
-                  <span className="text-yellow-400 font-mono font-bold">15th October 2025</span>
-                </div>
-              </div>
-            </div> */}
-
-            {/* CTA Card */}
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              whileHover={{ scale: 1.02 }}
-              className="neon-border bg-gradient-to-br from-cyan-500/10 via-purple-500/10 to-pink-500/10 p-8 rounded-xl text-center relative overflow-hidden cursor-pointer w-full max-w-[350px] md:max-w-[400px] mx-auto"
-              onClick={handleApplyClick}
-            >
-              {/* Animated background gradient */}
-              <div className="absolute inset-0 bg-gradient-to-r from-cyan-500/0 via-yellow-500/5 to-pink-500/0 animate-pulse-slow" />
-              
-              <div className="relative z-10">
-                <motion.h3 
-                  className="text-2xl md:text-3xl font-cyber text-yellow-400 neon-text-yellow mb-4"
-                  animate={{ 
-                    textShadow: [
-                      "0 0 10px rgba(252, 238, 9, 0.8)",
-                      "0 0 20px rgba(252, 238, 9, 0.9)",
-                      "0 0 30px rgba(252, 238, 9, 0.8)"
-                    ]
-                  }}
-                  transition={{ duration: 2, repeat: Infinity, repeatType: "reverse" }}
-                >
-                   Apply Now!
-                </motion.h3>
-                
-                <p className="text-cyan-200 font-mono mb-6">
-                  Make your campus shine on the national stage!
-                </p>
-
-                <motion.button
-                  className="cyber-button px-8 py-4 bg-[#FCEE09] text-black font-cyber text-lg relative overflow-hidden group border-2 border-[#FCEE09]"
-                  whileHover={{ scale: 1.05 }}
-                  whileTap={{ scale: 0.95 }}
-                >
-                  <span className="relative z-10 flex items-center justify-center space-x-2 font-bold">
-                    <span>Apply Now</span>
-                    <ExternalLink size={20} />
-                  </span>
-                  
-                  {/* Glow effect */}
-                  <div className="absolute inset-0 bg-[#FCEE09] opacity-0 group-hover:opacity-70 blur-md transition-opacity duration-300 -z-10" />
-                  
-                  {/* Shine effect */}
-                  <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/50 to-transparent -skew-x-12 transform translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-1000" />
-                </motion.button>
-              </div>
-
-              {/* Corner accents */}
-              <div className="absolute top-3 left-3 w-4 h-4 border-t-2 border-l-2 border-cyan-400 animate-ping" />
-              <div className="absolute top-3 right-3 w-4 h-4 border-t-2 border-r-2 border-pink-400 animate-ping" style={{ animationDelay: '0.5s' }} />
-              <div className="absolute bottom-3 left-3 w-4 h-4 border-b-2 border-l-2 border-yellow-400 animate-ping" style={{ animationDelay: '1s' }} />
-              <div className="absolute bottom-3 right-3 w-4 h-4 border-b-2 border-r-2 border-cyan-400 animate-ping" style={{ animationDelay: '1.5s' }} />
-            </motion.div>
-          </motion.div>
-        {/* </div> */}
+        <div className="max-w-5xl mx-auto">
+          {entries.map(([uni, list], i) => (
+            <UniversityRow
+              key={uni}
+              university={uni}
+              ambassadors={list}
+              color={colors[i % colors.length]}
+            />
+          ))}
+        </div>
       </div>
     </section>
   );

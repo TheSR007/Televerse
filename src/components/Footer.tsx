@@ -43,9 +43,8 @@ export const Footer = () => {
             <ul className="space-y-2">
               {[
                 { name: 'About', href: '#about' },
-                { name: 'Ambassador', href: '#ambassador' },
-                { name: 'Schedule', href: '#schedule' },
                 { name: 'Events', href: '#events' },
+                { name: 'Schedule', href: '#schedule' },
                 { name: 'Sponsors', href: '#sponsors' },
                 { name: 'Memories', href: '#memories' }
               ].map((link) => (

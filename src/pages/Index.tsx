@@ -8,11 +8,12 @@ import { Header } from '@/components/Header';
 import { Countdown } from '@/components/Countdown';
 import { About } from '@/components/About';
 import { Events } from '@/components/Events';
-import { AmbassadorProgram } from '@/components/AmbassadorProgram';
+import { Ambassadors } from '@/components/AmbassadorProgram';
 import { SectionDivider } from '@/components/SectionDivider';
 import { Schedule } from '@/components/Schedule';
 import { Team } from '@/components/Team';
 import { Sponsors } from '@/components/Sponsors';
+import { ClubPartners } from '@/components/ClubPartners';
 import { Memories } from '@/components/Memories';
 import { Footer } from '@/components/Footer';
 import { useIsMobile } from "@/hooks/use-mobile";
@@ -96,13 +97,13 @@ const Index = () => {
               <About />
               <SectionDivider />
               <Events />
-              <SectionDivider color="hsl(var(--cyber-pink))" />
-              <AmbassadorProgram />
               <SectionDivider color="hsl(var(--cyber-yellow))" />
               <Schedule />
               <SectionDivider />
               {/* <Team /> */}
               <Sponsors />
+              <ClubPartners />
+              <Ambassadors />
               <SectionDivider />
               <Memories />
             </main>
