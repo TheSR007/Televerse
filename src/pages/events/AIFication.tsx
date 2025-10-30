@@ -453,9 +453,9 @@ const AIFication = () => {
                   <Phone className="w-4 h-4" />
                   +8801876220119
                 </a>
-                <a href="mailto:sayeem26s@gmail.com" className="text-[#00FFFF] hover:underline flex items-center justify-center gap-2 mt-2">
+                <a href="mailto:mdjunayed573@gmail.com" className="text-[#00FFFF] hover:underline flex items-center justify-center gap-2 mt-2">
                   <Mail className="w-4 h-4" />
-                  sayeem26s@gmail.com
+                  mdjunayed573@gmail.com
                 </a>
               </div>
             </div>

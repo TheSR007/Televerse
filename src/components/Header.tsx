@@ -12,8 +12,8 @@ export const Header = () => {
     { name: 'About', href: '#about' },
     { name: 'Events', href: '#events' },
     { name: 'Schedule', href: '#schedule' },
-    // { name: 'Speakers', href: '#team' }, // Team/Ambassador
-    { name: 'Sponsors', href: '#sponsors' }, //SPonsors
+    { name: 'Ambassadors', href: '/ambassadors' }, // Ambassador
+    // { name: 'Sponsors', href: '#sponsors' }, //SPonsors
     { name: 'Memories', href: '#memories' },
   ];
 
@@ -71,7 +71,16 @@ export const Header = () => {
             {navItems.map((item, index) => (
               <motion.button
                 key={item.name}
-                onClick={() => scrollToSection(item.href)}
+                onClick={() => {
+                      if (item.href.startsWith('#')) {
+                        const element = document.querySelector(item.href);
+                        if (element) {
+                          element.scrollIntoView({ behavior: 'smooth' });
+                        }
+                      } else {
+                        window.location.href = item.href;
+                      }
+                    }}
                 className="relative text-foreground hover:text-secondary transition-colors font-mono group"
                 initial={{ opacity: 0, y: -20 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -116,7 +125,14 @@ export const Header = () => {
                   <motion.button
                     key={item.name}
                     onClick={() => {
-                      scrollToSection(item.href);
+                      if (item.href.startsWith('#')) {
+                        const element = document.querySelector(item.href);
+                        if (element) {
+                          element.scrollIntoView({ behavior: 'smooth' });
+                        }
+                      } else {
+                        window.location.href = item.href;
+                      }
                     }}
                     className="text-left text-foreground hover:text-secondary transition-colors font-mono py-2 border-l-2 border-transparent hover:border-secondary pl-4"
                     whileHover={{ x: 10 }}
