@@ -60,7 +60,10 @@ export const Sponsors = () => {
                       transition={{ delay: index * 0.1 }}
                       whileHover={{ scale: 1.05 }}
                       className={`relative group neon-border-${tier.color} rounded-lg p-3 md:p-4 transition
-                                  hover:bg-${tier.color}/10 glow-${tier.color}`}
+                        ${tier.color === 'accent' ? 'hover:bg-accent/10' : ''}
+                        ${tier.color === 'primary' ? 'hover:bg-primary/10' : ''}
+                        ${tier.color === 'secondary' ? 'hover:bg-secondary/10' : ''}
+                        glow-${tier.color}`}
                     >
                       <img
                         src={`/sponsors/${sponsor.replace(/\s+/g, '').toLowerCase()}.webp`}

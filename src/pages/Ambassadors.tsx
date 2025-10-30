@@ -71,6 +71,7 @@ const UniversityRow = ({
   color: string;
 }) => {
   const index = useCarousel(ambassadors);
+  const showDots = ambassadors.length > 1;
 
   return (
     <motion.div
@@ -96,6 +97,20 @@ const UniversityRow = ({
             <AmbassadorCard name={ambassadors[index]} color={color} />
           </motion.div>
         </AnimatePresence>
+
+        {/* Dots indicator */}
+        {showDots && (
+          <div className="absolute bottom-0 left-0 right-0 flex justify-center gap-2 pb-2">
+            {ambassadors.map((_, i) => (
+              <div
+                key={i}
+                className={`h-2 w-2 rounded-full transition-opacity duration-300 ${
+                  i === index ? `bg-${color}` : 'bg-white/40'
+                }`}
+              />
+            ))}
+          </div>
+        )}
       </div>
     </motion.div>
   );
@@ -105,7 +120,7 @@ const UniversityRow = ({
 export const Ambassadors = () => {
   const colors = ['accent', 'secondary', 'primary'];
   const entries = Object.entries(universityAmbassadors);
-  
+
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
@@ -135,7 +150,7 @@ export const Ambassadors = () => {
           />
         </motion.div>
 
-        <div className="max-w-5xl mx-auto">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 2xl:grid-cols-3 gap-8">
           {entries.map(([uni, list], i) => (
             <UniversityRow
               key={uni}
