@@ -8,7 +8,7 @@ import { Header } from '@/components/Header';
 import { Countdown } from '@/components/Countdown';
 import { About } from '@/components/About';
 import { Events } from '@/components/Events';
-import { Ambassadors } from '@/components/AmbassadorProgram';
+import { AmbassadorProgram } from '@/components/AmbassadorProgram';
 import { SectionDivider } from '@/components/SectionDivider';
 import { Schedule } from '@/components/Schedule';
 import { Team } from '@/components/Team';
@@ -99,11 +99,11 @@ const Index = () => {
               <Events />
               <SectionDivider color="hsl(var(--cyber-yellow))" />
               <Schedule />
-              <SectionDivider />
+              <SectionDivider color="hsl(var(--cyber-pink))" />
               {/* <Team /> */}
               <Sponsors />
               <ClubPartners />
-              <Ambassadors />
+              <AmbassadorProgram />
               <SectionDivider />
               <Memories />
             </main>

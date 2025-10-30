@@ -449,9 +449,9 @@ const AIFication = () => {
               <div className="text-center">
                 <h4 className="text-xl text-[#00FFFF] mb-2">S.M. Shahriar</h4>
                 <p className="text-gray-300 mb-1">Event Lead</p>
-                <a href="tel:+8801313264635" className="text-[hsl(var(--cyber-pink))] hover:underline flex items-center justify-center gap-2">
+                <a href="tel:+8801876220119" className="text-[hsl(var(--cyber-pink))] hover:underline flex items-center justify-center gap-2">
                   <Phone className="w-4 h-4" />
-                  +8801313264635
+                  +8801876220119
                 </a>
                 <a href="mailto:sayeem26s@gmail.com" className="text-[#00FFFF] hover:underline flex items-center justify-center gap-2 mt-2">
                   <Mail className="w-4 h-4" />

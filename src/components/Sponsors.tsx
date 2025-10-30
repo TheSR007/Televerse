@@ -2,9 +2,9 @@ import { motion } from 'framer-motion';
 
 const sponsorTiers = [
   { tier: 'Title', color: 'accent', sponsors: ['PowerChina'] },
-  { tier: 'Prime', color: 'secondary', sponsors: ['Weber', 'BRB', 'Microtech', 'era'] },
-  { tier: 'Gold', color: 'primary', sponsors: ['psdc', 'paramount', 'Doreen'] },
-  { tier: 'Silver', color: 'primary', sponsors: ['adex', 'mime'] },
+  { tier: 'Prime', color: 'secondary', sponsors: ['Weber', 'BRB', 'Microtech', 'Era'] },
+  { tier: 'Gold', color: 'primary', sponsors: ['PSDC', 'Paramount', 'Doreen'] },
+  { tier: 'Silver', color: 'primary', sponsors: ['Adex', 'Mime'] },
 ];
 
 export const Sponsors = () => {

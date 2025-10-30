@@ -10,6 +10,7 @@ import IOTrix from "./pages/events/IOTrix";
 import StealthFlags from "./pages/events/StealthFlags";
 import APIAvengers from "./pages/events/APIAvengers";
 import AIFication from "./pages/events/AIFication";
+import { Ambassadors } from "./pages/Ambassadors";
 
 const queryClient = new QueryClient();
 
@@ -21,6 +22,7 @@ const App = () => (
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Index />} />
+          <Route path="/ambassadors" element={<Ambassadors />} />
           {/* Individual Event Routes */}
           <Route path="/events/iotrix" element={<IOTrix />} />
           <Route path="/events/stealthflags" element={<StealthFlags />} />
