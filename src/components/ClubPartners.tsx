@@ -92,7 +92,7 @@ export const ClubPartners = () => {
               <AnimatePresence initial={false} custom={direction}>
                 <motion.div
                   key={index}
-                  className="absolute inset-0 flex items-center justify-center"
+                  className="absolute inset-0 flex items-center justify-center p-3.5"
                   custom={direction}
                   variants={slideVariants}
                   initial="enter"
