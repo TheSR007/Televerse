@@ -50,10 +50,19 @@ const scheduleData = {
       description: "Surprise flashmob performance",
       type: "cyan",
     },
+    {
+      id: 5,
+      time: "06:00 PM",
+      title: "TalkByte",
+      speaker: "Industry Experts",
+      location: "Auditorium",
+      description: "Insightful tech talks by industry leaders",
+      type: "pink",
+    },
   ],
   day2: [
     {
-      id: 4,
+      id: 6,
       time: "08:00 AM",
       title: "Final Round of API Avengers and IOTrix",
       location: "Incubator",
@@ -61,16 +70,7 @@ const scheduleData = {
       type: "cyan",
     },
     {
-      id: 5,
-      time: "04:00 PM",
-      title: "TalkByte",
-      speaker: "Industry Experts",
-      location: "Auditorium",
-      description: "Insightful tech talks by industry leaders",
-      type: "pink",
-    },
-    {
-      id: 6,
+      id: 7,
       time: "05:00 PM",
       title: "Sports",
       location: "Central Field",
@@ -78,7 +78,7 @@ const scheduleData = {
       type: "yellow",
     },
     {
-      id: 7,
+      id: 8,
       time: "06:00 PM",
       title: "ETE Reunion",
       location: "Auditorium",
@@ -86,7 +86,7 @@ const scheduleData = {
       type: "cyan",
     },
     {
-      id: 8,
+      id: 9,
       time: "08:00 PM",
       title: "Reunion Dinner",
       location: "Auditorium",
@@ -96,7 +96,7 @@ const scheduleData = {
   ],
   day3: [
     {
-      id: 9,
+      id: 10,
       time: "09:00 AM",
       title: "Final Presentation of AI Fiction",
       location: "Incubator",
@@ -104,7 +104,7 @@ const scheduleData = {
       type: "cyan",
     },
     {
-      id: 10,
+      id: 11,
       time: "10:00 AM",
       title: "Sports",
       location: "Central Field",
@@ -112,7 +112,7 @@ const scheduleData = {
       type: "pink",
     },
     {
-      id: 11,
+      id: 12,
       time: "05:00 PM",
       title: "Closing Ceremony",
       speaker: "Chief Guest & Faculty",
@@ -121,7 +121,7 @@ const scheduleData = {
       type: "yellow",
     },
     {
-      id: 12,
+      id: 13,
       time: "09:00 PM",
       title: "Dinner",
       location: "Auditorium",

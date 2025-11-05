@@ -1,7 +1,7 @@
 import { motion, AnimatePresence, useMotionValue, useTransform, PanInfo } from 'framer-motion';
 import { useEffect, useState, useRef } from 'react';
 
-const clubPartners = ['RMA', 'CCC', 'CSC', 'IEEE_CS_CUET', 'IEEE_CS_GUB', 'IEEE_CUET', 'IEEE_BUET', 'IEEE_USB', 'IEEE_UIU', 'IEEE_RAS_IUT', 'IEEE_RAS_IIUC', 'IUT_RS', 'DAIC', 'NSUCEC', 'PUCR', 'PUCC', 'EDURS', 'PCU', 'BGCTUB_ITC', 'NSTU_MC', 'MIST_IC', 'BMEC_CUET', 'BUCC', 'CUITS'];
+const clubPartners = ['RMA', 'CCC', 'CSC', 'IEEE_CS_CUET', 'IEEE_CS_GUB', 'IEEE_CUET', 'IEEE_BUET', 'IEEE_USB', 'IEEE_UIU', 'IEEE_RAS_IUT', 'IEEE_RAS_IIUC', 'IUT_RS', 'DAIC', 'NSUCEC', 'PUCR', 'PUCC', 'EDURS', 'PCU', 'BGCTUB_ITC', 'NSTU_MC', 'MIST_IC', 'BMEC_CUET', 'BUCC', 'CUITS', 'MBSTUCC'];
 
 export const ClubPartners = () => {
   const [index, setIndex] = useState(0);
