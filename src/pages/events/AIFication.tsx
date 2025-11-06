@@ -130,7 +130,7 @@ const AIFication = () => {
               {/* Buttons Container */}
               <div className="flex flex-col sm:flex-row gap-4">
                 {/* Registration Button */}
-                <motion.a
+                {/* <motion.a
                   href="https://docs.google.com/forms/d/1Si8Te7tqeR0m2RhewW7bcA8_fumXdl7AsCZfm95h9bM/viewform?pli=1&pli=1&edit_requested=true"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -138,9 +138,18 @@ const AIFication = () => {
                   whileTap={{ scale: 0.98 }}
                   className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-[#00F0FF] to-[#00FF94] text-black font-mono font-bold hover:shadow-md hover:shadow-[#00F0FF]/20 transition-all duration-300 justify-center rounded-sm"
                 >
-                  Register Now
+                  Registration Closed
                   <ExternalLink className="w-4 h-4" />
-                </motion.a>
+                </motion.a> */}
+                <motion.button
+                  type="button"
+                  disabled
+                  aria-disabled="true"
+                  className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-gray-400 to-gray-500 text-gray-700 font-mono font-bold justify-center rounded-sm opacity-60 cursor-not-allowed select-none"
+                >
+                  Registration Closed
+                  <ExternalLink className="w-4 h-4 opacity-60" />
+                </motion.button>
                 
                 {/* RuleBook Button */}
                 <motion.a
@@ -223,7 +232,7 @@ const AIFication = () => {
                   {/* Buttons Container */}
                   <div className="flex flex-col sm:flex-row gap-4">
                     {/* Registration Button */}
-                    <motion.a
+                    {/* <motion.a
                       href="https://docs.google.com/forms/d/1Si8Te7tqeR0m2RhewW7bcA8_fumXdl7AsCZfm95h9bM/viewform?pli=1&pli=1&edit_requested=true"
                       target="_blank"
                       rel="noopener noreferrer"
@@ -233,7 +242,16 @@ const AIFication = () => {
                     >
                       Register for Phase 1
                       <ExternalLink className="w-4 h-4" />
-                    </motion.a>
+                    </motion.a> */}
+                    <motion.button
+                      type="button"
+                      disabled
+                      aria-disabled="true"
+                      className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-gray-400 to-gray-500 text-gray-700 font-mono font-bold justify-center rounded-sm opacity-60 cursor-not-allowed select-none"
+                    >
+                      Registration Closed
+                      <ExternalLink className="w-4 h-4 opacity-60" />
+                    </motion.button>
                     
                     {/* RuleBook Button */}
                     <motion.a

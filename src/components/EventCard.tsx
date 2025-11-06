@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom"
 import { motion } from "framer-motion"
 import type { Event } from "@/lib/types"
-import { Calendar, Clock, MapPin, Users, Trophy } from "lucide-react"
+import { Trophy, ExternalLink } from "lucide-react"
 
 interface EventCardProps {
   event: Event
@@ -160,7 +160,7 @@ export function EventCard({ event, index }: EventCardProps) {
               </Link>
 
               {/* Register Now Button - Cyber Yellow */}
-              <motion.a
+              {/* <motion.a
                 href={event.registration_link}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -174,7 +174,16 @@ export function EventCard({ event, index }: EventCardProps) {
                     <div className="w-2 h-2 bg-black rounded-full group-hover/register:bg-[#FFD700] transition-colors duration-300" />
                   </span>
                 </button>
-              </motion.a>
+              </motion.a> */}
+              <motion.button
+                type="button"
+                disabled
+                aria-disabled="true"
+                className="flex-1 w-full px-4 py-2 bg-gradient-to-r from-gray-400 to-gray-500 text-gray-600 font-mono font-bold text-sm flex items-center justify-center gap-2 rounded-sm opacity-70 cursor-not-allowed select-none"
+              >
+                Registration Closed
+                <ExternalLink className="w-4 h-4" />
+              </motion.button>
             </div>
 
             {/* Hover effect line */}

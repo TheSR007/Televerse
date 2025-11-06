@@ -132,7 +132,7 @@ const IOTrix = () => {
               {/* Buttons Container */}
               <div className="flex flex-col sm:flex-row gap-4">
                 {/* Registration Button */}
-                <motion.a
+                {/* <motion.a
                   href="https://forms.gle/4x5fFzhMa4p2Lwv66"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -142,7 +142,16 @@ const IOTrix = () => {
                 >
                   Register Now
                   <ExternalLink className="w-4 h-4" />
-                </motion.a>
+                </motion.a> */}
+                <motion.button
+                  type="button"
+                  disabled
+                  aria-disabled="true"
+                  className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-gray-400 to-gray-500 text-gray-700 font-mono font-bold justify-center rounded-sm opacity-60 cursor-not-allowed select-none"
+                >
+                  Registration Closed
+                  <ExternalLink className="w-4 h-4 opacity-60" />
+                </motion.button>
                 
                 {/* RuleBook Button */}
                 <motion.a
@@ -497,7 +506,7 @@ const IOTrix = () => {
             {/* Buttons Container */}
               <div className="flex flex-col sm:flex-row gap-4">
                 {/* Registration Button */}
-                <motion.a
+                {/* <motion.a
                   href="https://forms.gle/4x5fFzhMa4p2Lwv66"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -507,7 +516,16 @@ const IOTrix = () => {
                 >
                   Register Now
                   <ExternalLink className="w-4 h-4" />
-                </motion.a>
+                </motion.a> */}
+                <motion.button
+                  type="button"
+                  disabled
+                  aria-disabled="true"
+                  className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-gray-400 to-gray-500 text-gray-700 font-mono font-bold justify-center rounded-sm opacity-60 cursor-not-allowed select-none"
+                >
+                  Registration Closed
+                  <ExternalLink className="w-4 h-4 opacity-60" />
+                </motion.button>
                 
                 {/* RuleBook Button */}
                 <motion.a

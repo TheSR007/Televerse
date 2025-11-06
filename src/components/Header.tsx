@@ -97,7 +97,7 @@ export const Header = () => {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
-              Register Now
+              Registration Closed
             </motion.button>
           </div>
 
@@ -146,7 +146,7 @@ export const Header = () => {
                   className="cyber-button px-6 py-3 bg-primary text-primary-foreground font-cyber hover:bg-primary/80 neon-border text-center"
                   whileTap={{ scale: 0.95 }}
                 >
-                  Register Now
+                  Registration Closed
                 </motion.button>
               </div>
             </motion.div>
