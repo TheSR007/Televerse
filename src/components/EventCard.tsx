@@ -160,30 +160,33 @@ export function EventCard({ event, index }: EventCardProps) {
               </Link>
 
               {/* Register Now Button - Cyber Yellow */}
-              {/* <motion.a
-                href={event.registration_link}
-                target="_blank"
-                rel="noopener noreferrer"
-                whileHover={{ scale: 1.03 }}
-                whileTap={{ scale: 0.98 }}
-                className="flex-1"
-              >
-                <button className="w-full px-4 py-2 bg-gradient-to-r from-[#FFD700] to-[#FFA500] text-black font-mono font-bold text-sm hover:shadow-md hover:shadow-[#FFD700]/30 transition-all duration-300 rounded-sm group/register">
-                  <span className="flex items-center justify-center gap-2">
-                    Register Now
-                    <div className="w-2 h-2 bg-black rounded-full group-hover/register:bg-[#FFD700] transition-colors duration-300" />
-                  </span>
-                </button>
-              </motion.a> */}
-              <motion.button
-                type="button"
-                disabled
-                aria-disabled="true"
-                className="flex-1 w-full px-4 py-2 bg-gradient-to-r from-gray-400 to-gray-500 text-gray-600 font-mono font-bold text-sm flex items-center justify-center gap-2 rounded-sm opacity-70 cursor-not-allowed select-none"
-              >
-                Registration Closed
-                <ExternalLink className="w-4 h-4" />
-              </motion.button>
+              {event.title === "AI-FICATION" ? (
+                <motion.button
+                  type="button"
+                  disabled
+                  aria-disabled="true"
+                  className="flex-1 w-full px-4 py-2 bg-gradient-to-r from-gray-400 to-gray-500 text-gray-600 font-mono font-bold text-sm flex items-center justify-center gap-2 rounded-sm opacity-70 cursor-not-allowed select-none"
+                >
+                  Registration Closed
+                  <ExternalLink className="w-4 h-4" />
+                </motion.button>
+              ) : (
+                <motion.a
+                  href={event.registration_link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  whileHover={{ scale: 1.03 }}
+                  whileTap={{ scale: 0.98 }}
+                  className="flex-1"
+                >
+                  <button className="w-full px-4 py-2 bg-gradient-to-r from-[#FFD700] to-[#FFA500] text-black font-mono font-bold text-sm hover:shadow-md hover:shadow-[#FFD700]/30 transition-all duration-300 rounded-sm group/register">
+                    <span className="flex items-center justify-center gap-2">
+                      Register Now
+                      <div className="w-2 h-2 bg-black rounded-full group-hover/register:bg-[#FFD700] transition-colors duration-300" />
+                    </span>
+                  </button>
+                </motion.a>
+              )}
             </div>
 
             {/* Hover effect line */}

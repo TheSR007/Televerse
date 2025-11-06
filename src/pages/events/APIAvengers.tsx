@@ -124,7 +124,7 @@ const APIAvengers = () => {
               {/* Buttons Container */}
               <div className="flex flex-col sm:flex-row gap-4">
                 {/* Registration Button */}
-                {/* <motion.a
+                <motion.a
                   href="https://forms.gle/hRhseLD6EE17jBRW7"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -134,8 +134,8 @@ const APIAvengers = () => {
                 >
                   Register Now
                   <ExternalLink className="w-4 h-4" />
-                </motion.a> */}
-                <motion.button
+                </motion.a>
+                {/* <motion.button
                   type="button"
                   disabled
                   aria-disabled="true"
@@ -143,7 +143,7 @@ const APIAvengers = () => {
                 >
                   Registration Closed
                   <ExternalLink className="w-4 h-4 opacity-60" />
-                </motion.button>
+                </motion.button> */}
                 
                 {/* RuleBook Button */}
                 <motion.a
