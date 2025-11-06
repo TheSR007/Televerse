@@ -13,7 +13,7 @@ import { SectionDivider } from '@/components/SectionDivider';
 import { Schedule } from '@/components/Schedule';
 import { Team } from '@/components/Team';
 import { Sponsors } from '@/components/Sponsors';
-import { ClubPartners } from '@/components/ClubPartners';
+import { ClubPartners, MediaPartners, PhotoGraphyPartners } from '@/components/Partners';
 import { Memories } from '@/components/Memories';
 import { Footer } from '@/components/Footer';
 import { useIsMobile } from "@/hooks/use-mobile";
@@ -103,6 +103,8 @@ const Index = () => {
               {/* <Team /> */}
               <Sponsors />
               <ClubPartners />
+              <MediaPartners />
+              <PhotoGraphyPartners />
               <AmbassadorProgram />
               <SectionDivider />
               <Memories />
