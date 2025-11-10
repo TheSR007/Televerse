@@ -97,7 +97,7 @@ export const Header = () => {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
-              Register Now
+            Registration Closed
             </motion.button>
           </div>
 
