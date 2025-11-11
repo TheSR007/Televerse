@@ -160,17 +160,7 @@ export function EventCard({ event, index }: EventCardProps) {
               </Link>
 
               {/* Register Now Button - Cyber Yellow */}
-              {/* {event.title === "AI-FICATION" ? ( */}
-                <motion.button
-                  type="button"
-                  disabled
-                  aria-disabled="true"
-                  className="flex-1 w-full px-4 py-2 bg-gradient-to-r from-gray-400 to-gray-500 text-gray-600 font-mono font-bold text-sm flex items-center justify-center gap-2 rounded-sm opacity-70 cursor-not-allowed select-none"
-                >
-                  Registration Closed
-                  <ExternalLink className="w-4 h-4" />
-                </motion.button>
-              {/* ) : (
+              {event.title === "IOTrix" ? (
                 <motion.a
                   href={event.registration_link}
                   target="_blank"
@@ -186,7 +176,17 @@ export function EventCard({ event, index }: EventCardProps) {
                     </span>
                   </button>
                 </motion.a>
-              )} */}
+               ) : (
+                <motion.button
+                  type="button"
+                  disabled
+                  aria-disabled="true"
+                  className="flex-1 w-full px-4 py-2 bg-gradient-to-r from-gray-400 to-gray-500 text-gray-600 font-mono font-bold text-sm flex items-center justify-center gap-2 rounded-sm opacity-70 cursor-not-allowed select-none"
+                >
+                  Registration Closed
+                  <ExternalLink className="w-4 h-4" />
+                </motion.button>
+              )}
             </div>
 
             {/* Hover effect line */}
