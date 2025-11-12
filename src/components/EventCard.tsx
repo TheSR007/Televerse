@@ -160,7 +160,7 @@ export function EventCard({ event, index }: EventCardProps) {
               </Link>
 
               {/* Register Now Button - Cyber Yellow */}
-              {event.title === "IOTrix" ? (
+              {/* {event.title === "IOTrix" ? (
                 <motion.a
                   href={event.registration_link}
                   target="_blank"
@@ -176,7 +176,7 @@ export function EventCard({ event, index }: EventCardProps) {
                     </span>
                   </button>
                 </motion.a>
-               ) : (
+               ) : ( */}
                 <motion.button
                   type="button"
                   disabled
@@ -186,7 +186,7 @@ export function EventCard({ event, index }: EventCardProps) {
                   Registration Closed
                   <ExternalLink className="w-4 h-4" />
                 </motion.button>
-              )}
+              {/* )} */}
             </div>
 
             {/* Hover effect line */}

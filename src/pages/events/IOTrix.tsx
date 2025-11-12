@@ -132,7 +132,7 @@ const IOTrix = () => {
               {/* Buttons Container */}
               <div className="flex flex-col sm:flex-row gap-4">
                 {/* Registration Button */}
-                <motion.a
+                {/* <motion.a
                   href="https://forms.gle/4x5fFzhMa4p2Lwv66"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -142,8 +142,8 @@ const IOTrix = () => {
                 >
                   Register Now
                   <ExternalLink className="w-4 h-4" />
-                </motion.a>
-                {/* <motion.button
+                </motion.a> */}
+                <motion.button
                   type="button"
                   disabled
                   aria-disabled="true"
@@ -151,7 +151,7 @@ const IOTrix = () => {
                 >
                   Registration Closed
                   <ExternalLink className="w-4 h-4 opacity-60" />
-                </motion.button> */}
+                </motion.button>
                 
                 {/* RuleBook Button */}
                 <motion.a
@@ -353,7 +353,7 @@ const IOTrix = () => {
                   </div>
                   <div className="flex items-center gap-2">
                     <div className="w-2 h-2 bg-[hsl(var(--cyber-pink))] rounded-full" />
-                    Database Management (RAW SQL)
+                    Database Management (RAW SQL, NoSQL)
                   </div>
                   <div className="flex items-center gap-2">
                     <div className="w-2 h-2 bg-[hsl(var(--cyber-pink))] rounded-full" />
@@ -459,7 +459,7 @@ const IOTrix = () => {
                   </div>
                   <div className="flex items-center gap-2">
                     <Database className="w-4 h-4 text-[hsl(var(--cyber-pink))]" />
-                    Software: SQL database + optional Webapp UI
+                    Software: SQL/NoSQL database + optional Webapp UI
                   </div>
                   <div className="flex items-center gap-2">
                     <FileText className="w-4 h-4 text-[#FFD700]" />
@@ -506,7 +506,7 @@ const IOTrix = () => {
             {/* Buttons Container */}
               <div className="flex flex-col sm:flex-row gap-4">
                 {/* Registration Button */}
-                <motion.a
+                {/* <motion.a
                   href="https://forms.gle/4x5fFzhMa4p2Lwv66"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -516,8 +516,8 @@ const IOTrix = () => {
                 >
                   Register Now
                   <ExternalLink className="w-4 h-4" />
-                </motion.a>
-                {/* <motion.button
+                </motion.a> */}
+                <motion.button
                   type="button"
                   disabled
                   aria-disabled="true"
@@ -525,7 +525,7 @@ const IOTrix = () => {
                 >
                   Registration Closed
                   <ExternalLink className="w-4 h-4 opacity-60" />
-                </motion.button> */}
+                </motion.button>
                 
                 {/* RuleBook Button */}
                 <motion.a
